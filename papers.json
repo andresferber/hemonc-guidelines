@@ -1,5 +1,5 @@
 {
- "built": "2026-11-27 19:39 UTC",
+ "built": "2026-11-28 18:29 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -191,7 +191,7 @@
      "ty": "Editorial, Comment"
     }
    ],
-   "updated": "2026-11-27"
+   "updated": "2026-11-28"
   },
   {
    "key": "nejm",
@@ -361,7 +361,7 @@
      "p": "42929693"
     }
    ],
-   "updated": "2026-11-27"
+   "updated": "2026-11-28"
   },
   {
    "key": "leuk",
@@ -377,28 +377,32 @@
      "u": "https://www.nature.com/articles/s41375-026-03188-7",
      "j": "Leukemia",
      "d": "2026-11-27",
-     "a": ""
+     "a": "Sakuma M et al.",
+     "p": "43103978"
     },
     {
      "t": "In-depth immune and metabolic profiling of chronic lymphocytic leukemia patients to uncover treatment-specific changes to the T-cell compartment",
      "u": "https://www.nature.com/articles/s41375-026-03196-7",
      "j": "Leukemia",
      "d": "2026-11-27",
-     "a": ""
+     "a": "Jacobs CF et al.",
+     "p": "43103979"
     },
     {
      "t": "Impact of TPMT noncoding tandem repeat sequence on thiopurine metabolism and toxicity in children with acute lymphoblastic leukemia",
      "u": "https://www.nature.com/articles/s41375-026-03199-4",
      "j": "Leukemia",
      "d": "2026-11-27",
-     "a": ""
+     "a": "Xu JC et al.",
+     "p": "43103981"
     },
     {
      "t": "Venetoclax promotes expansion of effector-like exhausted CD8⁺ T cells and enhances anti-PD-1 efficacy in venetoclax-resistant AML",
      "u": "https://www.nature.com/articles/s41388-026-04060-9",
      "j": "Oncogene",
      "d": "2026-11-27",
-     "a": ""
+     "a": "Wang Y et al.",
+     "p": "43103984"
     },
     {
      "t": "Zanubrutinib Versus Acalabrutinib in Chronic Lymphocytic Leukemia: A Multicenter Real-World Comparative Analysis of Treatment Persistence and Clinical Outcomes",
@@ -519,7 +523,7 @@
      "p": "42963415"
     }
    ],
-   "updated": "2026-11-27"
+   "updated": "2026-11-28"
   },
   {
    "key": "nhl",
@@ -684,7 +688,7 @@
      "p": "42888215"
     }
    ],
-   "updated": "2026-11-27"
+   "updated": "2026-11-28"
   },
   {
    "key": "hl",
@@ -848,7 +852,7 @@
      "p": "40295827"
     }
    ],
-   "updated": "2026-11-27"
+   "updated": "2026-11-28"
   },
   {
    "key": "mm",
@@ -1001,7 +1005,7 @@
      "p": "42838937"
     }
    ],
-   "updated": "2026-11-27"
+   "updated": "2026-11-28"
   },
   {
    "key": "mpn",
@@ -1012,6 +1016,20 @@
     "https://www.nature.com/subjects/myeloproliferative-disease"
    ],
    "items": [
+    {
+     "t": "Myelofibrosis as a disease of chronic intrinsic stress: a three-loop model of disease evolution",
+     "u": "https://www.nature.com/articles/s41408-026-01673-x",
+     "j": "Blood Cancer J",
+     "d": "2026-11-28",
+     "a": ""
+    },
+    {
+     "t": "Therapy-induced clonal selection as a driver of response to JAK inhibitors in myelofibrosis",
+     "u": "https://www.nature.com/articles/s41408-026-01663-z",
+     "j": "Blood Cancer J",
+     "d": "2026-11-28",
+     "a": ""
+    },
     {
      "t": "Quality of life assessment in Myeloproliferative Neoplasms: A key aspect of therapy management with impact on survival?",
      "u": "https://www.nature.com/articles/s41375-026-03200-0",
@@ -1155,25 +1173,9 @@
      "d": "2026-08-18",
      "a": "Hertz C et al.",
      "p": "42613432"
-    },
-    {
-     "t": "Inhibition of RhoA-mediated secretory autophagy in megakaryocytes mitigates myelofibrosis in mice",
-     "u": "https://www.nature.com/articles/s41467-026-76615-z",
-     "j": "Nat Commun",
-     "d": "2026-08-13",
-     "a": "Becker IC et al.",
-     "p": "42733072"
-    },
-    {
-     "t": "Non-invasive multiparametric characterization of essential thrombocythemia, premyelofibrosis, and overt myelofibrosis",
-     "u": "https://www.nature.com/articles/s41375-026-03088-w",
-     "j": "Leukemia",
-     "d": "2026-08-03",
-     "a": "Mosnier C et al.",
-     "p": "42547820"
     }
    ],
-   "updated": "2026-11-27"
+   "updated": "2026-11-28"
   },
   {
    "key": "mds",
@@ -1189,14 +1191,16 @@
      "u": "https://www.nature.com/articles/s41409-026-03084-9",
      "j": "Bone Marrow Transplant",
      "d": "2026-11-27",
-     "a": ""
+     "a": "Tang Y et al.",
+     "p": "43104090"
     },
     {
      "t": "Female-specific characteristics of UBA1 variants among VEXAS and myeloid malignancy",
      "u": "https://www.nature.com/articles/s41375-026-03188-7",
      "j": "Leukemia",
      "d": "2026-11-27",
-     "a": ""
+     "a": "Sakuma M et al.",
+     "p": "43103978"
     },
     {
      "t": "Clinical and therapeutic determinants of outcomes in germline DDX41-mutated myeloid neoplasms",
@@ -1332,7 +1336,7 @@
      "p": "42575953"
     }
    ],
-   "updated": "2026-11-27"
+   "updated": "2026-11-28"
   },
   {
    "key": "ba",
@@ -1524,7 +1528,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-11-27"
+   "updated": "2026-11-28"
   },
   {
    "key": "aacr",
@@ -1716,7 +1720,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-11-27"
+   "updated": "2026-11-28"
   },
   {
    "key": "jco",
@@ -1908,7 +1912,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-11-27"
+   "updated": "2026-11-28"
   }
  ]
 }
