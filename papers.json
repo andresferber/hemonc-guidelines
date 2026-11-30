@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29 18:52 UTC",
+ "built": "2026-11-30 23:41 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -10,6 +10,15 @@
     "https://ashpublications.org/blood/first-edition"
    ],
    "items": [
+    {
+     "t": "Bezuclastinib Versus Placebo in Nonadvanced Systemic Mastocytosis",
+     "u": "https://doi.org/10.1182/blood.2026035031",
+     "p": "43112375",
+     "j": "Blood",
+     "d": "2026-11-30",
+     "a": "Boggs NA et al.",
+     "ty": ""
+    },
     {
      "t": "Is it time to redefine talquetamab beyond the bridge?",
      "u": "https://doi.org/10.1182/blood.2026035511",
@@ -180,18 +189,9 @@
      "d": "2026-11-19",
      "a": "Iacobucci I",
      "ty": "Editorial, Comment"
-    },
-    {
-     "t": "Histidine-rich glycoprotein is the new \"antithrombin V\"",
-     "u": "https://doi.org/10.1182/blood.2026035906",
-     "p": "43056135",
-     "j": "Blood",
-     "d": "2026-11-19",
-     "a": "Schmaier AH",
-     "ty": "Editorial, Comment"
     }
    ],
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "key": "nejm",
@@ -231,14 +231,16 @@
      "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2608669",
      "j": "N Engl J Med",
      "d": "2026-11-25",
-     "a": "Charles E. Geyer Jr. et al."
+     "a": "Charles E. Geyer Jr. et al.",
+     "p": "43111415"
     },
     {
      "t": "Selective Estrogen Receptor Degraders for Early-Stage ER-Positive Breast Cancer — Dawn of a New Era?",
      "u": "https://www.nejm.org/doi/full/10.1056/NEJMe2613377",
      "j": "N Engl J Med",
      "d": "2026-11-25",
-     "a": "Matthew P. Goetz"
+     "a": "Matthew P. Goetz",
+     "p": "43111416"
     },
     {
      "t": "Anbenitamab plus HB1801 for HER2-Positive Advanced Breast Cancer",
@@ -361,7 +363,7 @@
      "p": "42929693"
     }
    ],
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "key": "leuk",
@@ -372,6 +374,20 @@
     "https://www.nature.com/subjects/leukaemia"
    ],
    "items": [
+    {
+     "t": "Targeting glucocorticoid-induced CD20 activation in preclinical models of B-cell acute lymphoblastic leukemia",
+     "u": "https://www.nature.com/articles/s41467-026-79903-w",
+     "j": "Nat Commun",
+     "d": "2026-11-30",
+     "a": ""
+    },
+    {
+     "t": "The pathophysiological role of CD5 in B-cell malignancies",
+     "u": "https://www.nature.com/articles/s41375-026-03212-w",
+     "j": "Leukemia",
+     "d": "2026-11-30",
+     "a": ""
+    },
     {
      "t": "Female-specific characteristics of UBA1 variants among VEXAS and myeloid malignancy",
      "u": "https://www.nature.com/articles/s41375-026-03188-7",
@@ -505,25 +521,9 @@
      "d": "2026-11-03",
      "a": "Gross SD et al.",
      "p": "42977784"
-    },
-    {
-     "t": "STAG2 mutation predicts superior posttransplant survival in acute myeloid leukemia treated with low-intensity induction",
-     "u": "https://www.nature.com/articles/s41408-026-01661-1",
-     "j": "Blood Cancer J",
-     "d": "2026-10-31",
-     "a": "Chang YS et al.",
-     "p": "42966782"
-    },
-    {
-     "t": "Clinical and molecular characteristics of FLT3-ITD microclones in elderly patients with acute myeloid leukemia receiving less-intensive therapy",
-     "u": "https://www.nature.com/articles/s41375-026-03165-0",
-     "j": "Leukemia",
-     "d": "2026-10-30",
-     "a": "Hupe HC et al.",
-     "p": "42963415"
     }
    ],
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "key": "nhl",
@@ -688,7 +688,7 @@
      "p": "42888215"
     }
    ],
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "key": "hl",
@@ -852,7 +852,7 @@
      "p": "40295827"
     }
    ],
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "key": "mm",
@@ -863,6 +863,20 @@
     "https://www.nature.com/subjects/myeloma"
    ],
    "items": [
+    {
+     "t": "Myeloma precursors are associated with suboptimal immune responses to vaccination: Results of the IMPACT study",
+     "u": "https://www.nature.com/articles/s41467-026-79954-z",
+     "j": "Nat Commun",
+     "d": "2026-11-30",
+     "a": ""
+    },
+    {
+     "t": "Bioenergetic and molecular fitness of ARI0002h infusion products are associated with long-term clinical benefit in relapsed or refractory multiple myeloma",
+     "u": "https://www.nature.com/articles/s41375-026-03211-x",
+     "j": "Leukemia",
+     "d": "2026-11-30",
+     "a": ""
+    },
     {
      "t": "Solitary plasmacytoma of bone (SPB): observations from a randomized phase III trial that evaluated the additional of adjuvant systemic treatment to zoledronic acid (ZA) after definitive radiation (alliance A061402)",
      "u": "https://www.nature.com/articles/s41408-026-01674-w",
@@ -987,25 +1001,9 @@
      "j": "Blood Cancer J",
      "d": "2026-10-09",
      "a": ""
-    },
-    {
-     "t": "Overall survival of Black patients with newly diagnosed multiple myeloma in the era of triplet and quadruplet therapies",
-     "u": "https://www.nature.com/articles/s41408-026-01645-1",
-     "j": "Blood Cancer J",
-     "d": "2026-10-07",
-     "a": "Gasoyan H et al.",
-     "p": "42844272"
-    },
-    {
-     "t": "SETD2 is a novel and druggable dependency in IMiD/CELMoD resistant multiple myeloma models",
-     "u": "https://www.nature.com/articles/s41408-026-01632-6",
-     "j": "Blood Cancer J",
-     "d": "2026-10-06",
-     "a": "Bird SA et al.",
-     "p": "42838937"
     }
    ],
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "key": "mpn",
@@ -1175,7 +1173,7 @@
      "p": "42613432"
     }
    ],
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "key": "mds",
@@ -1336,7 +1334,7 @@
      "p": "42575953"
     }
    ],
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "key": "ba",
@@ -1528,7 +1526,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "key": "aacr",
@@ -1539,6 +1537,24 @@
     "https://aacrjournals.org/cancerres"
    ],
    "items": [
+    {
+     "t": "The OTX2-CALCOCO2 Signaling Axis Drives Aggressiveness and POLθ-Dependent Radiotherapy Resistance in Group 3 Medulloblastoma",
+     "u": "https://doi.org/10.1158/0008-5472.CAN-26-0805",
+     "p": "43111379",
+     "j": "Cancer Res",
+     "d": "2026-11-30",
+     "a": "Marabitti V et al.",
+     "ty": ""
+    },
+    {
+     "t": "AMG 410 Is a Pan-KRAS Selective Inhibitor That Suppresses Oncogenic Signaling and Growth of KRAS-Mutant Tumors",
+     "u": "https://doi.org/10.1158/0008-5472.CAN-26-3067",
+     "p": "43109609",
+     "j": "Cancer Res",
+     "d": "2026-11-30",
+     "a": "Verma R et al.",
+     "ty": ""
+    },
     {
      "t": "FYN and Other Src Family Kinases Antagonize Response to RAS Inhibition in Pancreatic Ductal Adenocarcinoma",
      "u": "https://doi.org/10.1158/0008-5472.CAN-26-0691",
@@ -1700,27 +1716,9 @@
      "d": "2026-11-03",
      "a": "Huo S et al.",
      "ty": ""
-    },
-    {
-     "t": "Co-targeting PARP and SHP2 Overcomes Resistance to Apoptosis and Induces Durable Responses in Breast Cancer",
-     "u": "https://doi.org/10.1158/0008-5472.CAN-25-0799",
-     "p": "42975120",
-     "j": "Cancer Res",
-     "d": "2026-11-03",
-     "a": "Luna A et al.",
-     "ty": ""
-    },
-    {
-     "t": "Remembering Stiffness: HCC Maintains Malignancy through Heritable Hyperacetylation Driven by Mechanically Mediated Acetyl-CoA Levels",
-     "u": "https://doi.org/10.1158/0008-5472.CAN-26-3004",
-     "p": "42973183",
-     "j": "Cancer Res",
-     "d": "2026-11-03",
-     "a": "Kilian KA",
-     "ty": ""
     }
    ],
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "key": "jco",
@@ -1731,6 +1729,15 @@
     "https://ascopubs.org/journal/jco"
    ],
    "items": [
+    {
+     "t": "Intratumoral L19-Targeted Immunocytokine Therapy in Locally Advanced Basal Cell Carcinoma: Results of a Phase II Trial",
+     "u": "https://doi.org/10.1200/JCO-26-00413",
+     "p": "43112535",
+     "j": "J Clin Oncol",
+     "d": "2026-11-30",
+     "a": "Amaral T et al.",
+     "ty": ""
+    },
     {
      "t": "Out-of-Office Illusion",
      "u": "https://doi.org/10.1200/JCO-26-01835",
@@ -1901,18 +1908,9 @@
      "d": "2026-11-12",
      "a": "Macklin-Doherty A et al.",
      "ty": ""
-    },
-    {
-     "t": "To Be Loved",
-     "u": "https://doi.org/10.1200/JCO-26-00493",
-     "p": "43008249",
-     "j": "J Clin Oncol",
-     "d": "2026-11-10",
-     "a": "Driscoll A",
-     "ty": ""
     }
    ],
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   }
  ]
 }
