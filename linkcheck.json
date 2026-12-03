@@ -1,9 +1,9 @@
 {
- "checked": "2026-11-05 07:15 UTC",
+ "checked": "2026-12-03 09:51 UTC",
  "summary": {
-  "ok": 344,
+  "ok": 342,
   "blocked": 57,
-  "fail": 2,
+  "fail": 4,
   "broken": 1
  },
  "links": {
@@ -18,7 +18,7 @@
    "where": "guidelines: ash-vte",
    "status": "fail",
    "code": 404,
-   "fails": 2,
+   "fails": 3,
    "broken": true
   },
   "https://www.esmo.org/guidelines/esmo-clinical-practice-guidelines-haematological-malignancies": {
@@ -726,7 +726,7 @@
    "code": 200,
    "fails": 0,
    "broken": false,
-   "final": "https://www.nature.com/articles/s41571-025-01041-x?error=cookies_not_supported&code=f915c5c7-751b-46c0-80a0-046d94f0ffe9"
+   "final": "https://www.nature.com/articles/s41571-025-01041-x?error=cookies_not_supported&code=afc0fd1c-f720-4676-b86b-79428f4d0198"
   },
   "https://pubmed.ncbi.nlm.nih.gov/41069303/": {
    "where": "guidelines: bsh-rrmm-2025",
@@ -926,10 +926,11 @@
   },
   "https://eprints.whiterose.ac.uk/id/eprint/243579/7/2025-01-08%20-%20Early%20diagnosis%20AL%20amyloidosis%20GPP%20-%20FINAL%20DRAFT%20MG%2016.03.2025.pdf": {
    "where": "guidelines: bsh-al-2026",
-   "status": "ok",
-   "code": 200,
-   "fails": 0,
-   "broken": false
+   "status": "fail",
+   "code": 0,
+   "fails": 1,
+   "broken": false,
+   "err": "[Errno 104] Connection reset by peer"
   },
   "https://pubmed.ncbi.nlm.nih.gov/35838162/": {
    "where": "guidelines: ehaisa-al-2023",
@@ -1153,10 +1154,11 @@
   },
   "https://orbi.uliege.be/handle/2268/174646": {
    "where": "guidelines: imwg-dx-2014",
-   "status": "ok",
-   "code": 200,
-   "fails": 0,
-   "broken": false
+   "status": "fail",
+   "code": 0,
+   "fails": 1,
+   "broken": false,
+   "err": "[Errno -3] Temporary failure in name resolution"
   },
   "https://pubmed.ncbi.nlm.nih.gov/27511158/": {
    "where": "guidelines: imwg-resp-2016",
@@ -1460,7 +1462,7 @@
    "code": 200,
    "fails": 0,
    "broken": false,
-   "final": "https://www.nature.com/articles/s41409-026-03061-2?error=cookies_not_supported&code=a9ce5144-47f4-4141-9e01-e67c984e3ee8"
+   "final": "https://www.nature.com/articles/s41409-026-03061-2?error=cookies_not_supported&code=43d21a1f-ee34-44cb-97e6-8f9d81362ef2"
   },
   "https://pubmed.ncbi.nlm.nih.gov/37075273/": {
    "where": "guidelines: asco-vte-2023",
@@ -2275,7 +2277,7 @@
    "code": 200,
    "fails": 0,
    "broken": false,
-   "final": "https://login.microsoftonline.com:443/55a89906-c710-436b-bc44-4c590cb67c4a/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQUpSdEt4NTAraVpJS2JLOC9sWXBEdzF2TmNoUkJXdkI4KzU5NHdrT2tTTFVnc1hheGxxUVlIdURRYTBsMW5FUnNKT0Erd210TXdKQXgxVWxvUHpyWkdET1lnK1hyejN1MHRqdGNBYjJ4QXBJck9PeE1zYUMwRXBCV1ViWDcwVVBlZ0FBQUJpSkVjNFJYWE9oN1hyNG9HTEtJbUVHcDdNUG0vaXhtVTg9In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1KUnRLeDUwK2laSUtiSzgvbFlwRHcxdk5jaFJCV3ZCOCs1OTR3a09rU0xVZ3NYYXhscVFZSHVEUWEwbDFuRVJzQT09IiwieSI6IkFBQUFNSk9BK3dtdE13SkF4MVVsb1B6clpHRE9ZZytYcnozdTB0anRjQWIyeEFwSXJPT3hNc2FDMEVwQldVYlg3MFVQZWc9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=E85962A001F4F2935938394F78DCEF463816E8801B2C6204%2DFDFF98E04376721F84B08D4999CB78F4DB31ADB3AD93C64C5328EE2AB4160C26&redirect%5Furi=https%3A%2F%2Ftjuv%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFBTDVYZ0FBQUJSSUpzM3pLRHRialRyR0ZNQ0VaQkdwdWFjTXVIZEpnT1JXam0xTnNuVWZ1Y3NsZk5hJTJCQXdTTkMlMkJFcDZ0SnU0ZiUyRlNLblR5VTBGa0dLTFJWWGdSS3BBb2t5NTd3Y2oyemptRk8wRVRZRlAwYjI2Um9mcTNnJTJCVDNCSm9Nd3dOV1p3b2prM0NncnZwcDIyR0ViZklVRERiYlZIJTJCMFpIWEx6eU9odiUyQmtIOE45U1d5UnhhbVM4TEw1ZU4xY3Y2ellDallMUE9RJTJCOGx6eUxYWUY5clRNQ2dUQlZPUDhDUloydDBpJTJCVWxlUDNRWjFja2lBaGt6UU13ZkdUb0trMXRvNThTb2NVWGZVUUFraiUyRmd6elhWV2lScnBtbmlQc2NKV1FZNENOOThaeGQ3WWxFT0VXQU5vcGREbjhXSElmS1ZTMHdvOXNPSGUxNFpteVQ2aGZpbjIwY1dEVmgwRyUyRk1mUEEwNWo4U3ppdkVLMU1vREUlMkJ1dnJtZXBXaE85USUzRCUzRA&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=c5cb4ba2%2D30a7%2D0001%2D23ba%2Dcf05affd1a7f"
+   "final": "https://login.microsoftonline.com:443/55a89906-c710-436b-bc44-4c590cb67c4a/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQURtMlRxQXBmTk1jWmFHYTRVYytIOVhqRDBpNnhncVcrem9Rc2R2amRnamxuZjNFR1oveWxadnlFeFNKTTg2ZHNYWUtwbEtUemV5MW5vYkRQeFhLSGN6eUZnM1ovdFNYU3QzRkUwbytwcnpZY3Zzck5DU3pJeENkODEyVm9WWEFYZ0FBQUJoWlJqbXB2d0FYaDJGMlZ6M3djR2dSODVsUm1ZeiszaHc9In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1EbTJUcUFwZk5NY1phR2E0VWMrSDlYakQwaTZ4Z3FXK3pvUXNkdmpkZ2psbmYzRUdaL3lsWnZ5RXhTSk04NmRzUT09IiwieSI6IkFBQUFNSFlLcGxLVHpleTFub2JEUHhYS0hjenlGZzNaL3RTWFN0M0ZFMG8rcHJ6WWN2c3JOQ1N6SXhDZDgxMlZvVlhBWGc9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=DF9CA515624985D80618ECAA21F93C1F4FAFA9F6B4130660%2D91355F2746EB944BEC2E5F86FCB7E4C8397FAECC0A2482030E8B6F9215F964B4&redirect%5Furi=https%3A%2F%2Ftjuv%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFBTDVYZ0FBQUJSSUpzM3pLRHRialRyR0ZNQ0VaQkdwdWFjTXVOUnNHTXJvQlFSR25Rd2Y4b3N3QUpSSkNsTmM5M1dLZzd5dEpObTFTTFhSZUdJZ2xrVDZTd2s3TXpPamZEcCUyQnRQM0hPWE9iZDB0V3prQzM0TmNwNHRxRHQ5ZHVqdXZVeW14ZXE1UTdiZGxIQkF2Mno1cndGZEhzVEpmUUtna3doSCUyRmpidWtsWWUyRG4xJTJCWGtaQ0hySU9WVjRlV2ZFamZqbjFIcmtOemdCelloNm1lTlVJZ2xTY2NYUE81RlllNXB1ZUs5ajljYVNKJTJGWTBhVnc1cTdMSSUyRk1QZ1FpQXpEcjM4TkZpRkRZNnF0bDlNbUFqalhDMk5OR1BxamVVWnVzdUpPcTJuSnNWaiUyRnJiVUY3Nkt5R3dLaUpWMG4xdlVBNFlpVjUxQ1ppN1U0N1NHMXNndHRYbFJaVVVZT1pVTlBtZDFLd2NUb3hxaXVGYVBmYXhnaCUyQmtzMFQ2aUxXbnY0eg&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=d7d754a2%2De014%2D0001%2D4f96%2D4c8d363d5427"
   },
   "http://atlasgeneticsoncology.org/": {
    "where": "tools / Genetics and molecular biology: Atlas of Genetics and Cytogenetics in Oncology and Haematology",
@@ -2315,11 +2317,11 @@
   },
   "http://www.tumorportal.org/": {
    "where": "tools / Genetics and molecular biology: Tumor Portal",
-   "status": "fail",
-   "code": 0,
-   "fails": 1,
+   "status": "ok",
+   "code": 200,
+   "fails": 0,
    "broken": false,
-   "err": "The read operation timed out"
+   "final": "https://www.tumorportal.org:443/"
   },
   "https://dailymed.nlm.nih.gov/dailymed/": {
    "where": "tools / Drugs and protocols: DailyMed",
@@ -2347,7 +2349,8 @@
    "status": "ok",
    "code": 200,
    "fails": 0,
-   "broken": false
+   "broken": false,
+   "final": "https://www.pennstatehealth.org/services-treatments/cancer-center-care"
   },
   "https://www.ab-cip.org/": {
    "where": "tools / Special populations: ABCIP",
@@ -2389,7 +2392,8 @@
    "status": "ok",
    "code": 200,
    "fails": 0,
-   "broken": false
+   "broken": false,
+   "final": "https://sso.hematology.org/oauth2/default/v1/authorize?client_id=0oa1xzy67us26PxT3358&redirect_uri=https%3A%2F%2Fimagebank.hematology.org%2F&response_mode=form_post&response_type=code%20id_token&scope=openid%20profile&state=OpenIdConnect.AuthenticationProperties%3D-O2ZkOIenEAW5RY81-ukjoesI-TAFQOmlDuKe0fj7F979E13DG8PhxlWCXVIhWPRkLUaY8VqfkivReHvYo0Lif4YnqnFmhEtIlUDXIpGvIJm1h5myXO4O4OBkwv-lPMowmVeSZzVC65_OSbT5vIziIIMnUDM2X3fhN1tjavEL9Bt85jaiMEBvx7gh0OlQ3JcrWZA6iZCNnkTSEDnE6quXcziz1A5lG0rl7BI2Le5fME&nonce=639318882695481463.NDZjMDNkNmUtYThiNC00MTkzLWJiNTMtNzI2YjE2NzI0MTQwYTMxNDAzMjEtYmViNi00ODZhLWI4YzQtMjE2ZmJiNmYxYTI3&x-client-SKU=ID_NET461&x-client-ver=5.3.0.0"
   },
   "http://library.jefferson.edu/scott.cfm": {
    "where": "edu / ASH and journals: Jefferson library",
@@ -2549,11 +2553,10 @@
   },
   "http://saintantoine.aphp.fr/score/": {
    "where": "calc / HLH: HScore (HLH probability)",
-   "status": "ok",
-   "code": 200,
-   "fails": 0,
-   "broken": false,
-   "final": "https://validate.perfdrive.com/?ssa=fdd4a7ad-c8d5-4b1a-8a35-b9bedd276e1c&ssb=38459232286&ssc=http%3A%2F%2Fsaintantoine.aphp.fr%2Fscore%2F&ssi=c6cc2827-cofn-41c4-9991-43911cd3825d&ssk=botmanager_support@radware.com&ssm=73766114597627480109810937658489&ssn=2d9f344043f7e0160c0aec8a77c75de15a52b19bd923-43ae-4993-acc7d7&sso=6c3d2a8c-a1a9fc411f34946c8cdc8fe7f65761d6b38dc9e2b559d709&ssp=08757797101793811911179388953780106&ssq=43682046289760629558362897740648405558135&ssr=MjAuMTcxLjM5LjE2Mg==&sst=Mozilla/5.0%20(Macintosh;%20Intel%20Mac%20OS%20X%2014_0)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/124%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBiMTliZDkyMy00M2FlLTQ5OTMtYWE4Yy1hMWE5ZmM0MTFmMzQxLTE3OTM4NjI4OTc4ODgwLTAwNTE3YmY2M2Q5ZDVmNGUwY2UxMCIsInV6bXgiOiI3ZmMwMDBhYTcwYjBhMi0xMzhmLTQ1NDUtYTA4ZC0yZTI2YTQ5ZGU2NTExLTE3OTM4NjI4OTc4ODgwLTAwYzJiOWUyNmI4ODg3NWU3MTkxMCIsInJkIjoiYXBocC5mciJ9"
+   "status": "fail",
+   "code": 404,
+   "fails": 1,
+   "broken": false
   },
   "https://www.andresferber.org/uploads/5/6/7/1/56718329/204_hlh_diagnostic_criteria.png": {
    "where": "calc / HLH: HLH-2004 diagnostic criteria",
