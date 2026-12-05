@@ -1,6 +1,28 @@
 {
- "built": "2026-11-05",
- "dismissed": [],
+ "built": "2026-12-05",
+ "dismissed": [
+  "42934861",
+  "42936371",
+  "42945908",
+  "42962083",
+  "42984215",
+  "42987260",
+  "42989374",
+  "42999947",
+  "43003889",
+  "43009053",
+  "43015946",
+  "43022131",
+  "43025972",
+  "43048190",
+  "43057127",
+  "43063918",
+  "43078705",
+  "43082408",
+  "43084188",
+  "43135339",
+  "43139684"
+ ],
  "categories": [
   {
    "key": "lib",
@@ -78,7 +100,7 @@
    "c": "lib",
    "n": "ASH guidelines for management of venous thromboembolism",
    "o": "ASH",
-   "u": "https://www.hematology.org/education/clinicians/guidelines-and-quality-care/clinical-practice-guidelines/venous-thromboembolism-guidelines-1",
+   "u": "https://www.hematology.org/education/clinicians/guidelines-and-quality-care/clinical-practice-guidelines/venous-thromboembolism-guidelines",
    "x": "All ASH VTE guidelines in one place: cancer, treatment, prophylaxis, HIT, thrombophilia, pregnancy and more.",
    "pin": "ASH thrombosis (VTE) guidelines"
   },
@@ -317,6 +339,22 @@
    "free": "pmc"
   },
   {
+   "k": "ebmt-cml-post-2026",
+   "c": "mye",
+   "s": "CML",
+   "n": "EBMT consensus: TKIs and donor lymphocyte infusions after allogeneic transplant for CML",
+   "o": "EBMT",
+   "p": "43132069",
+   "x": "Post-transplant TKI and DLI use, molecular monitoring and blast-phase CML.",
+   "t": "Recommendations on the use of tyrosine-kinase inhibitors and donor lymphocyte infusions following allogeneic haematopoietic cell transplantation for chronic myeloid leukaemia: an international consensus of best practice on behalf of the Chronic Malignancies Working Party of the EBMT",
+   "j": "Lancet Haematol",
+   "d": "2026-12",
+   "cite": "Lancet Haematol 2026;13(12):e935-e944",
+   "doi": "10.1016/S2352-3026(26)00132-8",
+   "pmc": "",
+   "au": "de Lavallade H"
+  },
+  {
    "k": "ash-mf-2026",
    "c": "mye",
    "s": "MPN",
@@ -324,10 +362,10 @@
    "o": "ASH",
    "p": "42873117",
    "x": "First ASH guideline on myelofibrosis.",
-   "t": "American Society of Hematology 2026 Guidelines for the Management of Myelofibrosis in Adults",
+   "t": "American Society of Hematology 2026 guidelines for the management of myelofibrosis in adults",
    "j": "Blood Adv",
-   "d": "2026-10",
-   "cite": "Blood Adv 2026",
+   "d": "2026-12",
+   "cite": "Blood Adv 2026;10(23):8035-8063",
    "doi": "10.1182/bloodadvances.2026021650",
    "pmc": "",
    "au": "Stein BL",
@@ -518,6 +556,23 @@
    "pmc": "PMC13599912",
    "au": "Shah NN",
    "free": "pmc"
+  },
+  {
+   "k": "mrd-all-2026",
+   "c": "lym",
+   "s": "ALL",
+   "n": "International cross-age consensus guideline: MRD assessment in ALL",
+   "o": "International panel (Delphi)",
+   "p": "43008231",
+   "x": "Sampling, assay standards and MRD-based remission and relapse definitions, for all ages.",
+   "t": "International Cross-Age Consensus Guideline on Measurable Residual Disease Assessment in Acute Lymphoblastic Leukemia",
+   "j": "Blood",
+   "d": "2026-11",
+   "cite": "Blood 2026",
+   "doi": "10.1182/blood.2026035088",
+   "pmc": "",
+   "au": "Kotrova M",
+   "free": "publisher"
   },
   {
    "k": "eha-cll-2026",
@@ -719,7 +774,9 @@
    "cite": "Lancet Haematol 2025;12(2):e138-e150",
    "doi": "10.1016/S2352-3026(24)00351-X",
    "pmc": "",
-   "au": "Ribrag V"
+   "au": "Ribrag V",
+   "free": "repo",
+   "repo": "https://pure.amsterdamumc.nl/files/142738372/Diagnosis-and-treatment-of-burkitt-lymphoma-in-adults.pdf"
   },
   {
    "k": "hiv-lym-2024",
@@ -780,10 +837,10 @@
    "o": "International panel",
    "p": "42640859",
    "x": "Diagnosis, when to treat and response assessment.",
-   "t": "International Consensus Criteria for the Diagnosis, Treatment Initiation, and Response Assessment for T-LGL Leukemia",
+   "t": "International consensus criteria for the diagnosis, treatment initiation, and response assessment for T-LGL leukemia",
    "j": "Blood",
-   "d": "2026-08",
-   "cite": "Blood 2026",
+   "d": "2026-12",
+   "cite": "Blood 2026;148(23):2791-2803",
    "doi": "10.1182/blood.2025030252",
    "pmc": "",
    "au": "Brammer JE"
@@ -803,6 +860,23 @@
    "doi": "10.1182/blood.2021012057",
    "pmc": "PMC9353153",
    "au": "Olsen EA",
+   "free": "pmc"
+  },
+  {
+   "k": "eha-mfss-2026",
+   "c": "lym",
+   "s": "T- and NK-cell lymphoma",
+   "n": "EHA/EORTC/ISCL/EBMT recommendations: advanced mycosis fungoides and Sézary syndrome",
+   "o": "EHA / EORTC / ISCL / EBMT",
+   "p": "42992161",
+   "x": "Systemic treatment and allogeneic transplant in advanced-stage disease.",
+   "t": "Management of advanced mycosis fungoides and Sézary Syndrome: International Recommendations for systemic treatments and allogeneic hematopoietic cell transplantation from the European Hematology Association, the EORTC Cutaneous Lymphoma Tumours Group, the International Society for Cutaneous Lymphoma, and the Lymphoma Working Party of the EBMT",
+   "j": "Hemasphere",
+   "d": "2026-11",
+   "cite": "Hemasphere 2026;10(11):e70505",
+   "doi": "10.1002/hem3.70505",
+   "pmc": "PMC13738200",
+   "au": "Onida F",
    "free": "pmc"
   },
   {
@@ -886,7 +960,7 @@
    "t": "Treatment of Multiple Myeloma: ASCO Living Guideline, Version 2026.1.3",
    "j": "J Clin Oncol",
    "d": "2026-09",
-   "cite": "J Clin Oncol 2026;:101200JCO2602399",
+   "cite": "J Clin Oncol 2026;:JCO2602399",
    "doi": "10.1200/JCO-26-02399",
    "pmc": "",
    "au": "Banerjee R",
@@ -908,6 +982,23 @@
    "pmc": "",
    "au": "Dimopoulos MA",
    "free": "publisher"
+  },
+  {
+   "k": "sitc-mm-2026",
+   "c": "pcd",
+   "s": "Myeloma",
+   "n": "SITC clinical practice guideline: immunotherapy for multiple myeloma (version 2.0)",
+   "o": "SITC",
+   "p": "42994960",
+   "x": "Use of anti-CD38 antibodies, CAR-T, T-cell engagers and antibody-drug conjugates, including toxicity and sequencing.",
+   "t": "Society for Immunotherapy of Cancer (SITC) clinical practice guideline on immunotherapy for the treatment of multiple myeloma, version 2.0",
+   "j": "J Immunother Cancer",
+   "d": "2026-11",
+   "cite": "J Immunother Cancer 2026;14(11)",
+   "doi": "10.1136/jitc-2026-016142",
+   "pmc": "PMC13775679",
+   "au": "Lin Y",
+   "free": "pmc"
   },
   {
    "k": "bsh-rrmm-2025",
@@ -975,7 +1066,7 @@
    "pmc": "",
    "au": "Rodriguez-Otero P",
    "free": "repo",
-   "repo": "https://dspace.library.uu.nl/handle/1874/452539"
+   "repo": "https://pure.amsterdamumc.nl/en/publications/96911fbf-58fd-4340-9e32-75a6a181eb6b"
   },
   {
    "k": "imwg-renal-2023",
@@ -1011,7 +1102,7 @@
    "pmc": "",
    "au": "Terpos E",
    "free": "repo",
-   "repo": "https://pure.amsterdamumc.nl/en/publications/2d6dd05b-1bdb-444c-a9a2-c18bcfb9be1a"
+   "repo": "https://findresearcher.sdu.dk/ws/files/216594182/Postnr_1915721_Terpos_et_al_The_Lancet_Oncol_2021.pdf"
   },
   {
    "k": "imwg-inf-2022",
@@ -1296,9 +1387,7 @@
    "cite": "NEJM Evid 2022;1(7):EVIDoa2200008",
    "doi": "10.1056/EVIDoa2200008",
    "pmc": "",
-   "au": "Bernard E",
-   "free": "repo",
-   "repo": "https://resolver.sub.uni-goettingen.de/purl?gro-2/155770"
+   "au": "Bernard E"
   },
   {
    "k": "iwg-mds-2023",
@@ -1366,7 +1455,7 @@
    "pmc": "",
    "au": "Rajkumar SV",
    "free": "repo",
-   "repo": "https://orbi.uliege.be/handle/2268/174646"
+   "repo": "https://avesis.ankara.edu.tr/publication/details/71c76bc7-0108-4a63-9c14-cfceeccf28b8/oai"
   },
   {
    "k": "imwg-resp-2016",
@@ -1572,7 +1661,7 @@
    "pmc": "",
    "au": "Graham CE",
    "free": "repo",
-   "repo": "https://pure.amsterdamumc.nl/en/publications/f91a7887-d52a-4d50-a360-021cf63a874f"
+   "repo": "https://kclpure.kcl.ac.uk/portal/en/publications/ab89a065-e5ac-4fd8-9185-8df877af069d"
   },
   {
    "k": "cd20bs-2024",
@@ -1826,7 +1915,8 @@
    "cite": "Circulation 2026;153(12):e977-e1051",
    "doi": "10.1161/CIR.0000000000001415",
    "pmc": "",
-   "au": "Writing Committee Members"
+   "au": "Writing Committee Members",
+   "free": "publisher"
   },
   {
    "k": "chest-vte-2021",
@@ -2062,6 +2152,40 @@
    "free": "pmc"
   },
   {
+   "k": "ebmt-cnsv-2026",
+   "c": "inf",
+   "s": "CNS infections",
+   "n": "EBMT recommendations: viral encephalitis, meningitis and myelitis after HSCT and CAR-T (part 1)",
+   "o": "EBMT",
+   "p": "43034611",
+   "x": "Definitions, diagnostic algorithm, treatment and prevention of viral CNS infections.",
+   "t": "Syndrome-oriented CNS infectious complications after hematopoietic stem-cell transplantation and CAR T-cell therapy, part 1-viral encephalitis, meningitis, and myelitis: recommendations from the Practice Harmonization & Guidelines Committee of the EBMT",
+   "j": "EClinicalMedicine",
+   "d": "2026-11",
+   "cite": "EClinicalMedicine 2026;101:104312",
+   "doi": "10.1016/j.eclinm.2026.104312",
+   "pmc": "PMC13769232",
+   "au": "Piñana JL",
+   "free": "pmc"
+  },
+  {
+   "k": "ebmt-cnsb-2026",
+   "c": "inf",
+   "s": "CNS infections",
+   "n": "EBMT recommendations: bacterial, fungal and parasitic CNS infections after HSCT and CAR-T (part 2)",
+   "o": "EBMT",
+   "p": "43032334",
+   "x": "Focal brain infections and meningitis of non-viral origin.",
+   "t": "Syndrome-oriented CNS infectious complications after haematopoietic stem-cell transplantation and CAR T-cell therapy, part 2-focal brain infections and meningitis of bacterial, fungal, and parasitic origin: recommendations from the EBMT Practice and Harmonization Committee",
+   "j": "EClinicalMedicine",
+   "d": "2026-11",
+   "cite": "EClinicalMedicine 2026;101:104311",
+   "doi": "10.1016/j.eclinm.2026.104311",
+   "pmc": "PMC13760377",
+   "au": "Mikulska M",
+   "free": "pmc"
+  },
+  {
    "k": "idsa-vax-2025",
    "c": "inf",
    "s": "Vaccination",
@@ -2125,7 +2249,7 @@
    "pmc": "",
    "au": "Lyon AR",
    "free": "repo",
-   "repo": "https://academic.oup.com/eurheartj/article-pdf/43/41/4229/51099586/ehac244.pdf"
+   "repo": "https://www.scopus.com/pages/publications/85139297152"
   },
   {
    "k": "icos-2022",
@@ -2175,7 +2299,7 @@
    "pmc": "",
    "au": "Tocchetti CG",
    "free": "repo",
-   "repo": "https://pure.eur.nl/en/publications/0dfad68c-4af6-4c5f-8f1c-9551a2b2837b"
+   "repo": "https://scholarlypublications.universiteitleiden.nl/download/1887/4246889/1?col=81522199330002711"
   },
   {
    "k": "asco-card-2017",
@@ -2214,14 +2338,14 @@
    "o": "SCMR (endorsed by IC-OS)",
    "p": "42906855",
    "x": "When and how to use cardiac MRI in patients with cancer, including after radiotherapy and transplant.",
-   "t": "Cardiovascular Magnetic Resonance Imaging in Cardio-Oncology: An Expert Consensus Statement from the Society for Cardiovascular Magnetic Resonance. Endorsed by the International Cardio-Oncology Society (ICOS)",
+   "t": "Cardiovascular magnetic resonance imaging in cardio-oncology: An expert consensus statement from the Society for Cardiovascular Magnetic Resonance. Endorsed by the International Cardio-Oncology Society (ICOS)",
    "j": "J Cardiovasc Magn Reson",
    "d": "2026-10",
-   "cite": "J Cardiovasc Magn Reson 2026;:102818",
+   "cite": "J Cardiovasc Magn Reson 2026;28(2):102818",
    "doi": "10.1016/j.jocmr.2026.102818",
-   "pmc": "",
+   "pmc": "PMC13769059",
    "au": "Baldassarre LA",
-   "free": "publisher"
+   "free": "pmc"
   },
   {
    "k": "lugano-img",
@@ -2562,9 +2686,9 @@
    "d": "2026-11",
    "cite": "Blood Adv 2026;10(21):7353-7374",
    "doi": "10.1182/bloodadvances.2025015950",
-   "pmc": "",
+   "pmc": "PMC13743953",
    "au": "Powers JM",
-   "free": "publisher"
+   "free": "pmc"
   },
   {
    "k": "hlh-2024",
