@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-03 09:51 UTC",
+ "checked": "2026-12-05 06:54 UTC",
  "summary": {
-  "ok": 342,
+  "ok": 357,
   "blocked": 57,
-  "fail": 4,
+  "fail": 1,
   "broken": 1
  },
  "links": {
@@ -14,12 +14,13 @@
    "fails": 0,
    "broken": false
   },
-  "https://www.hematology.org/education/clinicians/guidelines-and-quality-care/clinical-practice-guidelines/venous-thromboembolism-guidelines-1": {
+  "https://www.hematology.org/education/clinicians/guidelines-and-quality-care/clinical-practice-guidelines/venous-thromboembolism-guidelines": {
    "where": "guidelines: ash-vte",
-   "status": "fail",
-   "code": 404,
-   "fails": 3,
-   "broken": true
+   "status": "ok",
+   "code": 200,
+   "fails": 0,
+   "broken": false,
+   "final": "https://www.hematology.org/resources/clinical-practice-guidelines/venous-thromboembolism-guidelines"
   },
   "https://www.esmo.org/guidelines/esmo-clinical-practice-guidelines-haematological-malignancies": {
    "where": "guidelines: esmo",
@@ -222,6 +223,21 @@
    "fails": 0,
    "broken": false
   },
+  "https://pubmed.ncbi.nlm.nih.gov/43132069/": {
+   "where": "guidelines: ebmt-cml-post-2026",
+   "status": "ok",
+   "code": 203,
+   "fails": 0,
+   "broken": false
+  },
+  "https://doi.org/10.1016/S2352-3026(26)00132-8": {
+   "where": "guidelines: ebmt-cml-post-2026",
+   "status": "ok",
+   "code": 200,
+   "fails": 0,
+   "broken": false,
+   "final": "https://linkinghub.elsevier.com/retrieve/pii/S2352302626001328"
+  },
   "https://pubmed.ncbi.nlm.nih.gov/42873117/": {
    "where": "guidelines: ash-mf-2026",
    "status": "ok",
@@ -390,6 +406,20 @@
    "where": "guidelines: sitc-al-2026",
    "status": "ok",
    "code": 200,
+   "fails": 0,
+   "broken": false
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/43008231/": {
+   "where": "guidelines: mrd-all-2026",
+   "status": "ok",
+   "code": 203,
+   "fails": 0,
+   "broken": false
+  },
+  "https://doi.org/10.1182/blood.2026035088": {
+   "where": "guidelines: mrd-all-2026",
+   "status": "blocked",
+   "code": 403,
    "fails": 0,
    "broken": false
   },
@@ -564,6 +594,13 @@
    "broken": false,
    "final": "https://linkinghub.elsevier.com/retrieve/pii/S235230262400351X"
   },
+  "https://pure.amsterdamumc.nl/files/142738372/Diagnosis-and-treatment-of-burkitt-lymphoma-in-adults.pdf": {
+   "where": "guidelines: burkitt-2025",
+   "status": "blocked",
+   "code": 403,
+   "fails": 0,
+   "broken": false
+  },
   "https://pubmed.ncbi.nlm.nih.gov/39232987/": {
    "where": "guidelines: hiv-lym-2024",
    "status": "ok",
@@ -631,6 +668,20 @@
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9353153/": {
    "where": "guidelines: ctcl-2022",
+   "status": "ok",
+   "code": 200,
+   "fails": 0,
+   "broken": false
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/42992161/": {
+   "where": "guidelines: eha-mfss-2026",
+   "status": "ok",
+   "code": 203,
+   "fails": 0,
+   "broken": false
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13738200/": {
+   "where": "guidelines: eha-mfss-2026",
    "status": "ok",
    "code": 200,
    "fails": 0,
@@ -726,7 +777,21 @@
    "code": 200,
    "fails": 0,
    "broken": false,
-   "final": "https://www.nature.com/articles/s41571-025-01041-x?error=cookies_not_supported&code=afc0fd1c-f720-4676-b86b-79428f4d0198"
+   "final": "https://www.nature.com/articles/s41571-025-01041-x?error=cookies_not_supported&code=d22fc176-4073-4656-8ce4-a681fb99f122"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/42994960/": {
+   "where": "guidelines: sitc-mm-2026",
+   "status": "ok",
+   "code": 203,
+   "fails": 0,
+   "broken": false
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13775679/": {
+   "where": "guidelines: sitc-mm-2026",
+   "status": "ok",
+   "code": 200,
+   "fails": 0,
+   "broken": false
   },
   "https://pubmed.ncbi.nlm.nih.gov/41069303/": {
    "where": "guidelines: bsh-rrmm-2025",
@@ -785,12 +850,13 @@
    "broken": false,
    "final": "https://linkinghub.elsevier.com/retrieve/pii/S1470204524000433"
   },
-  "https://dspace.library.uu.nl/handle/1874/452539": {
+  "https://pure.amsterdamumc.nl/en/publications/96911fbf-58fd-4340-9e32-75a6a181eb6b": {
    "where": "guidelines: imwg-bsab-2024",
    "status": "ok",
    "code": 200,
    "fails": 0,
-   "broken": false
+   "broken": false,
+   "final": "https://pure.amsterdamumc.nl/en/publications/international-myeloma-working-group-immunotherapy-committee-conse/"
   },
   "https://pubmed.ncbi.nlm.nih.gov/37414019/": {
    "where": "guidelines: imwg-renal-2023",
@@ -830,13 +896,12 @@
    "broken": false,
    "final": "https://linkinghub.elsevier.com/retrieve/pii/S1470204520305593"
   },
-  "https://pure.amsterdamumc.nl/en/publications/2d6dd05b-1bdb-444c-a9a2-c18bcfb9be1a": {
+  "https://findresearcher.sdu.dk/ws/files/216594182/Postnr_1915721_Terpos_et_al_The_Lancet_Oncol_2021.pdf": {
    "where": "guidelines: imwg-bone-2021",
    "status": "ok",
    "code": 200,
    "fails": 0,
-   "broken": false,
-   "final": "https://pure.amsterdamumc.nl/en/publications/treatment-of-multiple-myeloma-related-bone-disease-recommendation-2/"
+   "broken": false
   },
   "https://pubmed.ncbi.nlm.nih.gov/35114152/": {
    "where": "guidelines: imwg-inf-2022",
@@ -926,11 +991,10 @@
   },
   "https://eprints.whiterose.ac.uk/id/eprint/243579/7/2025-01-08%20-%20Early%20diagnosis%20AL%20amyloidosis%20GPP%20-%20FINAL%20DRAFT%20MG%2016.03.2025.pdf": {
    "where": "guidelines: bsh-al-2026",
-   "status": "fail",
-   "code": 0,
-   "fails": 1,
-   "broken": false,
-   "err": "[Errno 104] Connection reset by peer"
+   "status": "ok",
+   "code": 200,
+   "fails": 0,
+   "broken": false
   },
   "https://pubmed.ncbi.nlm.nih.gov/35838162/": {
    "where": "guidelines: ehaisa-al-2023",
@@ -1088,13 +1152,6 @@
    "fails": 0,
    "broken": false
   },
-  "https://resolver.sub.uni-goettingen.de/purl?gro-2/155770": {
-   "where": "guidelines: ipssm",
-   "status": "blocked",
-   "code": 403,
-   "fails": 0,
-   "broken": false
-  },
   "https://pubmed.ncbi.nlm.nih.gov/36724453/": {
    "where": "guidelines: iwg-mds-2023",
    "status": "ok",
@@ -1152,13 +1209,12 @@
    "broken": false,
    "final": "https://linkinghub.elsevier.com/retrieve/pii/S1470204514704425"
   },
-  "https://orbi.uliege.be/handle/2268/174646": {
+  "https://avesis.ankara.edu.tr/publication/details/71c76bc7-0108-4a63-9c14-cfceeccf28b8/oai": {
    "where": "guidelines: imwg-dx-2014",
-   "status": "fail",
-   "code": 0,
-   "fails": 1,
-   "broken": false,
-   "err": "[Errno -3] Temporary failure in name resolution"
+   "status": "ok",
+   "code": 200,
+   "fails": 0,
+   "broken": false
   },
   "https://pubmed.ncbi.nlm.nih.gov/27511158/": {
    "where": "guidelines: imwg-resp-2016",
@@ -1332,13 +1388,13 @@
    "broken": false,
    "final": "https://linkinghub.elsevier.com/retrieve/pii/S1470204524007150"
   },
-  "https://pure.amsterdamumc.nl/en/publications/f91a7887-d52a-4d50-a360-021cf63a874f": {
+  "https://kclpure.kcl.ac.uk/portal/en/publications/ab89a065-e5ac-4fd8-9185-8df877af069d": {
    "where": "guidelines: nonicans-2025",
    "status": "ok",
    "code": 200,
    "fails": 0,
    "broken": false,
-   "final": "https://pure.amsterdamumc.nl/en/publications/non-icans-neurological-complications-after-car-t-cell-therapies-r/"
+   "final": "https://kclpure.kcl.ac.uk/portal/en/publications/non-icans-neurological-complications-after-car-t-cell-therapies-r/"
   },
   "https://pubmed.ncbi.nlm.nih.gov/38252906/": {
    "where": "guidelines: cd20bs-2024",
@@ -1462,7 +1518,7 @@
    "code": 200,
    "fails": 0,
    "broken": false,
-   "final": "https://www.nature.com/articles/s41409-026-03061-2?error=cookies_not_supported&code=43d21a1f-ee34-44cb-97e6-8f9d81362ef2"
+   "final": "https://www.nature.com/articles/s41409-026-03061-2?error=cookies_not_supported&code=36d049a8-4263-4cdd-b0a4-1dc5a4ce6e18"
   },
   "https://pubmed.ncbi.nlm.nih.gov/37075273/": {
    "where": "guidelines: asco-vte-2023",
@@ -1764,6 +1820,34 @@
    "fails": 0,
    "broken": false
   },
+  "https://pubmed.ncbi.nlm.nih.gov/43034611/": {
+   "where": "guidelines: ebmt-cnsv-2026",
+   "status": "ok",
+   "code": 203,
+   "fails": 0,
+   "broken": false
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13769232/": {
+   "where": "guidelines: ebmt-cnsv-2026",
+   "status": "ok",
+   "code": 200,
+   "fails": 0,
+   "broken": false
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/43032334/": {
+   "where": "guidelines: ebmt-cnsb-2026",
+   "status": "ok",
+   "code": 203,
+   "fails": 0,
+   "broken": false
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13760377/": {
+   "where": "guidelines: ebmt-cnsb-2026",
+   "status": "ok",
+   "code": 200,
+   "fails": 0,
+   "broken": false
+  },
   "https://pubmed.ncbi.nlm.nih.gov/41766454/": {
    "where": "guidelines: idsa-vax-2025",
    "status": "ok",
@@ -1821,7 +1905,7 @@
    "fails": 0,
    "broken": false
   },
-  "https://academic.oup.com/eurheartj/article-pdf/43/41/4229/51099586/ehac244.pdf": {
+  "https://www.scopus.com/pages/publications/85139297152": {
    "where": "guidelines: esc-co-2022",
    "status": "blocked",
    "code": 403,
@@ -1878,13 +1962,13 @@
    "fails": 0,
    "broken": false
   },
-  "https://pure.eur.nl/en/publications/0dfad68c-4af6-4c5f-8f1c-9551a2b2837b": {
+  "https://scholarlypublications.universiteitleiden.nl/download/1887/4246889/1?col=81522199330002711": {
    "where": "guidelines: hfa-immuno-2024",
    "status": "ok",
    "code": 200,
    "fails": 0,
    "broken": false,
-   "final": "https://pure.eur.nl/en/publications/cardiovascular-toxicities-of-immune-therapies-for-cancera-scienti/"
+   "final": "https://eu-st01.ext.exlibrisgroup.com/31UKB_LEU/storage/alma/05/8C/38/48/24/06/3A/B6/24/B1/BA/2C/BD/79/21/38/1887_4246889_01.pdf?AccessRightAllowDownload=true&Expires=1796457211&Signature=HasYXehkkDz89azH~IfJfVkAmmlcIHzoMLdikzBYR81nJiNKTcXJLqO1jk31F7RajA8tK6cnIIMcp68M5Fe26sXAC699VHLgMWZ9Ca-e3ZRQ0FSi44t9cCkNmz78xaHg~7SjWle8dj9fWDa4hhbLA76cRg3I-p7goGKPCqBG~RjabLNka6H5uD-HbQ6WwAhUuqCx4XAUuTc8H3Un8nuZULdvHLH994b-0zCDMnqqcJRI7K3xznvbdYRFmQ4rPrgocWfhq10yTXP4VAmHAziRKFXmyG9rYI3EbaP4PL567dBy2GrMM6t3PlpGL~NBbqQ1WjdqvWoiRm3DgEerhwBCMQ__&Key-Pair-Id=APKAJ72OZCZ36VGVASIA"
   },
   "https://pubmed.ncbi.nlm.nih.gov/27918725/": {
    "where": "guidelines: asco-card-2017",
@@ -1921,13 +2005,12 @@
    "fails": 0,
    "broken": false
   },
-  "https://doi.org/10.1016/j.jocmr.2026.102818": {
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13769059/": {
    "where": "guidelines: scmr-co-2026",
    "status": "ok",
    "code": 200,
    "fails": 0,
-   "broken": false,
-   "final": "https://linkinghub.elsevier.com/retrieve/pii/S1097664726001365"
+   "broken": false
   },
   "https://pubmed.ncbi.nlm.nih.gov/31162104/": {
    "where": "guidelines: imwg-img-2019",
@@ -2215,10 +2298,10 @@
    "fails": 0,
    "broken": false
   },
-  "https://doi.org/10.1182/bloodadvances.2025015950": {
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13743953/": {
    "where": "guidelines: ash-iron-2026",
-   "status": "blocked",
-   "code": 403,
+   "status": "ok",
+   "code": 200,
    "fails": 0,
    "broken": false
   },
@@ -2277,7 +2360,7 @@
    "code": 200,
    "fails": 0,
    "broken": false,
-   "final": "https://login.microsoftonline.com:443/55a89906-c710-436b-bc44-4c590cb67c4a/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQURtMlRxQXBmTk1jWmFHYTRVYytIOVhqRDBpNnhncVcrem9Rc2R2amRnamxuZjNFR1oveWxadnlFeFNKTTg2ZHNYWUtwbEtUemV5MW5vYkRQeFhLSGN6eUZnM1ovdFNYU3QzRkUwbytwcnpZY3Zzck5DU3pJeENkODEyVm9WWEFYZ0FBQUJoWlJqbXB2d0FYaDJGMlZ6M3djR2dSODVsUm1ZeiszaHc9In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1EbTJUcUFwZk5NY1phR2E0VWMrSDlYakQwaTZ4Z3FXK3pvUXNkdmpkZ2psbmYzRUdaL3lsWnZ5RXhTSk04NmRzUT09IiwieSI6IkFBQUFNSFlLcGxLVHpleTFub2JEUHhYS0hjenlGZzNaL3RTWFN0M0ZFMG8rcHJ6WWN2c3JOQ1N6SXhDZDgxMlZvVlhBWGc9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=DF9CA515624985D80618ECAA21F93C1F4FAFA9F6B4130660%2D91355F2746EB944BEC2E5F86FCB7E4C8397FAECC0A2482030E8B6F9215F964B4&redirect%5Furi=https%3A%2F%2Ftjuv%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFBTDVYZ0FBQUJSSUpzM3pLRHRialRyR0ZNQ0VaQkdwdWFjTXVOUnNHTXJvQlFSR25Rd2Y4b3N3QUpSSkNsTmM5M1dLZzd5dEpObTFTTFhSZUdJZ2xrVDZTd2s3TXpPamZEcCUyQnRQM0hPWE9iZDB0V3prQzM0TmNwNHRxRHQ5ZHVqdXZVeW14ZXE1UTdiZGxIQkF2Mno1cndGZEhzVEpmUUtna3doSCUyRmpidWtsWWUyRG4xJTJCWGtaQ0hySU9WVjRlV2ZFamZqbjFIcmtOemdCelloNm1lTlVJZ2xTY2NYUE81RlllNXB1ZUs5ajljYVNKJTJGWTBhVnc1cTdMSSUyRk1QZ1FpQXpEcjM4TkZpRkRZNnF0bDlNbUFqalhDMk5OR1BxamVVWnVzdUpPcTJuSnNWaiUyRnJiVUY3Nkt5R3dLaUpWMG4xdlVBNFlpVjUxQ1ppN1U0N1NHMXNndHRYbFJaVVVZT1pVTlBtZDFLd2NUb3hxaXVGYVBmYXhnaCUyQmtzMFQ2aUxXbnY0eg&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=d7d754a2%2De014%2D0001%2D4f96%2D4c8d363d5427"
+   "final": "https://login.microsoftonline.com:443/55a89906-c710-436b-bc44-4c590cb67c4a/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQUMxbVJJUmhCVHJpejRoc3lCQ0JDMkk3SktDQkhZZVJwZFVReGFWQUtDSWM0ZXdrTTBTZjlHbUtId2d0YVFqNGp2bVhSMXNtUEhSckorYkpKeUpvS3pYT0l0L0V3dzIwaHhuRkVpbHVZajhhSVMxQjN6V3JaRXZTc2FtWjlnU1FQZ0FBQUJoZWZ1NWxTVytCL01lWWJSMFp3aHJUdlh3VklXUC84bTg9In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1DMW1SSVJoQlRyaXo0aHN5QkNCQzJJN0pLQ0JIWWVScGRVUXhhVkFLQ0ljNGV3a00wU2Y5R21LSHdndGFRajRqZz09IiwieSI6IkFBQUFNUG1YUjFzbVBIUnJKK2JKSnlKb0t6WE9JdC9Fd3cyMGh4bkZFaWx1WWo4YUlTMUIzeldyWkV2U3NhbVo5Z1NRUGc9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=757FB8FA3E2DBA5A4B045B660703612FF0F4D858103B461A%2DC462C7B7FC5303FD9A729EB575FB42EAE354A9D0F8B5A76F10DDCF3AC8DF7FF3&redirect%5Furi=https%3A%2F%2Ftjuv%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFBTDVYZ0FBQUJSSUpzM3pLRHRialRyR0ZNQ0VaQkdwdWFjTXVEZDNIWlhUMWxWRnI4ZktXcTU3UlR2QW5MSlJLM1MzRFVabXRHQ0NFZ1QlMkIxaHI1OU9CZjZYYUJkSVVqMElqNHpuc3RMeG9LU0JJeFN3Q09GOE9TSHJ0T21RbE0yZU9UWHpUa1YwMld0TnNVRHR5QzI1WnRKbjZZc3RGeHoySUdqUCUyQnolMkZ0Y1lSNWZDOXRYZElST1UlMkZyJTJGSGd2N2JzYzZUZlNlMGtzWlIlMkZjUE9jaWZBN3RMM3A2ZzlVY1E3UmJtNzJLTjdqR1IlMkJrNE9DYmJQcDVyYVVkaFcwWXFLYWdXRU10N051NkFpb2kwcTNNQUJ2WjFVQiUyRlBFcDBTdlhBOU1wR0pzanhvRndESGJUd0olMkZJJTJCOHklMkIwd3BRdnpYTmElMkJPNUgwMXZ0NERZU3hid1AyY2RVWEpGZnRvRjc2WGtlJTJGZHNmU05pcVdBV0xwQ2IwampMMVo2cmRSTmRIakdW&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=797255a2%2D3058%2D0001%2D4f96%2D40b3ed42f207"
   },
   "http://atlasgeneticsoncology.org/": {
    "where": "tools / Genetics and molecular biology: Atlas of Genetics and Cytogenetics in Oncology and Haematology",
@@ -2393,7 +2476,7 @@
    "code": 200,
    "fails": 0,
    "broken": false,
-   "final": "https://sso.hematology.org/oauth2/default/v1/authorize?client_id=0oa1xzy67us26PxT3358&redirect_uri=https%3A%2F%2Fimagebank.hematology.org%2F&response_mode=form_post&response_type=code%20id_token&scope=openid%20profile&state=OpenIdConnect.AuthenticationProperties%3D-O2ZkOIenEAW5RY81-ukjoesI-TAFQOmlDuKe0fj7F979E13DG8PhxlWCXVIhWPRkLUaY8VqfkivReHvYo0Lif4YnqnFmhEtIlUDXIpGvIJm1h5myXO4O4OBkwv-lPMowmVeSZzVC65_OSbT5vIziIIMnUDM2X3fhN1tjavEL9Bt85jaiMEBvx7gh0OlQ3JcrWZA6iZCNnkTSEDnE6quXcziz1A5lG0rl7BI2Le5fME&nonce=639318882695481463.NDZjMDNkNmUtYThiNC00MTkzLWJiNTMtNzI2YjE2NzI0MTQwYTMxNDAzMjEtYmViNi00ODZhLWI4YzQtMjE2ZmJiNmYxYTI3&x-client-SKU=ID_NET461&x-client-ver=5.3.0.0"
+   "final": "https://sso.hematology.org/oauth2/default/v1/authorize?client_id=0oa1xzy67us26PxT3358&redirect_uri=https%3A%2F%2Fimagebank.hematology.org%2F&response_mode=form_post&response_type=code%20id_token&scope=openid%20profile&state=OpenIdConnect.AuthenticationProperties%3DLEPuHYc0FZs_POTrQRBWai5gHS8uu-bwbIE8J40iugXvNbzIUxgIUpKRF_TvcowSj3IdeOkV09wFLu0lDUi0fSJ06T4_-FwMQrP4Ig4CcG1GktltcKcRIHY_wUZZ-MXCDSjMs6CgJ3u_fjPTtPJ83NNN2xPonZdcjy6w1Orxc94MNBPIUBDrPzof7WqsIT530suMDvbzvpbyohq9E6pgdfeYox3cn0xVwEHMP-aY3SY&nonce=639320504140336639.N2U1OTA0ZTItZDhiNi00OTZhLWJlNDItZWRkYTBhNGU2ZDg0NWVkYzQ3M2YtZThmMy00YzhlLWE2MzEtODA5MDQ1NmM3MWIz&x-client-SKU=ID_NET461&x-client-ver=5.3.0.0"
   },
   "http://library.jefferson.edu/scott.cfm": {
    "where": "edu / ASH and journals: Jefferson library",
@@ -2555,8 +2638,8 @@
    "where": "calc / HLH: HScore (HLH probability)",
    "status": "fail",
    "code": 404,
-   "fails": 1,
-   "broken": false
+   "fails": 2,
+   "broken": true
   },
   "https://www.andresferber.org/uploads/5/6/7/1/56718329/204_hlh_diagnostic_criteria.png": {
    "where": "calc / HLH: HLH-2004 diagnostic criteria",
