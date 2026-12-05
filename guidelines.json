@@ -8,7 +8,6 @@
   "42984215",
   "42987260",
   "42989374",
-  "42999947",
   "43003889",
   "43009053",
   "43015946",
@@ -367,9 +366,9 @@
    "d": "2026-12",
    "cite": "Blood Adv 2026;10(23):8035-8063",
    "doi": "10.1182/bloodadvances.2026021650",
-   "pmc": "",
+   "pmc": "PMC13834897",
    "au": "Stein BL",
-   "free": "publisher"
+   "free": "pmc"
   },
   {
    "k": "eln-mpn-2018",
@@ -1372,6 +1371,23 @@
    "pmc": "PMC9479027",
    "au": "Campo E",
    "free": "pmc"
+  },
+  {
+   "k": "isa-nom-2026",
+   "c": "crit",
+   "s": "Classification",
+   "n": "ISA Nomenclature Committee 2026: amyloid fibril protein nomenclature",
+   "o": "ISA",
+   "p": "42999947",
+   "x": "Standard names and abbreviations for amyloid fibril proteins, including the 19 human systemic types.",
+   "t": "Amyloid nomenclature 2026: update, novel proteins, and discussion of intracellular aggregates and toxicity. Recommendations by the International Society of Amyloidosis Nomenclature Committee",
+   "j": "Amyloid",
+   "d": "2026-11",
+   "cite": "Amyloid 2026;33(4):450-460",
+   "doi": "10.1080/13506129.2026.2754262",
+   "pmc": "",
+   "au": "Buxbaum JN",
+   "free": "publisher"
   },
   {
    "k": "ipssm",

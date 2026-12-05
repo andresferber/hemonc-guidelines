@@ -112,6 +112,7 @@ dict(k="who5-my", c="crit", s="Classification", n="WHO 5th edition: myeloid and 
 dict(k="who5-ly", c="crit", s="Classification", n="WHO 5th edition: lymphoid neoplasms", o="WHO", p="35732829", x="WHO-HAEM5 lymphoid classification."),
 dict(k="icc-my", c="crit", s="Classification", n="International Consensus Classification (ICC): myeloid neoplasms and acute leukemias", o="ICC", p="35767897", x="The parallel 2022 ICC myeloid classification."),
 dict(k="icc-ly", c="crit", s="Classification", n="International Consensus Classification (ICC): mature lymphoid neoplasms", o="ICC", p="35653592", x="The parallel 2022 ICC lymphoid classification."),
+dict(k="isa-nom-2026", c="crit", s="Classification", n="ISA Nomenclature Committee 2026: amyloid fibril protein nomenclature", o="ISA", p="42999947", x="Standard names and abbreviations for amyloid fibril proteins, including the 19 human systemic types."),
 dict(k="ipssm", c="crit", s="Risk", n="IPSS-M: Molecular International Prognostic Scoring System for MDS", o="IWG-PM", p="38319256", x="Molecular risk model for MDS."),
 dict(k="iwg-mds-2023", c="crit", s="Response", n="IWG 2023 response criteria for higher-risk MDS", o="IWG", p="36724453", x="Revised response definitions for higher-risk MDS."),
 dict(k="blast-2026", c="crit", s="Response", n="EHA/ELN: reporting blast percentage for response in acute leukemias", o="EHA / ELN", p="40905082", x="Standardizing blast counts used to define response."),
