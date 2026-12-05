@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-05 06:54 UTC",
+ "checked": "2026-12-05 14:20 UTC",
  "summary": {
-  "ok": 357,
+  "ok": 358,
   "blocked": 57,
-  "fail": 1,
+  "fail": 2,
   "broken": 1
  },
  "links": {
@@ -245,11 +245,11 @@
    "fails": 0,
    "broken": false
   },
-  "https://doi.org/10.1182/bloodadvances.2026021650": {
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834897/": {
    "where": "guidelines: ash-mf-2026",
-   "status": "blocked",
-   "code": 403,
-   "fails": 0,
+   "status": "fail",
+   "code": 404,
+   "fails": 1,
    "broken": false
   },
   "https://pubmed.ncbi.nlm.nih.gov/29515238/": {
@@ -777,7 +777,7 @@
    "code": 200,
    "fails": 0,
    "broken": false,
-   "final": "https://www.nature.com/articles/s41571-025-01041-x?error=cookies_not_supported&code=d22fc176-4073-4656-8ce4-a681fb99f122"
+   "final": "https://www.nature.com/articles/s41571-025-01041-x?error=cookies_not_supported&code=cf60a22e-b63d-4920-9a78-9d0c3c97c0fa"
   },
   "https://pubmed.ncbi.nlm.nih.gov/42994960/": {
    "where": "guidelines: sitc-mm-2026",
@@ -1135,6 +1135,20 @@
    "where": "guidelines: icc-ly",
    "status": "ok",
    "code": 200,
+   "fails": 0,
+   "broken": false
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/42999947/": {
+   "where": "guidelines: isa-nom-2026",
+   "status": "ok",
+   "code": 203,
+   "fails": 0,
+   "broken": false
+  },
+  "https://doi.org/10.1080/13506129.2026.2754262": {
+   "where": "guidelines: isa-nom-2026",
+   "status": "blocked",
+   "code": 403,
    "fails": 0,
    "broken": false
   },
@@ -1518,7 +1532,7 @@
    "code": 200,
    "fails": 0,
    "broken": false,
-   "final": "https://www.nature.com/articles/s41409-026-03061-2?error=cookies_not_supported&code=36d049a8-4263-4cdd-b0a4-1dc5a4ce6e18"
+   "final": "https://www.nature.com/articles/s41409-026-03061-2?error=cookies_not_supported&code=d3c067b2-3510-4cd3-aeb1-8fe2db665d4e"
   },
   "https://pubmed.ncbi.nlm.nih.gov/37075273/": {
    "where": "guidelines: asco-vte-2023",
@@ -1968,7 +1982,7 @@
    "code": 200,
    "fails": 0,
    "broken": false,
-   "final": "https://eu-st01.ext.exlibrisgroup.com/31UKB_LEU/storage/alma/05/8C/38/48/24/06/3A/B6/24/B1/BA/2C/BD/79/21/38/1887_4246889_01.pdf?AccessRightAllowDownload=true&Expires=1796457211&Signature=HasYXehkkDz89azH~IfJfVkAmmlcIHzoMLdikzBYR81nJiNKTcXJLqO1jk31F7RajA8tK6cnIIMcp68M5Fe26sXAC699VHLgMWZ9Ca-e3ZRQ0FSi44t9cCkNmz78xaHg~7SjWle8dj9fWDa4hhbLA76cRg3I-p7goGKPCqBG~RjabLNka6H5uD-HbQ6WwAhUuqCx4XAUuTc8H3Un8nuZULdvHLH994b-0zCDMnqqcJRI7K3xznvbdYRFmQ4rPrgocWfhq10yTXP4VAmHAziRKFXmyG9rYI3EbaP4PL567dBy2GrMM6t3PlpGL~NBbqQ1WjdqvWoiRm3DgEerhwBCMQ__&Key-Pair-Id=APKAJ72OZCZ36VGVASIA"
+   "final": "https://eu-st01.ext.exlibrisgroup.com/31UKB_LEU/storage/alma/05/8C/38/48/24/06/3A/B6/24/B1/BA/2C/BD/79/21/38/1887_4246889_01.pdf?AccessRightAllowDownload=true&Expires=1796483978&Signature=moBNc3aYrBBjWUo5Nky5aMi-1ibRB9p6huQblB0pHnigYLQ79LeT5Njc0yAjoLYzaBDcYIjwzCingesUlRNep0LYw-O-HBEfVftID6VvVasMGfjb4Tw01YxGjaqOZk-uUXvEbYG1mGiVSO1xD4UzVyOVPZU7~hL37Tqb5IqlvTrWEkCbKF39Oc5p5BTMMFqV-15sLpFQ7J~KLigXGkXN6x-OcRbMsqUT4vwmHcXuNR6ySSfzGOdo165IuE7z11Fdl7K-T~ohJjZx~BUirgh8QXi-qUfLdB-fFtstCSWJicQJJkvrvYP7H5SQpmBNMMroue8oRImowKtjKB1g1ZmWrQ__&Key-Pair-Id=APKAJ72OZCZ36VGVASIA"
   },
   "https://pubmed.ncbi.nlm.nih.gov/27918725/": {
    "where": "guidelines: asco-card-2017",
@@ -2360,7 +2374,7 @@
    "code": 200,
    "fails": 0,
    "broken": false,
-   "final": "https://login.microsoftonline.com:443/55a89906-c710-436b-bc44-4c590cb67c4a/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQUMxbVJJUmhCVHJpejRoc3lCQ0JDMkk3SktDQkhZZVJwZFVReGFWQUtDSWM0ZXdrTTBTZjlHbUtId2d0YVFqNGp2bVhSMXNtUEhSckorYkpKeUpvS3pYT0l0L0V3dzIwaHhuRkVpbHVZajhhSVMxQjN6V3JaRXZTc2FtWjlnU1FQZ0FBQUJoZWZ1NWxTVytCL01lWWJSMFp3aHJUdlh3VklXUC84bTg9In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1DMW1SSVJoQlRyaXo0aHN5QkNCQzJJN0pLQ0JIWWVScGRVUXhhVkFLQ0ljNGV3a00wU2Y5R21LSHdndGFRajRqZz09IiwieSI6IkFBQUFNUG1YUjFzbVBIUnJKK2JKSnlKb0t6WE9JdC9Fd3cyMGh4bkZFaWx1WWo4YUlTMUIzeldyWkV2U3NhbVo5Z1NRUGc9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=757FB8FA3E2DBA5A4B045B660703612FF0F4D858103B461A%2DC462C7B7FC5303FD9A729EB575FB42EAE354A9D0F8B5A76F10DDCF3AC8DF7FF3&redirect%5Furi=https%3A%2F%2Ftjuv%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFBTDVYZ0FBQUJSSUpzM3pLRHRialRyR0ZNQ0VaQkdwdWFjTXVEZDNIWlhUMWxWRnI4ZktXcTU3UlR2QW5MSlJLM1MzRFVabXRHQ0NFZ1QlMkIxaHI1OU9CZjZYYUJkSVVqMElqNHpuc3RMeG9LU0JJeFN3Q09GOE9TSHJ0T21RbE0yZU9UWHpUa1YwMld0TnNVRHR5QzI1WnRKbjZZc3RGeHoySUdqUCUyQnolMkZ0Y1lSNWZDOXRYZElST1UlMkZyJTJGSGd2N2JzYzZUZlNlMGtzWlIlMkZjUE9jaWZBN3RMM3A2ZzlVY1E3UmJtNzJLTjdqR1IlMkJrNE9DYmJQcDVyYVVkaFcwWXFLYWdXRU10N051NkFpb2kwcTNNQUJ2WjFVQiUyRlBFcDBTdlhBOU1wR0pzanhvRndESGJUd0olMkZJJTJCOHklMkIwd3BRdnpYTmElMkJPNUgwMXZ0NERZU3hid1AyY2RVWEpGZnRvRjc2WGtlJTJGZHNmU05pcVdBV0xwQ2IwampMMVo2cmRSTmRIakdW&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=797255a2%2D3058%2D0001%2D4f96%2D40b3ed42f207"
+   "final": "https://login.microsoftonline.com:443/55a89906-c710-436b-bc44-4c590cb67c4a/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQVB4VnZ4NFV0WmZYQ1JHaW1TVnQ5TWFZR01WQ2k0STJrYXlHTzBBcytiajhNdy9mdjR1VkZKbVpTTW0xSGFVeXFqQkpubjlnczhkWS95THFxcHE5WCtWTXJjWllSeEg1NjJoMm1jbzhMb2pBSk5XUHNmWjc2L3JEZjZBcHQyWmM1QUFBQUJqVjIyMW9xUlJQeXF4cHZ5QnlFMFBvTitBMkxyRHNiSjQ9In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1QeFZ2eDRVdFpmWENSR2ltU1Z0OU1hWUdNVkNpNEkya2F5R08wQXMrYmo4TXcvZnY0dVZGSm1aU01tMUhhVXlxZz09IiwieSI6IkFBQUFNREJKbm45Z3M4ZFkveUxxcXBxOVgrVk1yY1pZUnhINTYyaDJtY284TG9qQUpOV1BzZlo3Ni9yRGY2QXB0MlpjNUE9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=0B8BFFAAAAE9D9AB11CB6518E4DCC06047ECEBD6D5517F2F%2D6A5E20ABC7896EACDC6DFAA5618DF09F988A2CCD0FA898BC1E20523C88B3AC3D&redirect%5Furi=https%3A%2F%2Ftjuv%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFBTDVYZ0FBQUJSSUpzM3pLRHRialRyR0ZNQ0VaQkdwdWFjTXVNNnVCVyUyRklIaEpBZzlDYXVleGNhcUxWN21LOWZaT1RJYVB3Y0UyZ1czN1JSS2hiVGdiMG1lcmUxaE1la2dwRnYxSnglMkZNWWlQMnlnbzZxYXFWVXR6WSUyQjhwN1FpZVFSY296WnRvcUR3REkxRWlRZDJuNEduTm5LQUlET1k1eHVpcm5VZXlVUmhWS09DbmdIUnpWNVBqWnNkSGhuUnFTWEVjUTYwcVMzVjdlSU03dHprRVR1QWxUNVhLSmRKcU1Tem16R2o1RlBVTWpDWERldTBvUlg2WTJEWFQlMkY0RmtzNjhXeWtxSFdSYUhTQVBRSXQlMkJjZTl6eUhuanNrV0h6cHpBUEJyeG1PZ09YVlV1R0pYNldFZ2hkVXVFJTJCJTJGbkticHolMkJBdTBnJTJCUG5WaVZJMXlPTXJpMlQ1dW5FMVpQMlI4cEkyUFRsT0JoMGVEOWFXYWUlMkY1MjZCJTJCeTd6RmRMcjRVSlFv&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=008c55a2%2Da02a%2D0001%2D4f96%2D4bda2eb209d6"
   },
   "http://atlasgeneticsoncology.org/": {
    "where": "tools / Genetics and molecular biology: Atlas of Genetics and Cytogenetics in Oncology and Haematology",
@@ -2476,7 +2490,7 @@
    "code": 200,
    "fails": 0,
    "broken": false,
-   "final": "https://sso.hematology.org/oauth2/default/v1/authorize?client_id=0oa1xzy67us26PxT3358&redirect_uri=https%3A%2F%2Fimagebank.hematology.org%2F&response_mode=form_post&response_type=code%20id_token&scope=openid%20profile&state=OpenIdConnect.AuthenticationProperties%3DLEPuHYc0FZs_POTrQRBWai5gHS8uu-bwbIE8J40iugXvNbzIUxgIUpKRF_TvcowSj3IdeOkV09wFLu0lDUi0fSJ06T4_-FwMQrP4Ig4CcG1GktltcKcRIHY_wUZZ-MXCDSjMs6CgJ3u_fjPTtPJ83NNN2xPonZdcjy6w1Orxc94MNBPIUBDrPzof7WqsIT530suMDvbzvpbyohq9E6pgdfeYox3cn0xVwEHMP-aY3SY&nonce=639320504140336639.N2U1OTA0ZTItZDhiNi00OTZhLWJlNDItZWRkYTBhNGU2ZDg0NWVkYzQ3M2YtZThmMy00YzhlLWE2MzEtODA5MDQ1NmM3MWIz&x-client-SKU=ID_NET461&x-client-ver=5.3.0.0"
+   "final": "https://sso.hematology.org/oauth2/default/v1/authorize?client_id=0oa1xzy67us26PxT3358&redirect_uri=https%3A%2F%2Fimagebank.hematology.org%2F&response_mode=form_post&response_type=code%20id_token&scope=openid%20profile&state=OpenIdConnect.AuthenticationProperties%3D3cEHFSB9uwfdoLl2fBtGJbk-Lo5CUJBy9n7qQm12VUAE4zi7ETsBuVxoMtKRvWdtnlTgjZPAL_HP_iRPsY8qDOsjlZVoHuSl8cwBFEEs7Vj6VYTaUduxTFlF38yfyFFGwJRpcMnjg2sAMJbZco8cBrnHnXNrkSok0Bf4K6mSI9dyQACIKGvIKK3rVEREgcU3H998iHxu2s0vsN9mQOmWfy7ZFvAsJkIacVxVmvio1E8&nonce=639320771807813465.OThkMGUwODAtYmI4YS00YTVmLWI3YWMtMTJkMDRmNWY1ZWMyM2QzN2JmMmYtOGU0Ny00MzM4LTgzZGUtMTYzNGNhZDNiYzNk&x-client-SKU=ID_NET461&x-client-ver=5.3.0.0"
   },
   "http://library.jefferson.edu/scott.cfm": {
    "where": "edu / ASH and journals: Jefferson library",
@@ -2638,7 +2652,7 @@
    "where": "calc / HLH: HScore (HLH probability)",
    "status": "fail",
    "code": 404,
-   "fails": 2,
+   "fails": 3,
    "broken": true
   },
   "https://www.andresferber.org/uploads/5/6/7/1/56718329/204_hlh_diagnostic_criteria.png": {
