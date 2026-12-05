@@ -34,6 +34,10 @@ care, fertility and pregnancy, benign hematology relevant to cancer care).
    - Keep each category focused: when a category exceeds ~25 entries, retire older items
      that are fully superseded. Andres chose (2026-11-06) to keep all Lymphoid entries even
      above ~25 (28 at that date): do not trim Lymphoid for size, and do not ask again.
+   - Ask first (Andres, 2026-12-05): society nomenclature, classification or definition
+     updates that are not treatment guidelines (e.g. ISA amyloid nomenclature) are neither
+     added nor skipped. List them in the summary under "For your decision" with the PubMed
+     link, journal and first author, and do not add them to `dismissed`.
 4. Verify every new PMID: title, journal, first author and that it is the guideline itself
    (not a commentary, summary or erratum). Read the abstract before writing the note.
 5. Add any skipped PubMed IDs that the live feed keeps showing (e.g. pediatric, regional,
