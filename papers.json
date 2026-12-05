@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04 19:26 UTC",
+ "built": "2026-12-05 18:57 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -191,7 +191,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   {
    "key": "nejm",
@@ -363,7 +363,7 @@
      "p": "42981572"
     }
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   {
    "key": "leuk",
@@ -375,11 +375,19 @@
    ],
    "items": [
     {
+     "t": "ATP synthase inhibition by bedaquiline eliminates leukemia stem cells by inducing differentiation in acute myeloid leukemia",
+     "u": "https://www.nature.com/articles/s41419-026-09477-4",
+     "j": "Cell Death Dis",
+     "d": "2026-12-05",
+     "a": ""
+    },
+    {
      "t": "Genomics of acute myeloid leukemia at diagnosis and remission",
      "u": "https://www.nature.com/articles/s41467-026-79144-x",
      "j": "Nat Commun",
      "d": "2026-12-04",
-     "a": ""
+     "a": "Yu K et al.",
+     "p": "43139813"
     },
     {
      "t": "RAS-mutant clones and leukemic tissue infiltration in extramedullary acute myeloid leukemia",
@@ -512,17 +520,9 @@
      "d": "2026-11-12",
      "a": "Geßner A et al.",
      "p": "43020918"
-    },
-    {
-     "t": "Mediator kinase inhibition exposes a transcriptional vulnerability and synergizes with venetoclax in AML",
-     "u": "https://www.nature.com/articles/s41375-026-03173-0",
-     "j": "Leukemia",
-     "d": "2026-11-11",
-     "a": "Aitchedji C et al.",
-     "p": "43015369"
     }
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   {
    "key": "nhl",
@@ -533,6 +533,13 @@
     "https://www.nature.com/subjects/non-hodgkin-lymphoma"
    ],
    "items": [
+    {
+     "t": "Mantle cell lymphoma: molecular pathogenesis and therapeutic vulnerabilities",
+     "u": "https://www.nature.com/articles/s41408-026-01668-8",
+     "j": "Blood Cancer J",
+     "d": "2026-12-05",
+     "a": ""
+    },
     {
      "t": "Autocrine IFN-α signaling supports viability of B cells transformed by Epstein–Barr virus via suppressing viral replication",
      "u": "https://www.nature.com/articles/s41420-026-03465-5",
@@ -677,16 +684,9 @@
      "d": "2026-10-23",
      "a": "Budka J et al.",
      "p": "42919964"
-    },
-    {
-     "t": "Evaluation of gene expression assays to classify large B-cell lymphoma by molecular subtype using formalin-fixed paraffin-embedded tumor biopsies",
-     "u": "https://www.nature.com/articles/s41408-026-01640-6",
-     "j": "Blood Cancer J",
-     "d": "2026-10-19",
-     "a": ""
     }
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   {
    "key": "hl",
@@ -850,7 +850,7 @@
      "p": "40295827"
     }
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   {
    "key": "mm",
@@ -866,14 +866,16 @@
      "u": "https://www.nature.com/articles/s41591-026-04769-w",
      "j": "Nat Med",
      "d": "2026-12-04",
-     "a": ""
+     "a": "Rasche L et al.",
+     "p": "43139894"
     },
     {
      "t": "Redirecting immunity to redefine therapy: the bispecific antibody era in multiple myeloma and non-Hodgkin lymphoma",
      "u": "https://www.nature.com/articles/s41408-026-01687-5",
      "j": "Blood Cancer J",
      "d": "2026-12-04",
-     "a": ""
+     "a": "Zanwar S et al.",
+     "p": "43139803"
     },
     {
      "t": "Myeloma precursors are associated with suboptimal immune responses to vaccination: Results of the IMPACT study",
@@ -1001,7 +1003,7 @@
      "p": "42897348"
     }
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   {
    "key": "mpn",
@@ -1171,7 +1173,7 @@
      "p": "42675140"
     }
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   {
    "key": "mds",
@@ -1332,7 +1334,7 @@
      "p": "42575953"
     }
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   {
    "key": "ba",
@@ -1343,6 +1345,15 @@
     "https://ashpublications.org/bloodadvances"
    ],
    "items": [
+    {
+     "t": "Durable responses with fixed-duration mosunetuzumab plus polatuzumab vedotin in large B cell lymphoma: 3-year follow-up",
+     "u": "https://doi.org/10.1182/bloodadvances.2026020734",
+     "p": "43138542",
+     "j": "Blood Adv",
+     "d": "2026-12-04",
+     "a": "Kamdar M et al.",
+     "ty": ""
+    },
     {
      "t": "Minimal residual disease positivity 3 months post ciltacabtagene autoleucel identifies patients at risk of early relapse",
      "u": "https://doi.org/10.1182/bloodadvances.2026021129",
@@ -1513,18 +1524,9 @@
      "d": "2026-11-25",
      "a": "Manier S et al.",
      "ty": ""
-    },
-    {
-     "t": "Building a Career in Hemostasis and Thrombosis",
-     "u": "https://doi.org/10.1182/bloodadvances.2026022468",
-     "p": "43084849",
-     "j": "Blood Adv",
-     "d": "2026-11-25",
-     "a": "Lim MY et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   {
    "key": "aacr",
@@ -1716,7 +1718,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   {
    "key": "jco",
@@ -1727,6 +1729,15 @@
     "https://ascopubs.org/journal/jco"
    ],
    "items": [
+    {
+     "t": "Radiation Therapy and Endocrine Therapy in Early Breast Cancer: A Systematic Review of Safety and Sequencing",
+     "u": "https://doi.org/10.1200/JCO-26-00256",
+     "p": "43138519",
+     "j": "J Clin Oncol",
+     "d": "2026-12-04",
+     "a": "Meattini I et al.",
+     "ty": "Review"
+    },
     {
      "t": "Expanding Therapeutic Strategies in Metastatic Androgen Pathway Modulator-Resistant Prostate Cancer",
      "u": "https://doi.org/10.1200/JCO-26-01333",
@@ -1897,18 +1908,9 @@
      "d": "2026-11-20",
      "a": "Leonetti A et al.",
      "ty": ""
-    },
-    {
-     "t": "Partial-Breast Irradiation Versus Whole-Breast Irradiation for Low-Risk Invasive Breast Carcinoma: 5-Year Results of the Multicenter, Randomized, Phase III IRMA Trial",
-     "u": "https://doi.org/10.1200/JCO-26-00969",
-     "p": "43044095",
-     "j": "J Clin Oncol",
-     "d": "2026-11-17",
-     "a": "Meduri B et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   }
  ]
 }
