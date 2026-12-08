@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08 00:02 UTC",
+ "built": "2026-12-08 22:04 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -393,7 +393,8 @@
      "u": "https://www.nature.com/articles/s41375-026-03193-w",
      "j": "Leukemia",
      "d": "2026-12-07",
-     "a": ""
+     "a": "Liu K et al.",
+     "p": "43149710"
     },
     {
      "t": "ATP synthase inhibition by bedaquiline eliminates leukemia stem cells by inducing differentiation in acute myeloid leukemia",
@@ -860,6 +861,13 @@
    ],
    "items": [
     {
+     "t": "Plasma cell identity escape is associated with resistance to anti-BCMA T cell-redirecting therapy in multiple myeloma",
+     "u": "https://www.nature.com/articles/s41588-026-02869-4",
+     "j": "Nat Genet",
+     "d": "2026-12-08",
+     "a": ""
+    },
+    {
      "t": "Post-CAR T enterocolitis and the risks of living drugs",
      "u": "https://www.nature.com/articles/s41591-026-04769-w",
      "j": "Nat Med",
@@ -991,14 +999,6 @@
      "d": "2026-10-21",
      "a": "Ashby M et al.",
      "p": "42907484"
-    },
-    {
-     "t": "Molecular predictors of minimal residual disease in newly diagnosed multiple myeloma treated with quadruplet therapy",
-     "u": "https://www.nature.com/articles/s41591-026-04692-0",
-     "j": "Nat Med",
-     "d": "2026-10-19",
-     "a": "Magrangeas F et al.",
-     "p": "42897348"
     }
    ],
    "updated": "2026-12-08"
@@ -1536,6 +1536,24 @@
    ],
    "items": [
     {
+     "t": "Integrated Spatial Analysis of Atomic Force Microscopy and Transcriptomics Dissects Biophysical Properties of Tumor Ecosystems",
+     "u": "https://doi.org/10.1158/0008-5472.CAN-25-1550",
+     "p": "43152757",
+     "j": "Cancer Res",
+     "d": "2026-12-08",
+     "a": "Luthria K et al.",
+     "ty": ""
+    },
+    {
+     "t": "Targeting TNF-α-Mediated Microglia-Glioma Crosstalk at the Invasive Front Inhibits Glioblastoma Progression",
+     "u": "https://doi.org/10.1158/0008-5472.CAN-26-1734",
+     "p": "43152611",
+     "j": "Cancer Res",
+     "d": "2026-12-08",
+     "a": "Zhang XN et al.",
+     "ty": ""
+    },
+    {
      "t": "Carnitine-Linked Metabolism in Cancer: A Context-Dependent Tumor-Host Therapeutic Axis",
      "u": "https://doi.org/10.1158/0008-5472.CAN-26-3667",
      "p": "43137458",
@@ -1695,24 +1713,6 @@
      "j": "Cancer Res",
      "d": "2026-11-16",
      "a": "Xu Z et al.",
-     "ty": ""
-    },
-    {
-     "t": "RNA-Bound MYBL2 Engages the Oncogenic Transcription Factors MAFG and FRA1 to Promote Melanoma Progression",
-     "u": "https://doi.org/10.1158/0008-5472.CAN-26-4122",
-     "p": "43024359",
-     "j": "Cancer Res",
-     "d": "2026-11-13",
-     "a": "Wang K et al.",
-     "ty": ""
-    },
-    {
-     "t": "Compartment-Resolved Profiling Identifies Shared Stromal Programs and Clarifies Molecular Subtype Origins in Ovarian Cancer",
-     "u": "https://doi.org/10.1158/0008-5472.CAN-26-1330",
-     "p": "43024049",
-     "j": "Cancer Res",
-     "d": "2026-11-13",
-     "a": "Djirackor S et al.",
      "ty": ""
     }
    ],
