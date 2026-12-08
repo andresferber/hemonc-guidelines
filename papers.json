@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06 18:52 UTC",
+ "built": "2026-12-08 00:02 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -10,6 +10,51 @@
     "https://ashpublications.org/blood/first-edition"
    ],
    "items": [
+    {
+     "t": "How I approach diagnostic uncertainty in suspected TTP",
+     "u": "https://doi.org/10.1182/blood.2026034560",
+     "p": "43147987",
+     "j": "Blood",
+     "d": "2026-12-07",
+     "a": "Howells L et al.",
+     "ty": ""
+    },
+    {
+     "t": "Factors predicting response to CAR T cells in relapsed or refractory large B cell lymphoma",
+     "u": "https://doi.org/10.1182/blood.2026034722",
+     "p": "43147985",
+     "j": "Blood",
+     "d": "2026-12-07",
+     "a": "Russler-Germain DA et al.",
+     "ty": ""
+    },
+    {
+     "t": "Response- and risk-adapted acalabrutinib plus rituximab in older patients with untreated mantle cell lymphoma (ALTAMIRA)",
+     "u": "https://doi.org/10.1182/blood.2026036114",
+     "p": "43147983",
+     "j": "Blood",
+     "d": "2026-12-07",
+     "a": "Jerkeman M et al.",
+     "ty": ""
+    },
+    {
+     "t": "Plasma Proteomics from the PIONEER Trial Reveals Symptom-Related Inflammatory Programs in Indolent Systemic Mastocytosis",
+     "u": "https://doi.org/10.1182/blood.2026035552",
+     "p": "43147976",
+     "j": "Blood",
+     "d": "2026-12-07",
+     "a": "Kuo YA et al.",
+     "ty": ""
+    },
+    {
+     "t": "Interleukin-1β/interferon-β drives neuraminidase-1 synthesis and impairs GPIbα-mediated megakaryocyte migration in ITP",
+     "u": "https://doi.org/10.1182/blood.2026035177",
+     "p": "43147975",
+     "j": "Blood",
+     "d": "2026-12-07",
+     "a": "Zhao P et al.",
+     "ty": ""
+    },
     {
      "t": "G-CSF receptor is a signaling node linking sterile inflammation to vaso-occlusion in sickle cell disease",
      "u": "https://doi.org/10.1182/blood.2026035221",
@@ -144,54 +189,9 @@
      "d": "2026-12-02",
      "a": "Kastritis E et al.",
      "ty": ""
-    },
-    {
-     "t": "IL-10 Limits T-Cell Exhaustion and Reprograms Monocytes to Enhance Immune Control and Ibrutinib Efficacy in CLL",
-     "u": "https://doi.org/10.1182/blood.2026034526",
-     "p": "43123873",
-     "j": "Blood",
-     "d": "2026-12-02",
-     "a": "Floerchinger A et al.",
-     "ty": ""
-    },
-    {
-     "t": "Radiation/Busulfan-Free Haplo-HSCT for Fanconi Anemia using Briquilimab and TCRαβ/CD19-Depleted Grafts",
-     "u": "https://doi.org/10.1182/blood.2026034827",
-     "p": "43123869",
-     "j": "Blood",
-     "d": "2026-12-02",
-     "a": "Agarwal R et al.",
-     "ty": ""
-    },
-    {
-     "t": "FGF23 beyond the kidney-bone axis: emerging roles in hematopoiesis and bone marrow niche biology",
-     "u": "https://doi.org/10.1182/blood.2026034104",
-     "p": "43123844",
-     "j": "Blood",
-     "d": "2026-12-02",
-     "a": "Fogliazza E et al.",
-     "ty": ""
-    },
-    {
-     "t": "Eque-cel in High-Risk Newly Diagnosed Multiple Myeloma Without Upfront ASCT: 3-Year FUMANBA-2 Follow-Up",
-     "u": "https://doi.org/10.1182/blood.2026035897",
-     "p": "43123834",
-     "j": "Blood",
-     "d": "2026-12-02",
-     "a": "Chen B et al.",
-     "ty": ""
-    },
-    {
-     "t": "Bezuclastinib Versus Placebo in Nonadvanced Systemic Mastocytosis",
-     "u": "https://doi.org/10.1182/blood.2026035031",
-     "p": "43112375",
-     "j": "Blood",
-     "d": "2026-11-30",
-     "a": "Boggs NA et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-08"
   },
   {
    "key": "nejm",
@@ -363,7 +363,7 @@
      "p": "42981572"
     }
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-08"
   },
   {
    "key": "leuk",
@@ -374,6 +374,27 @@
     "https://www.nature.com/subjects/leukaemia"
    ],
    "items": [
+    {
+     "t": "Revisiting NPM1-mutant AML: biology-driven vulnerabilities and emerging therapeutic strategies",
+     "u": "https://www.nature.com/articles/s41408-026-01672-y",
+     "j": "Blood Cancer J",
+     "d": "2026-12-07",
+     "a": ""
+    },
+    {
+     "t": "Intercellular transfer of stromal CD44 drives transcriptional reprogramming to promote bone-marrow-mediated resistance in chronic myeloid leukemia",
+     "u": "https://www.nature.com/articles/s41419-026-09422-5",
+     "j": "Cell Death Dis",
+     "d": "2026-12-07",
+     "a": ""
+    },
+    {
+     "t": "ADAM15 drives venetoclax resistance via HCK–AKT–FOXO3A signaling in acute myeloid leukemia",
+     "u": "https://www.nature.com/articles/s41375-026-03193-w",
+     "j": "Leukemia",
+     "d": "2026-12-07",
+     "a": ""
+    },
     {
      "t": "ATP synthase inhibition by bedaquiline eliminates leukemia stem cells by inducing differentiation in acute myeloid leukemia",
      "u": "https://www.nature.com/articles/s41419-026-09477-4",
@@ -497,32 +518,9 @@
      "d": "2026-11-20",
      "a": "Ketharnathan S et al.",
      "p": "43064760"
-    },
-    {
-     "t": "Development and validation of a machine learning model to predict the daily risk of febrile neutropenia in patients with AML undergoing chemotherapy",
-     "u": "https://www.nature.com/articles/s43856-026-02001-x",
-     "j": "Commun Med",
-     "d": "2026-11-13",
-     "a": ""
-    },
-    {
-     "t": "Genomic and transcriptomic features associated with responses and outcomes of third-generation tyrosine kinase-inhibitor therapy in chronic myeloid leukemia",
-     "u": "https://www.nature.com/articles/s41375-026-03182-z",
-     "j": "Leukemia",
-     "d": "2026-11-12",
-     "a": "Zhang X et al.",
-     "p": "43020916"
-    },
-    {
-     "t": "Differentiation hierarchy in adult B-cell acute lymphoblastic leukemia at clonal resolution",
-     "u": "https://www.nature.com/articles/s41375-026-03181-0",
-     "j": "Leukemia",
-     "d": "2026-11-12",
-     "a": "Geßner A et al.",
-     "p": "43020918"
     }
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-08"
   },
   {
    "key": "nhl",
@@ -686,7 +684,7 @@
      "p": "42919964"
     }
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-08"
   },
   {
    "key": "hl",
@@ -850,7 +848,7 @@
      "p": "40295827"
     }
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-08"
   },
   {
    "key": "mm",
@@ -1003,7 +1001,7 @@
      "p": "42897348"
     }
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-08"
   },
   {
    "key": "mpn",
@@ -1173,7 +1171,7 @@
      "p": "42675140"
     }
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-08"
   },
   {
    "key": "mds",
@@ -1334,7 +1332,7 @@
      "p": "42575953"
     }
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-08"
   },
   {
    "key": "ba",
@@ -1526,7 +1524,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-08"
   },
   {
    "key": "aacr",
@@ -1718,7 +1716,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-08"
   },
   {
    "key": "jco",
@@ -1729,6 +1727,33 @@
     "https://ascopubs.org/journal/jco"
    ],
    "items": [
+    {
+     "t": "LC-SHIELD: A Prospective Study on Artificial-Intelligence-Guided Lung Cancer Screening for Asian High-Risk Never-Smokers",
+     "u": "https://doi.org/10.1200/JCO-26-02559",
+     "p": "43148127",
+     "j": "J Clin Oncol",
+     "d": "2026-12-07",
+     "a": "Li MS et al.",
+     "ty": ""
+    },
+    {
+     "t": "Navigating the Increasingly Complex World of Anti-Claudin18.2 Therapies",
+     "u": "https://doi.org/10.1200/JCO-26-02340",
+     "p": "43148122",
+     "j": "J Clin Oncol",
+     "d": "2026-12-07",
+     "a": "Ku GY",
+     "ty": "Editorial"
+    },
+    {
+     "t": "NeoRisk: Neoadjuvant Immunotherapy Recurrence Risk Assessment Tool",
+     "u": "https://doi.org/10.1200/JCO-26-00680",
+     "p": "43148110",
+     "j": "J Clin Oncol",
+     "d": "2026-12-07",
+     "a": "Pires da Silva I et al.",
+     "ty": ""
+    },
     {
      "t": "Radiation Therapy and Endocrine Therapy in Early Breast Cancer: A Systematic Review of Safety and Sequencing",
      "u": "https://doi.org/10.1200/JCO-26-00256",
@@ -1881,36 +1906,9 @@
      "d": "2026-11-20",
      "a": "Chacón KM et al.",
      "ty": ""
-    },
-    {
-     "t": "Effect of a Multidisciplinary Intervention on Fatigue in Lymphoma Survivors With Persistent Fatigue: A Randomized Controlled Trial (the REFUEL trial)",
-     "u": "https://doi.org/10.1200/JCO-26-00414",
-     "p": "43063370",
-     "j": "J Clin Oncol",
-     "d": "2026-11-20",
-     "a": "Bøhn SH et al.",
-     "ty": ""
-    },
-    {
-     "t": "Confronting Fatigue in Cancer Survivorship by Moving Beyond Interventions Targeting a Single Cause",
-     "u": "https://doi.org/10.1200/JCO-26-02269",
-     "p": "43063369",
-     "j": "J Clin Oncol",
-     "d": "2026-11-20",
-     "a": "Nelson AM et al.",
-     "ty": "Editorial"
-    },
-    {
-     "t": "Alectinib as Neoadjuvant Treatment in Potentially Resectable Stage III Anaplastic Lymphoma Kinase-Positive Non-Small Cell Lung Cancer: ALNEO Phase II Trial (GOIRC-01-2020-ML42316)",
-     "u": "https://doi.org/10.1200/JCO-26-00854",
-     "p": "43063368",
-     "j": "J Clin Oncol",
-     "d": "2026-11-20",
-     "a": "Leonetti A et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-08"
   }
  ]
 }
