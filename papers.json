@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10 01:05 UTC",
+ "built": "2026-12-11 03:50 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -10,6 +10,96 @@
     "https://ashpublications.org/blood/first-edition"
    ],
    "items": [
+    {
+     "t": "Caught in the NET: a new pathway to hemophilic joint disease",
+     "u": "https://doi.org/10.1182/blood.2026036207",
+     "p": "43165214",
+     "j": "Blood",
+     "d": "2026-12-10",
+     "a": "Valentino LA",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "Function follows genome structure in viral lymphomagenesis",
+     "u": "https://doi.org/10.1182/blood.2026036068",
+     "p": "43165213",
+     "j": "Blood",
+     "d": "2026-12-10",
+     "a": "Münz C",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "Epigenetic doppelgängers refine AML risk stratification",
+     "u": "https://doi.org/10.1182/blood.2026035792",
+     "p": "43165212",
+     "j": "Blood",
+     "d": "2026-12-10",
+     "a": "Loghavi S",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "Warming to FcRn blockade in AIHA",
+     "u": "https://doi.org/10.1182/blood.2026036070",
+     "p": "43165211",
+     "j": "Blood",
+     "d": "2026-12-10",
+     "a": "Grace RF",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "Legionaries of the immune system: supply lines matter",
+     "u": "https://doi.org/10.1182/blood.2026035586",
+     "p": "43165210",
+     "j": "Blood",
+     "d": "2026-12-10",
+     "a": "Weinacht KG",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "An antifibril for λ AL amyloidosis",
+     "u": "https://doi.org/10.1182/blood.2026035675",
+     "p": "43165209",
+     "j": "Blood",
+     "d": "2026-12-10",
+     "a": "Wechalekar AD",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "R/R cHL: is the only prescription more PD-1 blockade?",
+     "u": "https://doi.org/10.1182/blood.2026035926",
+     "p": "43165208",
+     "j": "Blood",
+     "d": "2026-12-10",
+     "a": "Lynch RC",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "Lower-intensity therapies for AML",
+     "u": "https://doi.org/10.1182/blood.2026036057",
+     "p": "43165207",
+     "j": "Blood",
+     "d": "2026-12-10",
+     "a": "Luger SM",
+     "ty": ""
+    },
+    {
+     "t": "Simon F, Ligtvoet R, Bohn J-P, et al. Acalabrutinib treatment for older (aged ≥80 years) and/or frail patients with CLL: primary end point analysis of the CLL-Frail trial. Blood. 2025;146(26):3153-3162",
+     "u": "https://doi.org/10.1182/blood.2026037035",
+     "p": "43165206",
+     "j": "Blood",
+     "d": "2026-12-10",
+     "a": "",
+     "ty": ""
+    },
+    {
+     "t": "Marked hypereosinophilia in ETV6::ACSL6-rearranged myeloid neoplasm",
+     "u": "https://doi.org/10.1182/blood.2026035937",
+     "p": "43165205",
+     "j": "Blood",
+     "d": "2026-12-10",
+     "a": "Loscocco GG et al.",
+     "ty": ""
+    },
     {
      "t": "Gene therapy of hematopoietic stem cells: from molecular tools to transformative therapies",
      "u": "https://doi.org/10.1182/blood.2026033631",
@@ -99,99 +189,9 @@
      "d": "2026-12-03",
      "a": "Kaminski TW et al.",
      "ty": ""
-    },
-    {
-     "t": "The benefit of Pola-R-CHP in DLBclass-defined genetic subsets of newly diagnosed DLBCL in the POLARIX trial",
-     "u": "https://doi.org/10.1182/blood.2026035571",
-     "p": "43131212",
-     "j": "Blood",
-     "d": "2026-12-03",
-     "a": "Calabretta E et al.",
-     "ty": ""
-    },
-    {
-     "t": "T-cell-intrinsic factors influencing chimeric antigen receptor T-cell persistence and outcomes in hematological cancers",
-     "u": "https://doi.org/10.1182/blood.2026034727",
-     "p": "43131209",
-     "j": "Blood",
-     "d": "2026-12-03",
-     "a": "Audsley KM et al.",
-     "ty": ""
-    },
-    {
-     "t": "Prognostic impact of t(1;19)(q23;p13.3)/TCF3::PBX1 in pediatric B-ALL: a report from the Children's Oncology Group",
-     "u": "https://doi.org/10.1182/blood.2026034665",
-     "p": "43131189",
-     "j": "Blood",
-     "d": "2026-12-03",
-     "a": "Pinchinat AE et al.",
-     "ty": ""
-    },
-    {
-     "t": "BRD4 and MECOM answer to mutant ASXL1",
-     "u": "https://doi.org/10.1182/blood.2026036269",
-     "p": "43131068",
-     "j": "Blood",
-     "d": "2026-12-03",
-     "a": "Kelly LM et al.",
-     "ty": "Editorial, Comment"
-    },
-    {
-     "t": "No country for old oncogenes: RNA degrader for MYC in myeloma",
-     "u": "https://doi.org/10.1182/blood.2026035632",
-     "p": "43131067",
-     "j": "Blood",
-     "d": "2026-12-03",
-     "a": "Parekh S",
-     "ty": "Editorial, Comment"
-    },
-    {
-     "t": "Selective ITK inhibition enters the T-cell lymphoma arena",
-     "u": "https://doi.org/10.1182/blood.2026036071",
-     "p": "43131066",
-     "j": "Blood",
-     "d": "2026-12-03",
-     "a": "Haverkos B",
-     "ty": "Editorial, Comment"
-    },
-    {
-     "t": "Hide-and-seek with residual disease in myeloma",
-     "u": "https://doi.org/10.1182/blood.2026035907",
-     "p": "43131065",
-     "j": "Blood",
-     "d": "2026-12-03",
-     "a": "D'Agostino M et al.",
-     "ty": "Editorial, Comment"
-    },
-    {
-     "t": "Li X, Aguilar-Navarro AG, Nader M, et al. IFN-γ drives long-term bone marrow niche dysfunction following doxorubicin-based chemotherapy. Blood. 2026;148(10):1277-1291",
-     "u": "https://doi.org/10.1182/blood.2026036829",
-     "p": "43131064",
-     "j": "Blood",
-     "d": "2026-12-03",
-     "a": "",
-     "ty": ""
-    },
-    {
-     "t": "A myeloproliferative masquerade: NPM1-mutated AML with a co-occurring NFE2 mutation",
-     "u": "https://doi.org/10.1182/blood.2026036051",
-     "p": "43131063",
-     "j": "Blood",
-     "d": "2026-12-03",
-     "a": "Gadomski SJ et al.",
-     "ty": ""
-    },
-    {
-     "t": "Refining lymphoma classification based on genetic subtypes",
-     "u": "https://doi.org/10.1182/blood.2026035718",
-     "p": "43131062",
-     "j": "Blood",
-     "d": "2026-12-03",
-     "a": "Campo E",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "key": "nejm",
@@ -363,7 +363,7 @@
      "p": "42981570"
     }
    ],
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "key": "leuk",
@@ -379,14 +379,16 @@
      "u": "https://www.nature.com/articles/s41409-026-03088-5",
      "j": "Bone Marrow Transplant",
      "d": "2026-12-09",
-     "a": ""
+     "a": "Cao Y et al.",
+     "p": "43161399"
     },
     {
      "t": "Targeting homologous recombination dependency and global genome nucleotide excision repair deficiency is synthetic lethal in TP53 mutated acute myeloid leukemia cells",
      "u": "https://www.nature.com/articles/s41375-026-03207-7",
      "j": "Leukemia",
      "d": "2026-12-09",
-     "a": ""
+     "a": "Najnin RA et al.",
+     "p": "43161288"
     },
     {
      "t": "Revisiting NPM1-mutant AML: biology-driven vulnerabilities and emerging therapeutic strategies",
@@ -519,7 +521,7 @@
      "a": ""
     }
    ],
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "key": "nhl",
@@ -683,7 +685,7 @@
      "p": "42919964"
     }
    ],
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "key": "hl",
@@ -847,7 +849,7 @@
      "p": "40295827"
     }
    ],
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "key": "mm",
@@ -859,11 +861,19 @@
    ],
    "items": [
     {
+     "t": "Genetic loss of plasma cell identity correlates with myeloma resistance to anti-BCMA immunotherapy",
+     "u": "https://www.nature.com/articles/s41588-026-02845-y",
+     "j": "Nat Genet",
+     "d": "2026-12-10",
+     "a": ""
+    },
+    {
      "t": "Refining risk in multiple myeloma: Integration of the consensus genomic system and conventional risk models",
      "u": "https://www.nature.com/articles/s41375-026-03201-z",
      "j": "Leukemia",
      "d": "2026-12-09",
-     "a": ""
+     "a": "Corona M et al.",
+     "p": "43161289"
     },
     {
      "t": "Plasma cell identity escape is associated with resistance to anti-BCMA T cell-redirecting therapy in multiple myeloma",
@@ -997,17 +1007,9 @@
      "d": "2026-10-22",
      "a": "Klomberg KM et al.",
      "p": "42918823"
-    },
-    {
-     "t": "Allogeneic transplantation for plasma cell myeloma clears pre-transplant clonal haematopoiesis and is associated with a low rate of myeloid neoplasm post-cytotoxic-therapy",
-     "u": "https://www.nature.com/articles/s41409-026-02949-3",
-     "j": "Bone Marrow Transplant",
-     "d": "2026-10-21",
-     "a": "Ashby M et al.",
-     "p": "42907484"
     }
    ],
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "key": "mpn",
@@ -1023,7 +1025,8 @@
      "u": "https://www.nature.com/articles/s41375-026-03197-6",
      "j": "Leukemia",
      "d": "2026-12-09",
-     "a": ""
+     "a": "Schulze J et al.",
+     "p": "43161287"
     },
     {
      "t": "ROPEG-PV Study: Ropeginterferon Alfa-2b in polycythemia vera patients intolerant to hydroxyurea or with a history of cutaneous malignancies",
@@ -1176,7 +1179,7 @@
      "p": "42686827"
     }
    ],
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "key": "mds",
@@ -1337,7 +1340,7 @@
      "p": "42575953"
     }
    ],
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "key": "ba",
@@ -1529,7 +1532,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "key": "aacr",
@@ -1721,7 +1724,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "key": "jco",
@@ -1732,6 +1735,51 @@
     "https://ascopubs.org/journal/jco"
    ],
    "items": [
+    {
+     "t": "Reply to: POLARGO Trial: Estimating Treatment Effect Beyond the Intention to Treat",
+     "u": "https://doi.org/10.1200/JCO-26-02550",
+     "p": "43165839",
+     "j": "J Clin Oncol",
+     "d": "2026-12-10",
+     "a": "Matasar M et al.",
+     "ty": ""
+    },
+    {
+     "t": "POLARGO Trial: Estimating Treatment Effect Beyond the Intention to Treat",
+     "u": "https://doi.org/10.1200/JCO-26-01773",
+     "p": "43165838",
+     "j": "J Clin Oncol",
+     "d": "2026-12-10",
+     "a": "Zhang Q",
+     "ty": "Letter"
+    },
+    {
+     "t": "Intervening to Reduce Financial Toxicity After a Cancer Diagnosis: New Evidence in Financial Navigation",
+     "u": "https://doi.org/10.1200/JCO-26-02398",
+     "p": "43165837",
+     "j": "J Clin Oncol",
+     "d": "2026-12-10",
+     "a": "Parsons HM et al.",
+     "ty": "Editorial"
+    },
+    {
+     "t": "Optimizing Outcomes for Patients With Advanced Extrapulmonary Neuroendocrine Carcinoma: Should Our Therapies Align With Small Cell Lung Cancer or With the Anatomic Site of Origin?",
+     "u": "https://doi.org/10.1200/JCO-26-02154",
+     "p": "43165825",
+     "j": "J Clin Oncol",
+     "d": "2026-12-10",
+     "a": "Strosberg J et al.",
+     "ty": ""
+    },
+    {
+     "t": "Omission of Surgery in Early Human Epidermal Growth Factor Receptor 2-Positive Breast Cancer With Clinical Complete Response After Primary Systemic Therapy: The Single-Arm Confirmatory Trial JCOG1806 (AMATERAS-BC)",
+     "u": "https://doi.org/10.1200/JCO-26-02543",
+     "p": "43164535",
+     "j": "J Clin Oncol",
+     "d": "2026-12-10",
+     "a": "Shigematsu H et al.",
+     "ty": ""
+    },
     {
      "t": "Gemcitabine Intravesical System (gem-iDRS) Plus Cetrelimab Versus Trimodality Therapy in Muscle-Invasive Bladder Cancer: the Randomized Phase III SunRISe-2 Trial",
      "u": "https://doi.org/10.1200/JCO-26-01554",
@@ -1866,54 +1914,9 @@
      "d": "2026-12-04",
      "a": "Zugman M et al.",
      "ty": "Review"
-    },
-    {
-     "t": "[(18)F]16α-Fluoro-17β-Estradiol-Positron Emission Tomography as a Predictive Measure for First-Line Endocrine Therapy in Patients With Newly Diagnosed Metastatic Breast Cancer (ECOG-ACRIN EAI142)",
-     "u": "https://doi.org/10.1200/JCO-26-00698",
-     "p": "43131467",
-     "j": "J Clin Oncol",
-     "d": "2026-12-03",
-     "a": "Linden HM et al.",
-     "ty": ""
-    },
-    {
-     "t": "Reply to: Reassessing the Frequency of Brain-Only Progression in Extensive-Stage Small Cell Lung Cancer",
-     "u": "https://doi.org/10.1200/JCO-26-02329",
-     "p": "43125577",
-     "j": "J Clin Oncol",
-     "d": "2026-12-02",
-     "a": "Lu S et al.",
-     "ty": ""
-    },
-    {
-     "t": "Reassessing the Frequency of Brain-Only Progression in Extensive-Stage Small Cell Lung Cancer",
-     "u": "https://doi.org/10.1200/JCO-26-01413",
-     "p": "43125570",
-     "j": "J Clin Oncol",
-     "d": "2026-12-02",
-     "a": "Wang Y",
-     "ty": "Letter"
-    },
-    {
-     "t": "When Are Randomized Controlled Trials Not Required in Oncology?",
-     "u": "https://doi.org/10.1200/JCO-26-02006",
-     "p": "43125567",
-     "j": "J Clin Oncol",
-     "d": "2026-12-02",
-     "a": "Nabhan C et al.",
-     "ty": ""
-    },
-    {
-     "t": "Dinutuximab Beta Long-Term Infusion Alone or With Subcutaneous Interleukin-2 for Patients With Relapsed/Refractory High-Risk Neuroblastoma: A Randomized, SIOPEN Phase II Trial",
-     "u": "https://doi.org/10.1200/JCO-26-00828",
-     "p": "43118390",
-     "j": "J Clin Oncol",
-     "d": "2026-12-01",
-     "a": "Lode HN et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   }
  ]
 }
