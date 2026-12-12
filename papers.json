@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11 03:50 UTC",
+ "built": "2026-12-12 03:43 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -10,6 +10,60 @@
     "https://ashpublications.org/blood/first-edition"
    ],
    "items": [
+    {
+     "t": "2027 ELN Recommendations for the Diagnosis and Management of Acute Myeloid Leukemia in Adults",
+     "u": "https://doi.org/10.1182/blood.2026036780",
+     "p": "43170817",
+     "j": "Blood",
+     "d": "2026-12-11",
+     "a": "Döhner H et al.",
+     "ty": ""
+    },
+    {
+     "t": "Principles for integrating genetic criteria into the classification of myeloid neoplasms and acute leukemias",
+     "u": "https://doi.org/10.1182/blood.2026036600",
+     "p": "43170815",
+     "j": "Blood",
+     "d": "2026-12-11",
+     "a": "Lindsley RC et al.",
+     "ty": ""
+    },
+    {
+     "t": "Classification Advancement Meeting recommendations towards a unified classification of myeloid neoplasms and acute leukemias",
+     "u": "https://doi.org/10.1182/blood.2026036595",
+     "p": "43170798",
+     "j": "Blood",
+     "d": "2026-12-11",
+     "a": "Arber DA et al.",
+     "ty": ""
+    },
+    {
+     "t": "Classification Advancement Meeting recommendations towards a unified classification of lymphomas, lymphoproliferative disorders, and plasma cell neoplasms",
+     "u": "https://doi.org/10.1182/blood.2026036597",
+     "p": "43170797",
+     "j": "Blood",
+     "d": "2026-12-11",
+     "a": "Cook JR et al.",
+     "ty": ""
+    },
+    {
+     "t": "Classification Advancement Meeting recommendations towards a unified classification of genetic tumor syndromes predisposing to hematologic neoplasms, and pediatric myeloid proliferations/neoplasms",
+     "u": "https://doi.org/10.1182/blood.2026036599",
+     "p": "43170793",
+     "j": "Blood",
+     "d": "2026-12-11",
+     "a": "Churpek JE et al.",
+     "ty": ""
+    },
+    {
+     "t": "Classification Advancement Meeting recommendations towards a unified classification of histiocytic neoplasms and mesenchymal neoplasms of lymphoid tissue",
+     "u": "https://doi.org/10.1182/blood.2026036598",
+     "p": "43170791",
+     "j": "Blood",
+     "d": "2026-12-11",
+     "a": "Emile JF et al.",
+     "ty": ""
+    },
     {
      "t": "Caught in the NET: a new pathway to hemophilic joint disease",
      "u": "https://doi.org/10.1182/blood.2026036207",
@@ -135,63 +189,9 @@
      "d": "2026-12-09",
      "a": "Ruella M et al.",
      "ty": ""
-    },
-    {
-     "t": "How I approach diagnostic uncertainty in suspected TTP",
-     "u": "https://doi.org/10.1182/blood.2026034560",
-     "p": "43147987",
-     "j": "Blood",
-     "d": "2026-12-07",
-     "a": "Howells L et al.",
-     "ty": ""
-    },
-    {
-     "t": "Factors predicting response to CAR T cells in relapsed or refractory large B cell lymphoma",
-     "u": "https://doi.org/10.1182/blood.2026034722",
-     "p": "43147985",
-     "j": "Blood",
-     "d": "2026-12-07",
-     "a": "Russler-Germain DA et al.",
-     "ty": ""
-    },
-    {
-     "t": "Response- and risk-adapted acalabrutinib plus rituximab in older patients with untreated mantle cell lymphoma (ALTAMIRA)",
-     "u": "https://doi.org/10.1182/blood.2026036114",
-     "p": "43147983",
-     "j": "Blood",
-     "d": "2026-12-07",
-     "a": "Jerkeman M et al.",
-     "ty": ""
-    },
-    {
-     "t": "Plasma Proteomics from the PIONEER Trial Reveals Symptom-Related Inflammatory Programs in Indolent Systemic Mastocytosis",
-     "u": "https://doi.org/10.1182/blood.2026035552",
-     "p": "43147976",
-     "j": "Blood",
-     "d": "2026-12-07",
-     "a": "Kuo YA et al.",
-     "ty": ""
-    },
-    {
-     "t": "Interleukin-1β/interferon-β drives neuraminidase-1 synthesis and impairs GPIbα-mediated megakaryocyte migration in ITP",
-     "u": "https://doi.org/10.1182/blood.2026035177",
-     "p": "43147975",
-     "j": "Blood",
-     "d": "2026-12-07",
-     "a": "Zhao P et al.",
-     "ty": ""
-    },
-    {
-     "t": "G-CSF receptor is a signaling node linking sterile inflammation to vaso-occlusion in sickle cell disease",
-     "u": "https://doi.org/10.1182/blood.2026035221",
-     "p": "43131213",
-     "j": "Blood",
-     "d": "2026-12-03",
-     "a": "Kaminski TW et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   {
    "key": "nejm",
@@ -363,7 +363,7 @@
      "p": "42981570"
     }
    ],
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   {
    "key": "leuk",
@@ -512,16 +512,9 @@
      "d": "2026-11-25",
      "a": "Badar T et al.",
      "p": "43086315"
-    },
-    {
-     "t": "Epigenetic activation of the ATF5–NCAM1 axis promotes leukemic cell survival and shapes azacitidine sensitivity in DNMT3A-mutant AML",
-     "u": "https://www.nature.com/articles/s41419-026-09430-5",
-     "j": "Cell Death Dis",
-     "d": "2026-11-24",
-     "a": ""
     }
    ],
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   {
    "key": "nhl",
@@ -685,7 +678,7 @@
      "p": "42919964"
     }
    ],
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   {
    "key": "hl",
@@ -849,7 +842,7 @@
      "p": "40295827"
     }
    ],
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   {
    "key": "mm",
@@ -865,7 +858,8 @@
      "u": "https://www.nature.com/articles/s41588-026-02845-y",
      "j": "Nat Genet",
      "d": "2026-12-10",
-     "a": ""
+     "a": "",
+     "p": "43167362"
     },
     {
      "t": "Refining risk in multiple myeloma: Integration of the consensus genomic system and conventional risk models",
@@ -1009,7 +1003,7 @@
      "p": "42918823"
     }
    ],
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   {
    "key": "mpn",
@@ -1179,7 +1173,7 @@
      "p": "42686827"
     }
    ],
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   {
    "key": "mds",
@@ -1340,7 +1334,7 @@
      "p": "42575953"
     }
    ],
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   {
    "key": "ba",
@@ -1351,6 +1345,78 @@
     "https://ashpublications.org/bloodadvances"
    ],
    "items": [
+    {
+     "t": "Can metformin prevent thrombosis in MPNs?",
+     "u": "https://doi.org/10.1182/bloodadvances.2026022585",
+     "p": "43171159",
+     "j": "Blood Adv",
+     "d": "2026-12-11",
+     "a": "Afzal A",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "A Peripheral Blood T-Cell Gene Expression Signature Predicts Disease Progression in MBL and Early-Stage CLL",
+     "u": "https://doi.org/10.1182/bloodadvances.2026020420",
+     "p": "43166665",
+     "j": "Blood Adv",
+     "d": "2026-12-10",
+     "a": "Gafencu GA et al.",
+     "ty": ""
+    },
+    {
+     "t": "Sex-associated differences in exercise capacity and its determinants in patients with sickle cell disease",
+     "u": "https://doi.org/10.1182/bloodadvances.2026021679",
+     "p": "43166662",
+     "j": "Blood Adv",
+     "d": "2026-12-10",
+     "a": "Noguer MY et al.",
+     "ty": ""
+    },
+    {
+     "t": "High Prevalence of Heavy Menstrual Bleeding in adolescents with Immune Thrombocytopenia: a Prospective Cohort Study",
+     "u": "https://doi.org/10.1182/bloodadvances.2026022128",
+     "p": "43166660",
+     "j": "Blood Adv",
+     "d": "2026-12-10",
+     "a": "Sharma R et al.",
+     "ty": ""
+    },
+    {
+     "t": "Frailty and treatment durability with zanubrutinib in chronic lymphocytic leukemia: findings from the CLL-ZANU2024 study",
+     "u": "https://doi.org/10.1182/bloodadvances.2026022621",
+     "p": "43166659",
+     "j": "Blood Adv",
+     "d": "2026-12-10",
+     "a": "Martino EA et al.",
+     "ty": ""
+    },
+    {
+     "t": "Outcomes of Late Relapse Large B-cell Lymphoma: Retreatment with a Frontline Regimen is Active and has Durable Responses",
+     "u": "https://doi.org/10.1182/bloodadvances.2026021439",
+     "p": "43166658",
+     "j": "Blood Adv",
+     "d": "2026-12-10",
+     "a": "Edelman Saul E et al.",
+     "ty": ""
+    },
+    {
+     "t": "Patterns of usage and efficacy of siltuximab in idiopathic multicentric Castleman disease in Italy",
+     "u": "https://doi.org/10.1182/bloodadvances.2026022792",
+     "p": "43166656",
+     "j": "Blood Adv",
+     "d": "2026-12-10",
+     "a": "Broccoli A et al.",
+     "ty": ""
+    },
+    {
+     "t": "ΨImpact of FXI(a) inhibitors on coagulation assays",
+     "u": "https://doi.org/10.1182/bloodadvances.2026023051",
+     "p": "43166655",
+     "j": "Blood Adv",
+     "d": "2026-12-10",
+     "a": "Jourdi G et al.",
+     "ty": ""
+    },
     {
      "t": "Genetically-engineered universal CD45 CAR T-cells as off-the-shelf immunotherapy for AML",
      "u": "https://doi.org/10.1182/bloodadvances.2025019466",
@@ -1458,81 +1524,9 @@
      "d": "2026-12-03",
      "a": "Yu M et al.",
      "ty": ""
-    },
-    {
-     "t": "Association of Rare SERPINC1 Encoded Variants of Antithrombin with Venous Thromboembolism",
-     "u": "https://doi.org/10.1182/bloodadvances.2026022264",
-     "p": "43131431",
-     "j": "Blood Adv",
-     "d": "2026-12-03",
-     "a": "Sagoo R et al.",
-     "ty": ""
-    },
-    {
-     "t": "Population pharmacokinetic-pharmacodynamic modeling of prophylactic VWF/FVIII (1:1) concentrate treatment in VWD",
-     "u": "https://doi.org/10.1182/bloodadvances.2026021644",
-     "p": "43131430",
-     "j": "Blood Adv",
-     "d": "2026-12-03",
-     "a": "den Hollander J et al.",
-     "ty": ""
-    },
-    {
-     "t": "Fixed duration combination therapy of Bendamustine, Rituximab and Acalabrutinib in frontline Waldenstrom's - BRAWM",
-     "u": "https://doi.org/10.1182/bloodadvances.2026022126",
-     "p": "43131428",
-     "j": "Blood Adv",
-     "d": "2026-12-03",
-     "a": "Suleman A et al.",
-     "ty": ""
-    },
-    {
-     "t": "Pembrolizumab and Radiotherapy as Transplant-Sparing Salvage in Classic Hodgkin Lymphoma: A Multicenter Phase 2 Study",
-     "u": "https://doi.org/10.1182/bloodadvances.2026022109",
-     "p": "43131427",
-     "j": "Blood Adv",
-     "d": "2026-12-03",
-     "a": "Dreyfuss AD et al.",
-     "ty": ""
-    },
-    {
-     "t": "​A Hb > 120 g/L in MDS do not always require ESA adjustment",
-     "u": "https://doi.org/10.1182/bloodadvances.2026022669",
-     "p": "43131424",
-     "j": "Blood Adv",
-     "d": "2026-12-03",
-     "a": "Buckstein RJ",
-     "ty": ""
-    },
-    {
-     "t": "Non-gene-editing allogeneic anti-CD19 CAR-T therapy for adults with R/R B-ALL: a first-in-human phase I trial",
-     "u": "https://doi.org/10.1182/bloodadvances.2026021280",
-     "p": "43131420",
-     "j": "Blood Adv",
-     "d": "2026-12-03",
-     "a": "Shao M et al.",
-     "ty": ""
-    },
-    {
-     "t": "Pulse steroids in critical ITP bleeding: enough evidence?",
-     "u": "https://doi.org/10.1182/bloodadvances.2026023070",
-     "p": "43123645",
-     "j": "Blood Adv",
-     "d": "2026-12-02",
-     "a": "Baysal M et al.",
-     "ty": ""
-    },
-    {
-     "t": "Targeting CD94 in large granular lymphocyte leukemia via enhanced antibody-dependent cellular cytotoxicity",
-     "u": "https://doi.org/10.1182/bloodadvances.2026021210",
-     "p": "43123644",
-     "j": "Blood Adv",
-     "d": "2026-12-02",
-     "a": "Shi R et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   {
    "key": "aacr",
@@ -1543,6 +1537,42 @@
     "https://aacrjournals.org/cancerres"
    ],
    "items": [
+    {
+     "t": "Targeting the GNB1L-SAGA Epigenetic-Immune Axis Unleashes Anti-tumor Immunity",
+     "u": "https://doi.org/10.1158/0008-5472.CAN-26-1034",
+     "p": "43171531",
+     "j": "Cancer Res",
+     "d": "2026-12-11",
+     "a": "Qin Y et al.",
+     "ty": ""
+    },
+    {
+     "t": "AXL Inhibits Efferocytosis-Driven Type 1 Conventional Dendritic Cell-Dependent Antitumor Immunity",
+     "u": "https://doi.org/10.1158/0008-5472.CAN-26-0678",
+     "p": "43171530",
+     "j": "Cancer Res",
+     "d": "2026-12-11",
+     "a": "Gonzalez I et al.",
+     "ty": ""
+    },
+    {
+     "t": "EP3⁺FAP⁺ Fibroblasts Orchestrate Polyamine-Catabolic Immunosuppression and Cancer Stemness to Enable Early Hepatocellular Carcinoma Relapse",
+     "u": "https://doi.org/10.1158/0008-5472.CAN-26-0414",
+     "p": "43171527",
+     "j": "Cancer Res",
+     "d": "2026-12-11",
+     "a": "Zhu GQ et al.",
+     "ty": ""
+    },
+    {
+     "t": "Sequestration of PQBP1 by FIGNL1 Restrains cGAS activation to Drive Immune Evasion in Lung Cancer",
+     "u": "https://doi.org/10.1158/0008-5472.CAN-26-2591",
+     "p": "43171437",
+     "j": "Cancer Res",
+     "d": "2026-12-11",
+     "a": "Han L et al.",
+     "ty": ""
+    },
     {
      "t": "Immunotherapy-mediated Engagement of CD4+ T Cells, Including Regulatory T Cells, Induces Trogocytosis and Tumor Cell Killing",
      "u": "https://doi.org/10.1158/0008-5472.CAN-26-1796",
@@ -1686,45 +1716,9 @@
      "d": "2026-11-23",
      "a": "Zhou J et al.",
      "ty": ""
-    },
-    {
-     "t": "Targeting C1GalT1 Facilitates MHC-I Dependent CD8+ T-cell-Mediated Cytotoxicity in Colorectal Cancer",
-     "u": "https://doi.org/10.1158/0008-5472.CAN-26-1549",
-     "p": "43070790",
-     "j": "Cancer Res",
-     "d": "2026-11-23",
-     "a": "Li Y et al.",
-     "ty": ""
-    },
-    {
-     "t": "PHGDH Inhibition Confers a Targetable Glutamine Dependency in Pancreatic Cancer",
-     "u": "https://doi.org/10.1158/0008-5472.CAN-26-1484",
-     "p": "43055344",
-     "j": "Cancer Res",
-     "d": "2026-11-19",
-     "a": "Kim Y et al.",
-     "ty": ""
-    },
-    {
-     "t": "Myeloid CD209 Drives Tumor Immune Evasion and Resistance to PD-1 Blockade Through ICAM-2-Mediated T-Cell Mechanosuppression",
-     "u": "https://doi.org/10.1158/0008-5472.CAN-26-2612",
-     "p": "43055341",
-     "j": "Cancer Res",
-     "d": "2026-11-19",
-     "a": "Pan T et al.",
-     "ty": ""
-    },
-    {
-     "t": "Pretreatment Histopathology-Based Tumor Microenvironment Modeling Predicts Treatment-Specific Objective Responses in Non-small Cell Lung Cancer",
-     "u": "https://doi.org/10.1158/0008-5472.CAN-26-1365",
-     "p": "43055329",
-     "j": "Cancer Res",
-     "d": "2026-11-19",
-     "a": "Pan L et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   {
    "key": "jco",
@@ -1735,6 +1729,24 @@
     "https://ascopubs.org/journal/jco"
    ],
    "items": [
+    {
+     "t": "Financial Neutrality and Cancer Clinical Trial Participation Costs",
+     "u": "https://doi.org/10.1200/JCO-26-02248",
+     "p": "43171549",
+     "j": "J Clin Oncol",
+     "d": "2026-12-11",
+     "a": "Hantel A et al.",
+     "ty": ""
+    },
+    {
+     "t": "Circulating Tumor Cells as a Prognostic Biomarker in Newly Diagnosed Light-Chain Amyloidosis",
+     "u": "https://doi.org/10.1200/JCO-25-02931",
+     "p": "43171547",
+     "j": "J Clin Oncol",
+     "d": "2026-12-11",
+     "a": "Kostopoulos IV et al.",
+     "ty": ""
+    },
     {
      "t": "Reply to: POLARGO Trial: Estimating Treatment Effect Beyond the Intention to Treat",
      "u": "https://doi.org/10.1200/JCO-26-02550",
@@ -1896,27 +1908,9 @@
      "d": "2026-12-07",
      "a": "Pires da Silva I et al.",
      "ty": ""
-    },
-    {
-     "t": "Radiation Therapy and Endocrine Therapy in Early Breast Cancer: A Systematic Review of Safety and Sequencing",
-     "u": "https://doi.org/10.1200/JCO-26-00256",
-     "p": "43138519",
-     "j": "J Clin Oncol",
-     "d": "2026-12-04",
-     "a": "Meattini I et al.",
-     "ty": "Review"
-    },
-    {
-     "t": "Expanding Therapeutic Strategies in Metastatic Androgen Pathway Modulator-Resistant Prostate Cancer",
-     "u": "https://doi.org/10.1200/JCO-26-01333",
-     "p": "43136101",
-     "j": "J Clin Oncol",
-     "d": "2026-12-04",
-     "a": "Zugman M et al.",
-     "ty": "Review"
     }
    ],
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   }
  ]
 }
