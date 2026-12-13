@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12 03:43 UTC",
+ "built": "2026-12-13 02:18 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -191,7 +191,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-12"
+   "updated": "2026-12-13"
   },
   {
    "key": "nejm",
@@ -202,6 +202,48 @@
     "https://www.nejm.org/medical-articles/hematology-oncology"
    ],
    "items": [
+    {
+     "t": "Zanubrutinib and Rituximab for Previously Untreated Mantle-Cell Lymphoma",
+     "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2610754",
+     "j": "N Engl J Med",
+     "d": "2026-12-12",
+     "a": "Stephen D. Smith et al."
+    },
+    {
+     "t": "Long-Term Red-Cell Exchange in High-Risk Adults with Sickle Cell Disease",
+     "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2606549",
+     "j": "N Engl J Med",
+     "d": "2026-12-12",
+     "a": "Mark T. Gladwin et al."
+    },
+    {
+     "t": "Anitocabtagene Autoleucel in Patients with Relapsed or Refractory Multiple Myeloma",
+     "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2610130",
+     "j": "N Engl J Med",
+     "d": "2026-12-12",
+     "a": "Ciara L. Freeman et al."
+    },
+    {
+     "t": "MASLD at a Crossroads — Rethinking the Boundaries of Specialty Care",
+     "u": "https://www.nejm.org/doi/full/10.1056/NEJMp2612437",
+     "j": "N Engl J Med",
+     "d": "2026-12-12",
+     "a": "Gyorgy Baffy et al."
+    },
+    {
+     "t": "What Attention Denies",
+     "u": "https://www.nejm.org/doi/full/10.1056/NEJMp2607683",
+     "j": "N Engl J Med",
+     "d": "2026-12-12",
+     "a": "Mark Earnest"
+    },
+    {
+     "t": "Medicaid Work Requirements — A Catch-22 for Patients with Cancer",
+     "u": "https://www.nejm.org/doi/full/10.1056/NEJMp2613982",
+     "j": "N Engl J Med",
+     "d": "2026-12-12",
+     "a": "Patricia Mae G. Santos et al."
+    },
     {
      "t": "Durvalumab, Tremelimumab, and Enfortumab Vedotin in Muscle-Invasive Bladder Cancer",
      "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2608323",
@@ -313,57 +355,9 @@
      "d": "2026-11-12",
      "a": "Vincent D. Pellegrini Jr. et al.",
      "p": "43013818"
-    },
-    {
-     "t": "Rivaroxaban Then Aspirin vs. Aspirin Alone after Total Hip or Knee Arthroplasty",
-     "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2603649",
-     "j": "N Engl J Med",
-     "d": "2026-11-12",
-     "a": "Sudeep Shivakumar et al.",
-     "p": "42437501"
-    },
-    {
-     "t": "Early Days, Late Nights",
-     "u": "https://www.nejm.org/doi/full/10.1056/NEJMp2607215",
-     "j": "N Engl J Med",
-     "d": "2026-11-12",
-     "a": "Ellen M. Einterz",
-     "p": "43001750"
-    },
-    {
-     "t": "Aspirin Therapy — Enough after Arthroplasty?",
-     "u": "https://www.nejm.org/doi/full/10.1056/NEJMe2612392",
-     "j": "N Engl J Med",
-     "d": "2026-11-12",
-     "a": "John W. Eikelboom",
-     "p": "43013823"
-    },
-    {
-     "t": "Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma",
-     "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2609762",
-     "j": "N Engl J Med",
-     "d": "2026-11-11",
-     "a": "Georgina V. Long et al.",
-     "p": "43013837"
-    },
-    {
-     "t": "Cancer Vaccines — From Treatment to Prevention",
-     "u": "https://www.nejm.org/doi/full/10.1056/NEJMe2614041",
-     "j": "N Engl J Med",
-     "d": "2026-11-11",
-     "a": "Mark Yarchoan",
-     "p": "43013817"
-    },
-    {
-     "t": "Intravenous Thrombolysis for Acute Ischemic Stroke — New Directions",
-     "u": "https://www.nejm.org/doi/full/10.1056/NEJMra2519017",
-     "j": "N Engl J Med",
-     "d": "2026-11-05",
-     "a": "James C. Grotta",
-     "p": "42981570"
     }
    ],
-   "updated": "2026-12-12"
+   "updated": "2026-12-13"
   },
   {
    "key": "leuk",
@@ -374,6 +368,20 @@
     "https://www.nature.com/subjects/leukaemia"
    ],
    "items": [
+    {
+     "t": "Post-transplant outcomes following CPX-351 induction in high-risk acute myeloid leukemia: real-world experience from the SEIFEM network",
+     "u": "https://www.nature.com/articles/s41409-026-03091-w",
+     "j": "Bone Marrow Transplant",
+     "d": "2026-12-12",
+     "a": ""
+    },
+    {
+     "t": "No additional benefit of 10 mg/kg versus 5 mg/kg thiotepa in haploidentical allogeneic stem cell transplantation using a thiotepa–busulfan–fludarabine regimen for acute myeloid leukemia in complete remission: a retrospective study from the EBMT Acute Leukemia Working Party (ALWP)",
+     "u": "https://www.nature.com/articles/s41409-026-03092-9",
+     "j": "Bone Marrow Transplant",
+     "d": "2026-12-12",
+     "a": ""
+    },
     {
      "t": "Early prophylactic romiplostim versus eltrombopag for platelet engraftment after myeloablative allogeneic hematopoietic cell transplantation",
      "u": "https://www.nature.com/articles/s41409-026-03088-5",
@@ -496,25 +504,9 @@
      "d": "2026-11-27",
      "a": "Wang Y et al.",
      "p": "43103984"
-    },
-    {
-     "t": "Zanubrutinib Versus Acalabrutinib in Chronic Lymphocytic Leukemia: A Multicenter Real-World Comparative Analysis of Treatment Persistence and Clinical Outcomes",
-     "u": "https://www.nature.com/articles/s41408-026-01650-4",
-     "j": "Blood Cancer J",
-     "d": "2026-11-26",
-     "a": "Martino EA et al.",
-     "p": "43099012"
-    },
-    {
-     "t": "Clinical and therapeutic determinants of outcomes in germline DDX41-mutated myeloid neoplasms",
-     "u": "https://www.nature.com/articles/s41375-026-03191-y",
-     "j": "Leukemia",
-     "d": "2026-11-25",
-     "a": "Badar T et al.",
-     "p": "43086315"
     }
    ],
-   "updated": "2026-12-12"
+   "updated": "2026-12-13"
   },
   {
    "key": "nhl",
@@ -678,7 +670,7 @@
      "p": "42919964"
     }
    ],
-   "updated": "2026-12-12"
+   "updated": "2026-12-13"
   },
   {
    "key": "hl",
@@ -842,7 +834,7 @@
      "p": "40295827"
     }
    ],
-   "updated": "2026-12-12"
+   "updated": "2026-12-13"
   },
   {
    "key": "mm",
@@ -1003,7 +995,7 @@
      "p": "42918823"
     }
    ],
-   "updated": "2026-12-12"
+   "updated": "2026-12-13"
   },
   {
    "key": "mpn",
@@ -1173,7 +1165,7 @@
      "p": "42686827"
     }
    ],
-   "updated": "2026-12-12"
+   "updated": "2026-12-13"
   },
   {
    "key": "mds",
@@ -1334,7 +1326,7 @@
      "p": "42575953"
     }
    ],
-   "updated": "2026-12-12"
+   "updated": "2026-12-13"
   },
   {
    "key": "ba",
@@ -1345,6 +1337,60 @@
     "https://ashpublications.org/bloodadvances"
    ],
    "items": [
+    {
+     "t": "Breathing new life into PFT interpretation in chronic GVHD",
+     "u": "https://doi.org/10.1182/bloodadvances.2026022589",
+     "p": "43172211",
+     "j": "Blood Adv",
+     "d": "2026-12-11",
+     "a": "Pusic I et al.",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "Metformin and Thrombosis Risk in Older Patients with MPN",
+     "u": "https://doi.org/10.1182/bloodadvances.2026023071",
+     "p": "43172166",
+     "j": "Blood Adv",
+     "d": "2026-12-11",
+     "a": "Stempel JM et al.",
+     "ty": ""
+    },
+    {
+     "t": "Nationwide multidisciplinary evaluation integrating whole-genome sequencing in hereditary red blood cell disorders",
+     "u": "https://doi.org/10.1182/bloodadvances.2026020777",
+     "p": "43171742",
+     "j": "Blood Adv",
+     "d": "2026-12-11",
+     "a": "Doeven T et al.",
+     "ty": ""
+    },
+    {
+     "t": "Safety of a structured community handoff model for shortened post-CAR-T monitoring after REMS elimination",
+     "u": "https://doi.org/10.1182/bloodadvances.2026022393",
+     "p": "43171739",
+     "j": "Blood Adv",
+     "d": "2026-12-11",
+     "a": "Hane B et al.",
+     "ty": ""
+    },
+    {
+     "t": "Selective loss of human cILC1s links ILC origin to thymic T-cell development in patients with inborn T-cell deficiency",
+     "u": "https://doi.org/10.1182/bloodadvances.2026021989",
+     "p": "43171733",
+     "j": "Blood Adv",
+     "d": "2026-12-11",
+     "a": "Bennstein SB et al.",
+     "ty": ""
+    },
+    {
+     "t": "\"Cranial Boost\" in HSCT for Children/Young People with CNS relapse of ALL does not improve relapse or survival outcomes",
+     "u": "https://doi.org/10.1182/bloodadvances.2026020874",
+     "p": "43171730",
+     "j": "Blood Adv",
+     "d": "2026-12-11",
+     "a": "Cousins A et al.",
+     "ty": ""
+    },
     {
      "t": "Can metformin prevent thrombosis in MPNs?",
      "u": "https://doi.org/10.1182/bloodadvances.2026022585",
@@ -1470,63 +1516,9 @@
      "d": "2026-12-08",
      "a": "Kyrloglou E et al.",
      "ty": ""
-    },
-    {
-     "t": "Induction intensity in PCNSL: less may be more",
-     "u": "https://doi.org/10.1182/bloodadvances.2026022239",
-     "p": "43153217",
-     "j": "Blood Adv",
-     "d": "2026-12-08",
-     "a": "Kim SJ et al.",
-     "ty": "Editorial, Comment"
-    },
-    {
-     "t": "A robust index of frailty: new tool for older CAR-T patients",
-     "u": "https://doi.org/10.1182/bloodadvances.2026022500",
-     "p": "43153216",
-     "j": "Blood Adv",
-     "d": "2026-12-08",
-     "a": "Emerich Nogueira RB et al.",
-     "ty": "Editorial, Comment"
-    },
-    {
-     "t": "Complementing stem cell failure in aplastic anemia",
-     "u": "https://doi.org/10.1182/bloodadvances.2026022238",
-     "p": "43153215",
-     "j": "Blood Adv",
-     "d": "2026-12-08",
-     "a": "Rodrigues NP",
-     "ty": "Editorial, Comment"
-    },
-    {
-     "t": "From stress to pain in sickle cell disease",
-     "u": "https://doi.org/10.1182/bloodadvances.2026022432",
-     "p": "43153214",
-     "j": "Blood Adv",
-     "d": "2026-12-08",
-     "a": "Prussien KV et al.",
-     "ty": "Editorial, Comment"
-    },
-    {
-     "t": "Durable responses with fixed-duration mosunetuzumab plus polatuzumab vedotin in large B cell lymphoma: 3-year follow-up",
-     "u": "https://doi.org/10.1182/bloodadvances.2026020734",
-     "p": "43138542",
-     "j": "Blood Adv",
-     "d": "2026-12-04",
-     "a": "Kamdar M et al.",
-     "ty": ""
-    },
-    {
-     "t": "Minimal residual disease positivity 3 months post ciltacabtagene autoleucel identifies patients at risk of early relapse",
-     "u": "https://doi.org/10.1182/bloodadvances.2026021129",
-     "p": "43131515",
-     "j": "Blood Adv",
-     "d": "2026-12-03",
-     "a": "Yu M et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-12"
+   "updated": "2026-12-13"
   },
   {
    "key": "aacr",
@@ -1718,7 +1710,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-12"
+   "updated": "2026-12-13"
   },
   {
    "key": "jco",
@@ -1910,7 +1902,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-12"
+   "updated": "2026-12-13"
   }
  ]
 }
