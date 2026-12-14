@@ -1,5 +1,5 @@
 {
- "built": "2026-12-13 02:18 UTC",
+ "built": "2026-12-14 02:11 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -10,6 +10,15 @@
     "https://ashpublications.org/blood/first-edition"
    ],
    "items": [
+    {
+     "t": "Enhanced Metabolic Fitness and Improved Tumor Control in TRAC-Disrupted CD19 CAR T Cells after Tumor Rechallenge",
+     "u": "https://doi.org/10.1182/blood.2026033135",
+     "p": "43179223",
+     "j": "Blood",
+     "d": "2026-12-12",
+     "a": "Dai Z et al.",
+     "ty": ""
+    },
     {
      "t": "2027 ELN Recommendations for the Diagnosis and Management of Acute Myeloid Leukemia in Adults",
      "u": "https://doi.org/10.1182/blood.2026036780",
@@ -180,18 +189,9 @@
      "d": "2026-12-09",
      "a": "Rodeghiero F et al.",
      "ty": ""
-    },
-    {
-     "t": "Depth of lymphodepletion, measured by IL-15, as a modifiable risk factor for neurotoxicity and nonrelapse mortality",
-     "u": "https://doi.org/10.1182/blood.2026034061",
-     "p": "43159311",
-     "j": "Blood",
-     "d": "2026-12-09",
-     "a": "Ruella M et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   },
   {
    "key": "nejm",
@@ -202,6 +202,13 @@
     "https://www.nejm.org/medical-articles/hematology-oncology"
    ],
    "items": [
+    {
+     "t": "Ivosidenib and Intensive Chemotherapy in IDH1-Mutant Acute Myeloid Leukemia",
+     "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2612594",
+     "j": "N Engl J Med",
+     "d": "2026-12-13",
+     "a": "Bas J. Wouters et al."
+    },
     {
      "t": "Zanubrutinib and Rituximab for Previously Untreated Mantle-Cell Lymphoma",
      "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2610754",
@@ -347,17 +354,9 @@
      "d": "2026-11-19",
      "a": "Michael P. Janjigian et al.",
      "p": "43050663"
-    },
-    {
-     "t": "Prevention of Venous Thromboembolism after Total Hip or Knee Replacement",
-     "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2602435",
-     "j": "N Engl J Med",
-     "d": "2026-11-12",
-     "a": "Vincent D. Pellegrini Jr. et al.",
-     "p": "43013818"
     }
    ],
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   },
   {
    "key": "leuk",
@@ -373,14 +372,16 @@
      "u": "https://www.nature.com/articles/s41409-026-03091-w",
      "j": "Bone Marrow Transplant",
      "d": "2026-12-12",
-     "a": ""
+     "a": "Fianchi L et al.",
+     "p": "43180411"
     },
     {
      "t": "No additional benefit of 10 mg/kg versus 5 mg/kg thiotepa in haploidentical allogeneic stem cell transplantation using a thiotepa–busulfan–fludarabine regimen for acute myeloid leukemia in complete remission: a retrospective study from the EBMT Acute Leukemia Working Party (ALWP)",
      "u": "https://www.nature.com/articles/s41409-026-03092-9",
      "j": "Bone Marrow Transplant",
      "d": "2026-12-12",
-     "a": ""
+     "a": "Andreozzi F et al.",
+     "p": "43180410"
     },
     {
      "t": "Early prophylactic romiplostim versus eltrombopag for platelet engraftment after myeloablative allogeneic hematopoietic cell transplantation",
@@ -506,7 +507,7 @@
      "p": "43103984"
     }
    ],
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   },
   {
    "key": "nhl",
@@ -670,7 +671,7 @@
      "p": "42919964"
     }
    ],
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   },
   {
    "key": "hl",
@@ -834,7 +835,7 @@
      "p": "40295827"
     }
    ],
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   },
   {
    "key": "mm",
@@ -995,7 +996,7 @@
      "p": "42918823"
     }
    ],
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   },
   {
    "key": "mpn",
@@ -1165,7 +1166,7 @@
      "p": "42686827"
     }
    ],
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   },
   {
    "key": "mds",
@@ -1326,7 +1327,7 @@
      "p": "42575953"
     }
    ],
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   },
   {
    "key": "ba",
@@ -1337,6 +1338,24 @@
     "https://ashpublications.org/bloodadvances"
    ],
    "items": [
+    {
+     "t": "Measurable residual disease detection by RT-qPCR for pediatric acute myeloid leukemia",
+     "u": "https://doi.org/10.1182/bloodadvances.2026021493",
+     "p": "43180974",
+     "j": "Blood Adv",
+     "d": "2026-12-13",
+     "a": "Walia A et al.",
+     "ty": ""
+    },
+    {
+     "t": "Obecabtagene autoleucel in adult R/R B-ALL: deep molecular remission as a predictor of outcomes",
+     "u": "https://doi.org/10.1182/bloodadvances.2026022075",
+     "p": "43179725",
+     "j": "Blood Adv",
+     "d": "2026-12-12",
+     "a": "Jabbour E et al.",
+     "ty": ""
+    },
     {
      "t": "Breathing new life into PFT interpretation in chronic GVHD",
      "u": "https://doi.org/10.1182/bloodadvances.2026022589",
@@ -1498,27 +1517,9 @@
      "d": "2026-12-08",
      "a": "Pula AE et al.",
      "ty": ""
-    },
-    {
-     "t": "LNP-encapsulated mRNA programs human myeloid cells to produce tick-borne encephalitis virus-neutralizing antibodies",
-     "u": "https://doi.org/10.1182/bloodadvances.2026020408",
-     "p": "43153653",
-     "j": "Blood Adv",
-     "d": "2026-12-08",
-     "a": "Shandheep A et al.",
-     "ty": ""
-    },
-    {
-     "t": "GPR124 upregulation protects AML blasts from lipotoxicity by regulating lipid droplet size",
-     "u": "https://doi.org/10.1182/bloodadvances.2026020939",
-     "p": "43153652",
-     "j": "Blood Adv",
-     "d": "2026-12-08",
-     "a": "Kyrloglou E et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   },
   {
    "key": "aacr",
@@ -1710,7 +1711,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   },
   {
    "key": "jco",
@@ -1721,6 +1722,15 @@
     "https://ascopubs.org/journal/jco"
    ],
    "items": [
+    {
+     "t": "Personalized Genome-Informed Prediction of Acute Myeloid Leukemia Relapse",
+     "u": "https://doi.org/10.1200/JCO-26-02942",
+     "p": "43179919",
+     "j": "J Clin Oncol",
+     "d": "2026-12-12",
+     "a": "Hourigan CS et al.",
+     "ty": ""
+    },
     {
      "t": "Financial Neutrality and Cancer Clinical Trial Participation Costs",
      "u": "https://doi.org/10.1200/JCO-26-02248",
@@ -1891,18 +1901,9 @@
      "d": "2026-12-07",
      "a": "Ku GY",
      "ty": "Editorial"
-    },
-    {
-     "t": "NeoRisk: Neoadjuvant Immunotherapy Recurrence Risk Assessment Tool",
-     "u": "https://doi.org/10.1200/JCO-26-00680",
-     "p": "43148110",
-     "j": "J Clin Oncol",
-     "d": "2026-12-07",
-     "a": "Pires da Silva I et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   }
  ]
 }
