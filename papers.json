@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14 02:11 UTC",
+ "built": "2026-12-15 07:56 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -10,6 +10,24 @@
     "https://ashpublications.org/blood/first-edition"
    ],
    "items": [
+    {
+     "t": "CXCR4 blockade suppresses progression of primary T-cell acute lymphoblastic leukemia",
+     "u": "https://doi.org/10.1182/blood.2025032346",
+     "p": "43185811",
+     "j": "Blood",
+     "d": "2026-12-14",
+     "a": "Gower M et al.",
+     "ty": ""
+    },
+    {
+     "t": "Cell lineage informed MRD predicts relapse after autologous transplantation in PTCL: Results from PETAL consortium",
+     "u": "https://doi.org/10.1182/blood.2026035968",
+     "p": "43185216",
+     "j": "Blood",
+     "d": "2026-12-14",
+     "a": "Sanghera C et al.",
+     "ty": ""
+    },
     {
      "t": "Enhanced Metabolic Fitness and Improved Tumor Control in TRAC-Disrupted CD19 CAR T Cells after Tumor Rechallenge",
      "u": "https://doi.org/10.1182/blood.2026033135",
@@ -169,29 +187,11 @@
      "p": "43159324",
      "j": "Blood",
      "d": "2026-12-09",
-     "a": "Bauer DE et al.",
-     "ty": ""
-    },
-    {
-     "t": "Intact mitochondrial transfer drives metabolic remodeling and improves CAR-T cell anti-tumor efficacy",
-     "u": "https://doi.org/10.1182/blood.2026034275",
-     "p": "43159318",
-     "j": "Blood",
-     "d": "2026-12-09",
-     "a": "Harada S et al.",
-     "ty": ""
-    },
-    {
-     "t": "ERCI-IWG (2026) revised standardization of terminology, definitions and outcome criteria in ITP of adults and children",
-     "u": "https://doi.org/10.1182/blood.2026034972",
-     "p": "43159315",
-     "j": "Blood",
-     "d": "2026-12-09",
-     "a": "Rodeghiero F et al.",
+     "a": "Casirati G et al.",
      "ty": ""
     }
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "key": "nejm",
@@ -203,53 +203,67 @@
    ],
    "items": [
     {
+     "t": "Leukemia-Restricted FOLR1 CAR T Cells for Acute Myeloid Leukemia",
+     "u": "https://www.nejm.org/doi/full/10.1056/NEJMc2612743",
+     "j": "N Engl J Med",
+     "d": "2026-12-14",
+     "a": "Katherine Tarlock et al."
+    },
+    {
      "t": "Ivosidenib and Intensive Chemotherapy in IDH1-Mutant Acute Myeloid Leukemia",
      "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2612594",
      "j": "N Engl J Med",
      "d": "2026-12-13",
-     "a": "Bas J. Wouters et al."
+     "a": "Bas J. Wouters et al.",
+     "p": "43183190"
     },
     {
      "t": "Zanubrutinib and Rituximab for Previously Untreated Mantle-Cell Lymphoma",
      "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2610754",
      "j": "N Engl J Med",
      "d": "2026-12-12",
-     "a": "Stephen D. Smith et al."
+     "a": "Stephen D. Smith et al.",
+     "p": "43183195"
     },
     {
      "t": "Long-Term Red-Cell Exchange in High-Risk Adults with Sickle Cell Disease",
      "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2606549",
      "j": "N Engl J Med",
      "d": "2026-12-12",
-     "a": "Mark T. Gladwin et al."
+     "a": "Mark T. Gladwin et al.",
+     "p": "43183201"
     },
     {
      "t": "Anitocabtagene Autoleucel in Patients with Relapsed or Refractory Multiple Myeloma",
      "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2610130",
      "j": "N Engl J Med",
      "d": "2026-12-12",
-     "a": "Ciara L. Freeman et al."
+     "a": "Ciara L. Freeman et al.",
+     "p": "43183165"
     },
     {
      "t": "MASLD at a Crossroads — Rethinking the Boundaries of Specialty Care",
      "u": "https://www.nejm.org/doi/full/10.1056/NEJMp2612437",
      "j": "N Engl J Med",
      "d": "2026-12-12",
-     "a": "Gyorgy Baffy et al."
+     "a": "Gyorgy Baffy et al.",
+     "p": "43183173"
     },
     {
      "t": "What Attention Denies",
      "u": "https://www.nejm.org/doi/full/10.1056/NEJMp2607683",
      "j": "N Engl J Med",
      "d": "2026-12-12",
-     "a": "Mark Earnest"
+     "a": "Mark Earnest",
+     "p": "43183183"
     },
     {
      "t": "Medicaid Work Requirements — A Catch-22 for Patients with Cancer",
      "u": "https://www.nejm.org/doi/full/10.1056/NEJMp2613982",
      "j": "N Engl J Med",
      "d": "2026-12-12",
-     "a": "Patricia Mae G. Santos et al."
+     "a": "Patricia Mae G. Santos et al.",
+     "p": "43183158"
     },
     {
      "t": "Durvalumab, Tremelimumab, and Enfortumab Vedotin in Muscle-Invasive Bladder Cancer",
@@ -346,17 +360,9 @@
      "d": "2026-11-19",
      "a": "Sandra M. Swain",
      "p": "42929707"
-    },
-    {
-     "t": "Case 33-2026: A 73-Year-Old Woman with Fever, Weight Loss, and Leg Weakness",
-     "u": "https://www.nejm.org/doi/full/10.1056/NEJMcpc2603186",
-     "j": "N Engl J Med",
-     "d": "2026-11-19",
-     "a": "Michael P. Janjigian et al.",
-     "p": "43050663"
     }
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "key": "leuk",
@@ -507,7 +513,7 @@
      "p": "43103984"
     }
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "key": "nhl",
@@ -671,7 +677,7 @@
      "p": "42919964"
     }
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "key": "hl",
@@ -835,7 +841,7 @@
      "p": "40295827"
     }
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "key": "mm",
@@ -846,6 +852,20 @@
     "https://www.nature.com/subjects/myeloma"
    ],
    "items": [
+    {
+     "t": "Duffy-null genotype, African genetic similarity, and autologous transplant outcomes in multiple myeloma",
+     "u": "https://www.nature.com/articles/s41408-026-01693-7",
+     "j": "Blood Cancer J",
+     "d": "2026-12-14",
+     "a": ""
+    },
+    {
+     "t": "Enhanced antitumor activity of circular mRNA-based anti-BCMA CAR-T cells in multiple myeloma",
+     "u": "https://www.nature.com/articles/s41375-026-03213-9",
+     "j": "Leukemia",
+     "d": "2026-12-14",
+     "a": ""
+    },
     {
      "t": "Genetic loss of plasma cell identity correlates with myeloma resistance to anti-BCMA immunotherapy",
      "u": "https://www.nature.com/articles/s41588-026-02845-y",
@@ -979,24 +999,9 @@
      "d": "2026-10-28",
      "a": "Cheng T et al.",
      "p": "42957756"
-    },
-    {
-     "t": "Early treatment failure after ciltacabtagene autoleucel in multiple myeloma with high-risk features: implications for risk-informed care",
-     "u": "https://www.nature.com/articles/s41408-026-01649-x",
-     "j": "Blood Cancer J",
-     "d": "2026-10-22",
-     "a": ""
-    },
-    {
-     "t": "Multiple myeloma in the Netherlands: 35-year trends in incidence and survival",
-     "u": "https://www.nature.com/articles/s41375-026-03156-1",
-     "j": "Leukemia",
-     "d": "2026-10-22",
-     "a": "Klomberg KM et al.",
-     "p": "42918823"
     }
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "key": "mpn",
@@ -1166,7 +1171,7 @@
      "p": "42686827"
     }
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "key": "mds",
@@ -1327,7 +1332,7 @@
      "p": "42575953"
     }
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "key": "ba",
@@ -1338,6 +1343,24 @@
     "https://ashpublications.org/bloodadvances"
    ],
    "items": [
+    {
+     "t": "MAGIC Composite Score Predicts Outcomes of Second-Line Therapy for Acute GVHD",
+     "u": "https://doi.org/10.1182/bloodadvances.2026021262",
+     "p": "43186694",
+     "j": "Blood Adv",
+     "d": "2026-12-14",
+     "a": "Sebastian T et al.",
+     "ty": ""
+    },
+    {
+     "t": "Oncogenic PTPN11/SHP2 promotes immune escape in juvenile myelomonocytic leukemia",
+     "u": "https://doi.org/10.1182/bloodadvances.2026020783",
+     "p": "43185815",
+     "j": "Blood Adv",
+     "d": "2026-12-14",
+     "a": "Rajak J et al.",
+     "ty": ""
+    },
     {
      "t": "Measurable residual disease detection by RT-qPCR for pediatric acute myeloid leukemia",
      "u": "https://doi.org/10.1182/bloodadvances.2026021493",
@@ -1499,27 +1522,9 @@
      "d": "2026-12-08",
      "a": "He X et al.",
      "ty": ""
-    },
-    {
-     "t": "Redefining Adult Acute Erythroid Leukemia: Three Subgroups with Shared TP53-Driven Biology and a Poor Prognosis",
-     "u": "https://doi.org/10.1182/bloodadvances.2026022142",
-     "p": "43153655",
-     "j": "Blood Adv",
-     "d": "2026-12-08",
-     "a": "Wang WJ et al.",
-     "ty": ""
-    },
-    {
-     "t": "Clonotypic Mass Spectrometry-Based MRD Stratification After Quadruplet Therapy in Newly Diagnosed Multiple Myeloma",
-     "u": "https://doi.org/10.1182/bloodadvances.2026021039",
-     "p": "43153654",
-     "j": "Blood Adv",
-     "d": "2026-12-08",
-     "a": "Pula AE et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "key": "aacr",
@@ -1530,6 +1535,15 @@
     "https://aacrjournals.org/cancerres"
    ],
    "items": [
+    {
+     "t": "Systematic Evaluation Defines Limits of Ferroptosis Induction in Cancer Therapy",
+     "u": "https://doi.org/10.1158/0008-5472.CAN-26-4160",
+     "p": "43185682",
+     "j": "Cancer Res",
+     "d": "2026-12-14",
+     "a": "Fujihara KM et al.",
+     "ty": ""
+    },
     {
      "t": "Targeting the GNB1L-SAGA Epigenetic-Immune Axis Unleashes Anti-tumor Immunity",
      "u": "https://doi.org/10.1158/0008-5472.CAN-26-1034",
@@ -1700,18 +1714,9 @@
      "d": "2026-11-24",
      "a": "Lin Q et al.",
      "ty": ""
-    },
-    {
-     "t": "DiffDriver Detects Context-Associated Selection of Cancer Driver Genes",
-     "u": "https://doi.org/10.1158/0008-5472.CAN-26-1527",
-     "p": "43070797",
-     "j": "Cancer Res",
-     "d": "2026-11-23",
-     "a": "Zhou J et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "key": "jco",
@@ -1722,6 +1727,15 @@
     "https://ascopubs.org/journal/jco"
    ],
    "items": [
+    {
+     "t": "Daratumumab Plus Lenalidomide Maintenance After Transplant in Newly Diagnosed Multiple Myeloma: Final Analysis of AURIGA",
+     "u": "https://doi.org/10.1200/JCO-26-02592",
+     "p": "43181379",
+     "j": "J Clin Oncol",
+     "d": "2026-12-13",
+     "a": "Anderson LD Jr et al.",
+     "ty": ""
+    },
     {
      "t": "Personalized Genome-Informed Prediction of Acute Myeloid Leukemia Relapse",
      "u": "https://doi.org/10.1200/JCO-26-02942",
@@ -1892,18 +1906,9 @@
      "d": "2026-12-07",
      "a": "Li MS et al.",
      "ty": ""
-    },
-    {
-     "t": "Navigating the Increasingly Complex World of Anti-Claudin18.2 Therapies",
-     "u": "https://doi.org/10.1200/JCO-26-02340",
-     "p": "43148122",
-     "j": "J Clin Oncol",
-     "d": "2026-12-07",
-     "a": "Ku GY",
-     "ty": "Editorial"
     }
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   }
  ]
 }
