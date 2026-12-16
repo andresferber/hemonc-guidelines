@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16 04:51 UTC",
+ "built": "2026-12-16 20:01 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -379,7 +379,8 @@
      "u": "https://www.nature.com/articles/s41408-026-01685-7",
      "j": "Blood Cancer J",
      "d": "2026-12-15",
-     "a": ""
+     "a": "Patel AA et al.",
+     "p": "43193494"
     },
     {
      "t": "Post-transplant outcomes following CPX-351 induction in high-risk acute myeloid leukemia: real-world experience from the SEIFEM network",
@@ -853,6 +854,20 @@
    ],
    "items": [
     {
+     "t": "Reduced-dose, time-limited teclistamab consolidation in newly diagnosed multiple myeloma: a phase II proof-of-concept study",
+     "u": "https://www.nature.com/articles/s41408-026-01683-9",
+     "j": "Blood Cancer J",
+     "d": "2026-12-16",
+     "a": ""
+    },
+    {
+     "t": "Dynamic CT-based muscle phenotyping for longitudinal risk stratification in multiple myeloma",
+     "u": "https://www.nature.com/articles/s41408-026-01678-6",
+     "j": "Blood Cancer J",
+     "d": "2026-12-16",
+     "a": ""
+    },
+    {
      "t": "Duffy-null genotype, African genetic similarity, and autologous transplant outcomes in multiple myeloma",
      "u": "https://www.nature.com/articles/s41408-026-01693-7",
      "j": "Blood Cancer J",
@@ -985,22 +1000,6 @@
      "d": "2026-10-28",
      "a": "Hashmi H et al.",
      "p": "42957637"
-    },
-    {
-     "t": "Problematic control arms in National Cancer Institute myeloma trials",
-     "u": "https://www.nature.com/articles/s41571-026-01221-3",
-     "j": "Nat Rev Clin Oncol",
-     "d": "2026-10-28",
-     "a": "Kunesh J et al.",
-     "p": "42957904"
-    },
-    {
-     "t": "Single-cell analysis reveals favorable responses of tumor-associated monocytes to bortezomib-based treatment in multiple myeloma",
-     "u": "https://www.nature.com/articles/s41698-026-01666-w",
-     "j": "NPJ Precis Oncol",
-     "d": "2026-10-28",
-     "a": "Cheng T et al.",
-     "p": "42957756"
     }
    ],
    "updated": "2026-12-16"
@@ -1185,6 +1184,13 @@
    ],
    "items": [
     {
+     "t": "Ecological determinants of disease and immunity in myelodysplastic syndromes",
+     "u": "https://www.nature.com/articles/s41586-026-11430-6",
+     "j": "Nature",
+     "d": "2026-12-16",
+     "a": ""
+    },
+    {
      "t": "The 3‑month window: Early transplantation is associated with improved survival in IPSS‑M higher‑risk MDS‑IB",
      "u": "https://www.nature.com/articles/s41409-026-03084-9",
      "j": "Bone Marrow Transplant",
@@ -1324,14 +1330,6 @@
      "d": "2026-08-10",
      "a": "Huber S et al.",
      "p": "42575951"
-    },
-    {
-     "t": "The FOLR2-IRF2BP2 axis mediates erythropoiesis impairment by excess folic acid in myelodysplastic neoplasms",
-     "u": "https://www.nature.com/articles/s41375-026-03038-6",
-     "j": "Leukemia",
-     "d": "2026-08-10",
-     "a": "Yang C et al.",
-     "p": "42575953"
     }
    ],
    "updated": "2026-12-16"
@@ -1345,6 +1343,15 @@
     "https://ashpublications.org/bloodadvances"
    ],
    "items": [
+    {
+     "t": "Measles Prevention in Hematological Malignancy and Cellular Therapy Patients: A FAQ Style Joint Clinical Guidance by ASH and ASTCT",
+     "u": "https://doi.org/10.1182/bloodadvances.2026021862",
+     "p": "43196837",
+     "j": "Blood Adv",
+     "d": "2026-12-16",
+     "a": "Shahid Z et al.",
+     "ty": ""
+    },
     {
      "t": "Nilotinib vs dasatinib in treatment-free remission for CML: a propensity score-matched sub-analysis of the J-SKI study",
      "u": "https://doi.org/10.1182/bloodadvances.2026022094",
@@ -1514,15 +1521,6 @@
      "j": "Blood Adv",
      "d": "2026-12-10",
      "a": "Noguer MY et al.",
-     "ty": ""
-    },
-    {
-     "t": "High Prevalence of Heavy Menstrual Bleeding in adolescents with Immune Thrombocytopenia: a Prospective Cohort Study",
-     "u": "https://doi.org/10.1182/bloodadvances.2026022128",
-     "p": "43166660",
-     "j": "Blood Adv",
-     "d": "2026-12-10",
-     "a": "Sharma R et al.",
      "ty": ""
     }
    ],
