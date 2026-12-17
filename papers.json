@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16 20:01 UTC",
+ "built": "2026-12-17 16:55 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -191,7 +191,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "key": "nejm",
@@ -202,6 +202,70 @@
     "https://www.nejm.org/medical-articles/hematology-oncology"
    ],
    "items": [
+    {
+     "t": "Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma",
+     "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2609762",
+     "j": "N Engl J Med",
+     "d": "2026-12-17",
+     "a": "Georgina V. Long et al.",
+     "p": "43013837"
+    },
+    {
+     "t": "Sevabertinib and Acquired Resistance in HER2-Mutant Non–Small-Cell Lung Cancer",
+     "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2612603",
+     "j": "N Engl J Med",
+     "d": "2026-12-17",
+     "a": "Xiuning Le et al.",
+     "p": "43198042"
+    },
+    {
+     "t": "MASLD at a Crossroads — Rethinking the Boundaries of Specialty Care",
+     "u": "https://www.nejm.org/doi/full/10.1056/NEJMp2612437",
+     "j": "N Engl J Med",
+     "d": "2026-12-17",
+     "a": "Gyorgy Baffy et al.",
+     "p": "43183173"
+    },
+    {
+     "t": "Science behind the Study: Personal Neoantigens and Cancer",
+     "u": "https://www.nejm.org/doi/full/10.1056/NEJMe2613049",
+     "j": "N Engl J Med",
+     "d": "2026-12-17",
+     "a": "Edward F. Fritsch et al.",
+     "p": "43198047"
+    },
+    {
+     "t": "Phyllodes Tumor of the Breast",
+     "u": "https://www.nejm.org/doi/full/10.1056/NEJMicm2608494",
+     "j": "N Engl J Med",
+     "d": "2026-12-17",
+     "a": "Qianrui Xu et al.",
+     "p": "43198045"
+    },
+    {
+     "t": "Cancer Vaccines — From Treatment to Prevention",
+     "u": "https://www.nejm.org/doi/full/10.1056/NEJMe2614041",
+     "j": "N Engl J Med",
+     "d": "2026-12-17",
+     "a": "Mark Yarchoan",
+     "p": "43013817"
+    },
+    {
+     "t": "What Attention Denies",
+     "u": "https://www.nejm.org/doi/full/10.1056/NEJMp2607683",
+     "j": "N Engl J Med",
+     "d": "2026-12-17",
+     "a": "Mark Earnest",
+     "p": "43183183"
+    },
+    {
+     "t": "Medicaid Work Requirements — A Catch-22 for Patients with Cancer",
+     "u": "https://www.nejm.org/doi/full/10.1056/NEJMp2613982",
+     "j": "N Engl J Med",
+     "d": "2026-12-17",
+     "a": "Patricia Mae G. Santos et al.",
+     "p": "43183158"
+    },
     {
      "t": "Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria",
      "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2613896",
@@ -259,30 +323,6 @@
      "p": "43183165"
     },
     {
-     "t": "MASLD at a Crossroads — Rethinking the Boundaries of Specialty Care",
-     "u": "https://www.nejm.org/doi/full/10.1056/NEJMp2612437",
-     "j": "N Engl J Med",
-     "d": "2026-12-12",
-     "a": "Gyorgy Baffy et al.",
-     "p": "43183173"
-    },
-    {
-     "t": "What Attention Denies",
-     "u": "https://www.nejm.org/doi/full/10.1056/NEJMp2607683",
-     "j": "N Engl J Med",
-     "d": "2026-12-12",
-     "a": "Mark Earnest",
-     "p": "43183183"
-    },
-    {
-     "t": "Medicaid Work Requirements — A Catch-22 for Patients with Cancer",
-     "u": "https://www.nejm.org/doi/full/10.1056/NEJMp2613982",
-     "j": "N Engl J Med",
-     "d": "2026-12-12",
-     "a": "Patricia Mae G. Santos et al.",
-     "p": "43183158"
-    },
-    {
      "t": "Durvalumab, Tremelimumab, and Enfortumab Vedotin in Muscle-Invasive Bladder Cancer",
      "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2608323",
      "j": "N Engl J Med",
@@ -321,49 +361,9 @@
      "d": "2026-12-09",
      "a": "Lei Fan et al.",
      "p": "43158512"
-    },
-    {
-     "t": "Comprehensive Cancer Pain Management",
-     "u": "https://www.nejm.org/doi/full/10.1056/NEJMra2514107",
-     "j": "N Engl J Med",
-     "d": "2026-12-03",
-     "a": "Craig D. Blinderman et al.",
-     "p": "43125612"
-    },
-    {
-     "t": "At the Heart of the Matter",
-     "u": "https://www.nejm.org/doi/full/10.1056/NEJMimc2603116",
-     "j": "N Engl J Med",
-     "d": "2026-12-03",
-     "a": "Holly Dockery et al.",
-     "p": "43125614"
-    },
-    {
-     "t": "Sacituzumab Tirumotecan plus Pembrolizumab in PD-L1–Negative Advanced NSCLC",
-     "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2611280",
-     "j": "N Engl J Med",
-     "d": "2026-11-26",
-     "a": "Fei Zhou et al.",
-     "p": "42929694"
-    },
-    {
-     "t": "Case 34-2026: A 78-Year-Old Man with Periorbital Edema and Conjunctival Injection",
-     "u": "https://www.nejm.org/doi/full/10.1056/NEJMcpc2603177",
-     "j": "N Engl J Med",
-     "d": "2026-11-26",
-     "a": "K. Matthew McKay et al.",
-     "p": "43084790"
-    },
-    {
-     "t": "Blockade of CTLA-4 and PD-1 after LAG-3 and PD-1 Inhibition in a Patient with Melanoma and a Liver Transplant",
-     "u": "https://www.nejm.org/doi/full/10.1056/NEJMc2610406",
-     "j": "N Engl J Med",
-     "d": "2026-11-26",
-     "a": "Jiaxing J. Qin et al.",
-     "p": "43084794"
     }
    ],
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "key": "leuk",
@@ -374,6 +374,13 @@
     "https://www.nature.com/subjects/leukaemia"
    ],
    "items": [
+    {
+     "t": "Decitabine-induced CD38 upregulation augments daratumumab activity in xenograft T-cell acute lymphoblastic leukemia",
+     "u": "https://www.nature.com/articles/s41375-026-03198-5",
+     "j": "Leukemia",
+     "d": "2026-12-17",
+     "a": ""
+    },
     {
      "t": "Dasatinib and inotuzumab ozogamicin for adults with newly diagnosed Philadelphia-chromosome positive acute lymphoblastic leukemia",
      "u": "https://www.nature.com/articles/s41408-026-01685-7",
@@ -504,17 +511,9 @@
      "d": "2026-11-27",
      "a": "Jacobs CF et al.",
      "p": "43103979"
-    },
-    {
-     "t": "Impact of TPMT noncoding tandem repeat sequence on thiopurine metabolism and toxicity in children with acute lymphoblastic leukemia",
-     "u": "https://www.nature.com/articles/s41375-026-03199-4",
-     "j": "Leukemia",
-     "d": "2026-11-27",
-     "a": "Xu JC et al.",
-     "p": "43103981"
     }
    ],
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "key": "nhl",
@@ -525,6 +524,13 @@
     "https://www.nature.com/subjects/non-hodgkin-lymphoma"
    ],
    "items": [
+    {
+     "t": "A novel CREBBP/p300 activator, YF2, enhances cytotoxic and immune-mediated responses in B-cell lymphoma",
+     "u": "https://www.nature.com/articles/s41375-026-03208-6",
+     "j": "Leukemia",
+     "d": "2026-12-17",
+     "a": ""
+    },
     {
      "t": "Mantle cell lymphoma: molecular pathogenesis and therapeutic vulnerabilities",
      "u": "https://www.nature.com/articles/s41408-026-01668-8",
@@ -668,17 +674,9 @@
      "d": "2026-10-30",
      "a": "von Kroge S et al.",
      "p": "42963359"
-    },
-    {
-     "t": "Determinants of response to CAR T cell therapy in a multicenter, multi-trial cohort analysis of patients with lymphoma",
-     "u": "https://www.nature.com/articles/s41591-026-04707-w",
-     "j": "Nat Med",
-     "d": "2026-10-23",
-     "a": "Budka J et al.",
-     "p": "42919964"
     }
    ],
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "key": "hl",
@@ -842,7 +840,7 @@
      "p": "40295827"
     }
    ],
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "key": "mm",
@@ -858,14 +856,16 @@
      "u": "https://www.nature.com/articles/s41408-026-01683-9",
      "j": "Blood Cancer J",
      "d": "2026-12-16",
-     "a": ""
+     "a": "Morcos-Sandino M et al.",
+     "p": "43199423"
     },
     {
      "t": "Dynamic CT-based muscle phenotyping for longitudinal risk stratification in multiple myeloma",
      "u": "https://www.nature.com/articles/s41408-026-01678-6",
      "j": "Blood Cancer J",
      "d": "2026-12-16",
-     "a": ""
+     "a": "Graf M et al.",
+     "p": "43199441"
     },
     {
      "t": "Duffy-null genotype, African genetic similarity, and autologous transplant outcomes in multiple myeloma",
@@ -1002,7 +1002,7 @@
      "p": "42957637"
     }
    ],
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "key": "mpn",
@@ -1172,7 +1172,7 @@
      "p": "42686827"
     }
    ],
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "key": "mds",
@@ -1188,7 +1188,8 @@
      "u": "https://www.nature.com/articles/s41586-026-11430-6",
      "j": "Nature",
      "d": "2026-12-16",
-     "a": ""
+     "a": "Stanley RF et al.",
+     "p": "43199578"
     },
     {
      "t": "The 3‑month window: Early transplantation is associated with improved survival in IPSS‑M higher‑risk MDS‑IB",
@@ -1332,7 +1333,7 @@
      "p": "42575951"
     }
    ],
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "key": "ba",
@@ -1343,6 +1344,51 @@
     "https://ashpublications.org/bloodadvances"
    ],
    "items": [
+    {
+     "t": "Rapid detection of KSHV/HHV-8-infected viroblasts accelerates the diagnosis of KSHV/HHV-8 inflammatory disorders",
+     "u": "https://doi.org/10.1182/bloodadvances.2026022506",
+     "p": "43197995",
+     "j": "Blood Adv",
+     "d": "2026-12-16",
+     "a": "Stammler R et al.",
+     "ty": ""
+    },
+    {
+     "t": "Genetic predictors of clonal contraction and hematologic response in IDH mutant myeloid malignancies",
+     "u": "https://doi.org/10.1182/bloodadvances.2026021707",
+     "p": "43197994",
+     "j": "Blood Adv",
+     "d": "2026-12-16",
+     "a": "Song A et al.",
+     "ty": ""
+    },
+    {
+     "t": "Identifying barriers to clinical trial enrollment for pediatric relapsed or refractory hematologic malignancies",
+     "u": "https://doi.org/10.1182/bloodadvances.2026021573",
+     "p": "43197991",
+     "j": "Blood Adv",
+     "d": "2026-12-16",
+     "a": "Kurtz KJ et al.",
+     "ty": ""
+    },
+    {
+     "t": "Genetic deletion of cathepsin K reduces sickle cell mediated arterial damage in a sex-specific manner",
+     "u": "https://doi.org/10.1182/bloodadvances.2026021915",
+     "p": "43197990",
+     "j": "Blood Adv",
+     "d": "2026-12-16",
+     "a": "Song Lee H et al.",
+     "ty": ""
+    },
+    {
+     "t": "A Randomized Trial of Daratumumab, Dexamethasone and Cyclophosphamide with or without Pomalidomide in Relapsed Myeloma",
+     "u": "https://doi.org/10.1182/bloodadvances.2026022299",
+     "p": "43197973",
+     "j": "Blood Adv",
+     "d": "2026-12-16",
+     "a": "Sebag M et al.",
+     "ty": ""
+    },
     {
      "t": "Measles Prevention in Hematological Malignancy and Cellular Therapy Patients: A FAQ Style Joint Clinical Guidance by ASH and ASTCT",
      "u": "https://doi.org/10.1182/bloodadvances.2026021862",
@@ -1477,54 +1523,9 @@
      "d": "2026-12-11",
      "a": "Hane B et al.",
      "ty": ""
-    },
-    {
-     "t": "Selective loss of human cILC1s links ILC origin to thymic T-cell development in patients with inborn T-cell deficiency",
-     "u": "https://doi.org/10.1182/bloodadvances.2026021989",
-     "p": "43171733",
-     "j": "Blood Adv",
-     "d": "2026-12-11",
-     "a": "Bennstein SB et al.",
-     "ty": ""
-    },
-    {
-     "t": "\"Cranial Boost\" in HSCT for Children/Young People with CNS relapse of ALL does not improve relapse or survival outcomes",
-     "u": "https://doi.org/10.1182/bloodadvances.2026020874",
-     "p": "43171730",
-     "j": "Blood Adv",
-     "d": "2026-12-11",
-     "a": "Cousins A et al.",
-     "ty": ""
-    },
-    {
-     "t": "Can metformin prevent thrombosis in MPNs?",
-     "u": "https://doi.org/10.1182/bloodadvances.2026022585",
-     "p": "43171159",
-     "j": "Blood Adv",
-     "d": "2026-12-11",
-     "a": "Afzal A",
-     "ty": "Editorial, Comment"
-    },
-    {
-     "t": "A Peripheral Blood T-Cell Gene Expression Signature Predicts Disease Progression in MBL and Early-Stage CLL",
-     "u": "https://doi.org/10.1182/bloodadvances.2026020420",
-     "p": "43166665",
-     "j": "Blood Adv",
-     "d": "2026-12-10",
-     "a": "Gafencu GA et al.",
-     "ty": ""
-    },
-    {
-     "t": "Sex-associated differences in exercise capacity and its determinants in patients with sickle cell disease",
-     "u": "https://doi.org/10.1182/bloodadvances.2026021679",
-     "p": "43166662",
-     "j": "Blood Adv",
-     "d": "2026-12-10",
-     "a": "Noguer MY et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "key": "aacr",
@@ -1535,6 +1536,24 @@
     "https://aacrjournals.org/cancerres"
    ],
    "items": [
+    {
+     "t": "Neutrophil-Derived Itaconate Drives Lenvatinib Resistance in Hepatocellular Carcinoma by Alkylating PKM2 to Enhance HIF Transcriptional Activity",
+     "u": "https://doi.org/10.1158/0008-5472.CAN-26-1489",
+     "p": "43203088",
+     "j": "Cancer Res",
+     "d": "2026-12-17",
+     "a": "Lin H et al.",
+     "ty": ""
+    },
+    {
+     "t": "Methylation-Controlled Ubiquitination of YAP by TTC3 Suppresses Tumor Stemness in Colorectal Cancer",
+     "u": "https://doi.org/10.1158/0008-5472.CAN-26-1748",
+     "p": "43202366",
+     "j": "Cancer Res",
+     "d": "2026-12-17",
+     "a": "Guan T et al.",
+     "ty": ""
+    },
     {
      "t": "The NF-κB-CXCL1 Axis Recruits Neutrophils to Promote Liver Metastasis and Chemotherapy Resistance in Triple-Negative Breast Cancer",
      "u": "https://doi.org/10.1158/0008-5472.CAN-26-1488",
@@ -1696,27 +1715,9 @@
      "d": "2026-11-30",
      "a": "Marabitti V et al.",
      "ty": ""
-    },
-    {
-     "t": "AMG 410 Is a Pan-KRAS Selective Inhibitor That Suppresses Oncogenic Signaling and Growth of KRAS-Mutant Tumors",
-     "u": "https://doi.org/10.1158/0008-5472.CAN-26-3067",
-     "p": "43109609",
-     "j": "Cancer Res",
-     "d": "2026-11-30",
-     "a": "Verma R et al.",
-     "ty": ""
-    },
-    {
-     "t": "FYN and Other Src Family Kinases Antagonize Response to RAS Inhibition in Pancreatic Ductal Adenocarcinoma",
-     "u": "https://doi.org/10.1158/0008-5472.CAN-26-0691",
-     "p": "43076691",
-     "j": "Cancer Res",
-     "d": "2026-11-24",
-     "a": "Ting HC et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "key": "jco",
@@ -1727,6 +1728,15 @@
     "https://ascopubs.org/journal/jco"
    ],
    "items": [
+    {
+     "t": "Celebrating Glory Days at Journal of Clinical Oncology",
+     "u": "https://doi.org/10.1200/JCO-26-02496",
+     "p": "43198175",
+     "j": "J Clin Oncol",
+     "d": "2026-12-16",
+     "a": "Friedberg JW",
+     "ty": "Editorial"
+    },
     {
      "t": "Bridging the Gap: De-Escalating Bone-Modifying Agents for the Treatment of Bone Metastases From Breast or Castrate-Resistant Prostate Cancer",
      "u": "https://doi.org/10.1200/JCO-26-01892",
@@ -1879,36 +1889,9 @@
      "d": "2026-12-09",
      "a": "Marhold M et al.",
      "ty": ""
-    },
-    {
-     "t": "Reply to: Comparable on Paper, But Not in Biology? Rethinking External Control Validation",
-     "u": "https://doi.org/10.1200/JCO-26-02129",
-     "p": "43153608",
-     "j": "J Clin Oncol",
-     "d": "2026-12-08",
-     "a": "Zabor EC",
-     "ty": ""
-    },
-    {
-     "t": "The Lie She Told",
-     "u": "https://doi.org/10.1200/JCO-26-01821",
-     "p": "43153595",
-     "j": "J Clin Oncol",
-     "d": "2026-12-08",
-     "a": "Shankar V",
-     "ty": ""
-    },
-    {
-     "t": "Toward a Common Risk Stratification for Localized Rhabdomyosarcoma: Results of an International Soft Tissue Sarcoma Consortium Pooled Analysis From North American and European Collaborative Groups",
-     "u": "https://doi.org/10.1200/JCO-26-01066",
-     "p": "43153594",
-     "j": "J Clin Oncol",
-     "d": "2026-12-08",
-     "a": "De Salvo GL et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   }
  ]
 }
