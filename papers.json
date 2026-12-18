@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17 16:55 UTC",
+ "built": "2026-12-18 16:29 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -11,187 +11,187 @@
    ],
    "items": [
     {
-     "t": "CXCR4 blockade suppresses progression of primary T-cell acute lymphoblastic leukemia",
-     "u": "https://doi.org/10.1182/blood.2025032346",
-     "p": "43185811",
+     "t": "Memory CD4+ T cells recognize divergent HLA-DP immunopeptidomes and contribute to leukemia control after allogeneic HCT",
+     "u": "https://doi.org/10.1182/blood.2026036053",
+     "p": "43204498",
      "j": "Blood",
-     "d": "2026-12-14",
-     "a": "Gower M et al.",
+     "d": "2026-12-17",
+     "a": "Kittisares K et al.",
      "ty": ""
     },
     {
-     "t": "Cell lineage informed MRD predicts relapse after autologous transplantation in PTCL: Results from PETAL consortium",
-     "u": "https://doi.org/10.1182/blood.2026035968",
-     "p": "43185216",
+     "t": "Spatially Restricted Stromal Targeting Reveals Long-Distance, Lineage-Specific Regulation of Hematopoiesis Within Bones",
+     "u": "https://doi.org/10.1182/blood.2026034703",
+     "p": "43204492",
      "j": "Blood",
-     "d": "2026-12-14",
-     "a": "Sanghera C et al.",
+     "d": "2026-12-17",
+     "a": "Lucas D et al.",
      "ty": ""
     },
     {
-     "t": "Enhanced Metabolic Fitness and Improved Tumor Control in TRAC-Disrupted CD19 CAR T Cells after Tumor Rechallenge",
-     "u": "https://doi.org/10.1182/blood.2026033135",
-     "p": "43179223",
+     "t": "Stem cell factor acts locally in the bone marrow to promote stem and progenitor cell maintenance",
+     "u": "https://doi.org/10.1182/blood.2026034928",
+     "p": "43204474",
      "j": "Blood",
-     "d": "2026-12-12",
-     "a": "Dai Z et al.",
+     "d": "2026-12-17",
+     "a": "Cortez MA et al.",
      "ty": ""
     },
     {
-     "t": "2027 ELN Recommendations for the Diagnosis and Management of Acute Myeloid Leukemia in Adults",
-     "u": "https://doi.org/10.1182/blood.2026036780",
-     "p": "43170817",
+     "t": "Menin-Inhibition Induces CLEC12A Expression and Sensitizes AML to CAR Cell Therapy",
+     "u": "https://doi.org/10.1182/blood.2026034284",
+     "p": "43204462",
      "j": "Blood",
-     "d": "2026-12-11",
-     "a": "Döhner H et al.",
+     "d": "2026-12-17",
+     "a": "Rausch J et al.",
      "ty": ""
     },
     {
-     "t": "Principles for integrating genetic criteria into the classification of myeloid neoplasms and acute leukemias",
-     "u": "https://doi.org/10.1182/blood.2026036600",
-     "p": "43170815",
+     "t": "ADAMTS13 reincarnated for the treatment of congenital TTP",
+     "u": "https://doi.org/10.1182/blood.2026036091",
+     "p": "43203667",
      "j": "Blood",
-     "d": "2026-12-11",
-     "a": "Lindsley RC et al.",
-     "ty": ""
-    },
-    {
-     "t": "Classification Advancement Meeting recommendations towards a unified classification of myeloid neoplasms and acute leukemias",
-     "u": "https://doi.org/10.1182/blood.2026036595",
-     "p": "43170798",
-     "j": "Blood",
-     "d": "2026-12-11",
-     "a": "Arber DA et al.",
-     "ty": ""
-    },
-    {
-     "t": "Classification Advancement Meeting recommendations towards a unified classification of lymphomas, lymphoproliferative disorders, and plasma cell neoplasms",
-     "u": "https://doi.org/10.1182/blood.2026036597",
-     "p": "43170797",
-     "j": "Blood",
-     "d": "2026-12-11",
-     "a": "Cook JR et al.",
-     "ty": ""
-    },
-    {
-     "t": "Classification Advancement Meeting recommendations towards a unified classification of genetic tumor syndromes predisposing to hematologic neoplasms, and pediatric myeloid proliferations/neoplasms",
-     "u": "https://doi.org/10.1182/blood.2026036599",
-     "p": "43170793",
-     "j": "Blood",
-     "d": "2026-12-11",
-     "a": "Churpek JE et al.",
-     "ty": ""
-    },
-    {
-     "t": "Classification Advancement Meeting recommendations towards a unified classification of histiocytic neoplasms and mesenchymal neoplasms of lymphoid tissue",
-     "u": "https://doi.org/10.1182/blood.2026036598",
-     "p": "43170791",
-     "j": "Blood",
-     "d": "2026-12-11",
-     "a": "Emile JF et al.",
-     "ty": ""
-    },
-    {
-     "t": "Caught in the NET: a new pathway to hemophilic joint disease",
-     "u": "https://doi.org/10.1182/blood.2026036207",
-     "p": "43165214",
-     "j": "Blood",
-     "d": "2026-12-10",
-     "a": "Valentino LA",
+     "d": "2026-12-17",
+     "a": "Bendapudi PK",
      "ty": "Editorial, Comment"
     },
     {
-     "t": "Function follows genome structure in viral lymphomagenesis",
-     "u": "https://doi.org/10.1182/blood.2026036068",
-     "p": "43165213",
+     "t": "A Warburg metabolic switch for platelet hyperactivation",
+     "u": "https://doi.org/10.1182/blood.2026036208",
+     "p": "43203666",
      "j": "Blood",
-     "d": "2026-12-10",
-     "a": "Münz C",
+     "d": "2026-12-17",
+     "a": "Tyagi T et al.",
      "ty": "Editorial, Comment"
     },
     {
-     "t": "Epigenetic doppelgängers refine AML risk stratification",
-     "u": "https://doi.org/10.1182/blood.2026035792",
-     "p": "43165212",
+     "t": "Feeling the force: PIEZO1 mediates WPB exocytosis",
+     "u": "https://doi.org/10.1182/blood.2026035997",
+     "p": "43203665",
      "j": "Blood",
-     "d": "2026-12-10",
-     "a": "Loghavi S",
+     "d": "2026-12-17",
+     "a": "Aguila S",
      "ty": "Editorial, Comment"
     },
     {
-     "t": "Warming to FcRn blockade in AIHA",
-     "u": "https://doi.org/10.1182/blood.2026036070",
-     "p": "43165211",
+     "t": "ALL change for genetic risk factors in the blinatumomab era",
+     "u": "https://doi.org/10.1182/blood.2026036455",
+     "p": "43203664",
      "j": "Blood",
-     "d": "2026-12-10",
-     "a": "Grace RF",
+     "d": "2026-12-17",
+     "a": "Moorman AV",
      "ty": "Editorial, Comment"
     },
     {
-     "t": "Legionaries of the immune system: supply lines matter",
-     "u": "https://doi.org/10.1182/blood.2026035586",
-     "p": "43165210",
+     "t": "Built to last: NOTCH1 truncations to boost CAR T cells",
+     "u": "https://doi.org/10.1182/blood.2026035942",
+     "p": "43203663",
      "j": "Blood",
-     "d": "2026-12-10",
-     "a": "Weinacht KG",
+     "d": "2026-12-17",
+     "a": "Mutaher M et al.",
      "ty": "Editorial, Comment"
     },
     {
-     "t": "An antifibril for λ AL amyloidosis",
-     "u": "https://doi.org/10.1182/blood.2026035675",
-     "p": "43165209",
+     "t": "Synonymous breaks its silence",
+     "u": "https://doi.org/10.1182/blood.2026036164",
+     "p": "43203662",
      "j": "Blood",
-     "d": "2026-12-10",
-     "a": "Wechalekar AD",
+     "d": "2026-12-17",
+     "a": "Kline JP et al.",
      "ty": "Editorial, Comment"
     },
     {
-     "t": "R/R cHL: is the only prescription more PD-1 blockade?",
-     "u": "https://doi.org/10.1182/blood.2026035926",
-     "p": "43165208",
+     "t": "Vitamin C licenses red cell recovery",
+     "u": "https://doi.org/10.1182/blood.2026036166",
+     "p": "43203661",
      "j": "Blood",
-     "d": "2026-12-10",
-     "a": "Lynch RC",
+     "d": "2026-12-17",
+     "a": "Gonzalez-Menendez P et al.",
      "ty": "Editorial, Comment"
     },
     {
-     "t": "Lower-intensity therapies for AML",
-     "u": "https://doi.org/10.1182/blood.2026036057",
-     "p": "43165207",
+     "t": "Unveiling the multifaceted phenotype of B-cell lymphomas",
+     "u": "https://doi.org/10.1182/blood.2026036194",
+     "p": "43203660",
      "j": "Blood",
-     "d": "2026-12-10",
-     "a": "Luger SM",
-     "ty": ""
+     "d": "2026-12-17",
+     "a": "Basso K",
+     "ty": "Editorial, Comment"
     },
     {
-     "t": "Simon F, Ligtvoet R, Bohn J-P, et al. Acalabrutinib treatment for older (aged ≥80 years) and/or frail patients with CLL: primary end point analysis of the CLL-Frail trial. Blood. 2025;146(26):3153-3162",
-     "u": "https://doi.org/10.1182/blood.2026037035",
-     "p": "43165206",
+     "t": "Ph-inally time for TKIs in AML with BCR::ABL1 fusion",
+     "u": "https://doi.org/10.1182/blood.2026035908",
+     "p": "43203659",
      "j": "Blood",
-     "d": "2026-12-10",
+     "d": "2026-12-17",
+     "a": "Othman J",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "Beyond Virchow: oscillatory shear and DVT origins",
+     "u": "https://doi.org/10.1182/blood.2026036067",
+     "p": "43203658",
+     "j": "Blood",
+     "d": "2026-12-17",
+     "a": "Andraska EA et al.",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "Garcia JS, Flamand Y, Penter L, et al. Ipilimumab plus decitabine for patients with MDS or AML in posttransplant or transplant-naïve settings. Blood. 2023;141(15):1884-1888",
+     "u": "https://doi.org/10.1182/blood.2026037066",
+     "p": "43203657",
+     "j": "Blood",
+     "d": "2026-12-17",
      "a": "",
      "ty": ""
     },
     {
-     "t": "Marked hypereosinophilia in ETV6::ACSL6-rearranged myeloid neoplasm",
-     "u": "https://doi.org/10.1182/blood.2026035937",
-     "p": "43165205",
+     "t": "Blasts with cup-shaped nuclei signal NPM1 mutation in CML myeloid blast phase",
+     "u": "https://doi.org/10.1182/blood.2026036245",
+     "p": "43203656",
      "j": "Blood",
-     "d": "2026-12-10",
-     "a": "Loscocco GG et al.",
+     "d": "2026-12-17",
+     "a": "Kamel KS et al.",
      "ty": ""
     },
     {
-     "t": "Gene therapy of hematopoietic stem cells: from molecular tools to transformative therapies",
-     "u": "https://doi.org/10.1182/blood.2026033631",
-     "p": "43159324",
+     "t": "Giant leukocyte granules and silvery hair reveal Chédiak-Higashi syndrome",
+     "u": "https://doi.org/10.1182/blood.2026036491",
+     "p": "43203655",
      "j": "Blood",
-     "d": "2026-12-09",
-     "a": "Casirati G et al.",
+     "d": "2026-12-17",
+     "a": "Morikawa S et al.",
+     "ty": ""
+    },
+    {
+     "t": "Genomic drivers of leukemia in adult B-ALL",
+     "u": "https://doi.org/10.1182/blood.2026037115",
+     "p": "43203654",
+     "j": "Blood",
+     "d": "2026-12-17",
+     "a": "",
+     "ty": ""
+    },
+    {
+     "t": "Extranodal pleural multicentric Castleman disease bridges KICS and KSHV/HHV-8 lymphoproliferation",
+     "u": "https://doi.org/10.1182/blood.2026036055",
+     "p": "43203653",
+     "j": "Blood",
+     "d": "2026-12-17",
+     "a": "Dossier A et al.",
+     "ty": ""
+    },
+    {
+     "t": "Introduction to a How I Treat series on women and bleeding disorders",
+     "u": "https://doi.org/10.1182/blood.2026036783",
+     "p": "43203652",
+     "j": "Blood",
+     "d": "2026-12-17",
+     "a": "James PD",
      "ty": ""
     }
    ],
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "key": "nejm",
@@ -363,7 +363,7 @@
      "p": "43158512"
     }
    ],
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "key": "leuk",
@@ -379,7 +379,8 @@
      "u": "https://www.nature.com/articles/s41375-026-03198-5",
      "j": "Leukemia",
      "d": "2026-12-17",
-     "a": ""
+     "a": "Heymann J et al.",
+     "p": "43206511"
     },
     {
      "t": "Dasatinib and inotuzumab ozogamicin for adults with newly diagnosed Philadelphia-chromosome positive acute lymphoblastic leukemia",
@@ -513,7 +514,7 @@
      "p": "43103979"
     }
    ],
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "key": "nhl",
@@ -529,7 +530,8 @@
      "u": "https://www.nature.com/articles/s41375-026-03208-6",
      "j": "Leukemia",
      "d": "2026-12-17",
-     "a": ""
+     "a": "Piorczynski TB et al.",
+     "p": "43206510"
     },
     {
      "t": "Mantle cell lymphoma: molecular pathogenesis and therapeutic vulnerabilities",
@@ -676,7 +678,7 @@
      "p": "42963359"
     }
    ],
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "key": "hl",
@@ -840,7 +842,7 @@
      "p": "40295827"
     }
    ],
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "key": "mm",
@@ -851,6 +853,13 @@
     "https://www.nature.com/subjects/myeloma"
    ],
    "items": [
+    {
+     "t": "CD62L enrichment generates an early-memory CAR-T product with superior persistence and antimyeloma activity",
+     "u": "https://www.nature.com/articles/s41467-026-80574-w",
+     "j": "Nat Commun",
+     "d": "2026-12-18",
+     "a": ""
+    },
     {
      "t": "Reduced-dose, time-limited teclistamab consolidation in newly diagnosed multiple myeloma: a phase II proof-of-concept study",
      "u": "https://www.nature.com/articles/s41408-026-01683-9",
@@ -992,17 +1001,9 @@
      "j": "Blood Cancer J",
      "d": "2026-10-30",
      "a": ""
-    },
-    {
-     "t": "Beyond binary: graded frailty assessment and outcomes after CAR-T cell therapy in relapsed/refractory multiple myeloma",
-     "u": "https://www.nature.com/articles/s41408-026-01653-1",
-     "j": "Blood Cancer J",
-     "d": "2026-10-28",
-     "a": "Hashmi H et al.",
-     "p": "42957637"
     }
    ],
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "key": "mpn",
@@ -1172,7 +1173,7 @@
      "p": "42686827"
     }
    ],
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "key": "mds",
@@ -1333,7 +1334,7 @@
      "p": "42575951"
     }
    ],
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "key": "ba",
@@ -1525,7 +1526,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "key": "aacr",
@@ -1717,7 +1718,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "key": "jco",
@@ -1728,6 +1729,42 @@
     "https://ascopubs.org/journal/jco"
    ],
    "items": [
+    {
+     "t": "Stereotactic Body Radiotherapy Versus Radiofrequency Ablation for Small (≤3 cm) Hepatocellular Carcinoma (STEREO): A Randomized, Noninferiority, Phase III Trial",
+     "u": "https://doi.org/10.1200/JCO-26-01003",
+     "p": "43204798",
+     "j": "J Clin Oncol",
+     "d": "2026-12-17",
+     "a": "Jung J et al.",
+     "ty": ""
+    },
+    {
+     "t": "One Target, Multiple Therapeutic Modalities: MET in Non-Small Cell Lung Cancer",
+     "u": "https://doi.org/10.1200/JCO-26-02128",
+     "p": "43204793",
+     "j": "J Clin Oncol",
+     "d": "2026-12-17",
+     "a": "Moore CG et al.",
+     "ty": "Editorial"
+    },
+    {
+     "t": "Telisotuzumab Adizutecan (Temab-A, ABBV-400), a Novel c-Met Protein-Targeting Antibody-Drug Conjugate, in Advanced Non-Small Cell Lung Cancer: Results From a Phase I Trial",
+     "u": "https://doi.org/10.1200/JCO-26-00019",
+     "p": "43204792",
+     "j": "J Clin Oncol",
+     "d": "2026-12-17",
+     "a": "Camidge DR et al.",
+     "ty": ""
+    },
+    {
+     "t": "When Should We Restart the Evidence Clock? A Framework for Evaluating Evidence Durability in Local Therapy Trials",
+     "u": "https://doi.org/10.1200/JCO-26-02508",
+     "p": "43204789",
+     "j": "J Clin Oncol",
+     "d": "2026-12-17",
+     "a": "Sanford NN et al.",
+     "ty": ""
+    },
     {
      "t": "Celebrating Glory Days at Journal of Clinical Oncology",
      "u": "https://doi.org/10.1200/JCO-26-02496",
@@ -1853,45 +1890,9 @@
      "d": "2026-12-09",
      "a": "Shariat SF et al.",
      "ty": ""
-    },
-    {
-     "t": "One Disease, Not Two: Toward a Continuous Line-of-Therapy Framework for Prostate Cancer Treatment and Drug Development",
-     "u": "https://doi.org/10.1200/JCO-26-02361",
-     "p": "43159635",
-     "j": "J Clin Oncol",
-     "d": "2026-12-09",
-     "a": "Jarrett R et al.",
-     "ty": ""
-    },
-    {
-     "t": "Reply to: COMBI-I Overall Survival: What Does the Overall Hazard Ratio Represent?",
-     "u": "https://doi.org/10.1200/JCO-26-02594",
-     "p": "43159634",
-     "j": "J Clin Oncol",
-     "d": "2026-12-09",
-     "a": "Vaury A et al.",
-     "ty": ""
-    },
-    {
-     "t": "COMBI-I Overall Survival: What Does the Overall Hazard Ratio Represent?",
-     "u": "https://doi.org/10.1200/JCO-26-02139",
-     "p": "43159633",
-     "j": "J Clin Oncol",
-     "d": "2026-12-09",
-     "a": "Wang T et al.",
-     "ty": "Letter"
-    },
-    {
-     "t": "Trastuzumab Deruxtecan for Active Brain Metastases in HER2-Low Metastatic Breast Cancer: A Multicenter Phase II Trial",
-     "u": "https://doi.org/10.1200/JCO-26-01863",
-     "p": "43158273",
-     "j": "J Clin Oncol",
-     "d": "2026-12-09",
-     "a": "Marhold M et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   }
  ]
 }
