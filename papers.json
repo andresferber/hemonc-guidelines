@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18 16:29 UTC",
+ "built": "2026-12-19 15:36 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -10,6 +10,24 @@
     "https://ashpublications.org/blood/first-edition"
    ],
    "items": [
+    {
+     "t": "Epigenetic-Targeted Therapies in Germinal Center B-cell Lymphomas: Opportunities and Hurdles",
+     "u": "https://doi.org/10.1182/blood.2025032653",
+     "p": "43210719",
+     "j": "Blood",
+     "d": "2026-12-18",
+     "a": "Lakra P et al.",
+     "ty": ""
+    },
+    {
+     "t": "A distinct Ms4a3⁺ hematopoietic stem cell subset orchestrates myeloid skewing under stress",
+     "u": "https://doi.org/10.1182/blood.2026035700",
+     "p": "43210714",
+     "j": "Blood",
+     "d": "2026-12-18",
+     "a": "Hu M et al.",
+     "ty": ""
+    },
     {
      "t": "Memory CD4+ T cells recognize divergent HLA-DP immunopeptidomes and contribute to leukemia control after allogeneic HCT",
      "u": "https://doi.org/10.1182/blood.2026036053",
@@ -171,27 +189,9 @@
      "d": "2026-12-17",
      "a": "",
      "ty": ""
-    },
-    {
-     "t": "Extranodal pleural multicentric Castleman disease bridges KICS and KSHV/HHV-8 lymphoproliferation",
-     "u": "https://doi.org/10.1182/blood.2026036055",
-     "p": "43203653",
-     "j": "Blood",
-     "d": "2026-12-17",
-     "a": "Dossier A et al.",
-     "ty": ""
-    },
-    {
-     "t": "Introduction to a How I Treat series on women and bleeding disorders",
-     "u": "https://doi.org/10.1182/blood.2026036783",
-     "p": "43203652",
-     "j": "Blood",
-     "d": "2026-12-17",
-     "a": "James PD",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-18"
+   "updated": "2026-12-19"
   },
   {
    "key": "nejm",
@@ -363,7 +363,7 @@
      "p": "43158512"
     }
    ],
-   "updated": "2026-12-18"
+   "updated": "2026-12-19"
   },
   {
    "key": "leuk",
@@ -374,6 +374,13 @@
     "https://www.nature.com/subjects/leukaemia"
    ],
    "items": [
+    {
+     "t": "Dynamics of ribosomal RNA transcription and abundance in normal and leukemic hematopoiesis",
+     "u": "https://www.nature.com/articles/s41467-026-81105-3",
+     "j": "Nat Commun",
+     "d": "2026-12-19",
+     "a": ""
+    },
     {
      "t": "Decitabine-induced CD38 upregulation augments daratumumab activity in xenograft T-cell acute lymphoblastic leukemia",
      "u": "https://www.nature.com/articles/s41375-026-03198-5",
@@ -504,17 +511,9 @@
      "d": "2026-11-27",
      "a": "Sakuma M et al.",
      "p": "43103978"
-    },
-    {
-     "t": "In-depth immune and metabolic profiling of chronic lymphocytic leukemia patients to uncover treatment-specific changes to the T-cell compartment",
-     "u": "https://www.nature.com/articles/s41375-026-03196-7",
-     "j": "Leukemia",
-     "d": "2026-11-27",
-     "a": "Jacobs CF et al.",
-     "p": "43103979"
     }
    ],
-   "updated": "2026-12-18"
+   "updated": "2026-12-19"
   },
   {
    "key": "nhl",
@@ -525,6 +524,13 @@
     "https://www.nature.com/subjects/non-hodgkin-lymphoma"
    ],
    "items": [
+    {
+     "t": "Functional drug screening across complementary clinical and preclinical models to uncover therapeutic vulnerabilities in mantle cell lymphoma",
+     "u": "https://www.nature.com/articles/s41419-026-09490-7",
+     "j": "Cell Death Dis",
+     "d": "2026-12-19",
+     "a": ""
+    },
     {
      "t": "A novel CREBBP/p300 activator, YF2, enhances cytotoxic and immune-mediated responses in B-cell lymphoma",
      "u": "https://www.nature.com/articles/s41375-026-03208-6",
@@ -668,17 +674,9 @@
      "j": "Blood Cancer J",
      "d": "2026-10-30",
      "a": ""
-    },
-    {
-     "t": "Socioeconomic deprivation does not affect survival outcomes in patients with mantle cell lymphoma: evidence from a German nationwide study",
-     "u": "https://www.nature.com/articles/s41408-026-01658-w",
-     "j": "Blood Cancer J",
-     "d": "2026-10-30",
-     "a": "von Kroge S et al.",
-     "p": "42963359"
     }
    ],
-   "updated": "2026-12-18"
+   "updated": "2026-12-19"
   },
   {
    "key": "hl",
@@ -842,7 +840,7 @@
      "p": "40295827"
     }
    ],
-   "updated": "2026-12-18"
+   "updated": "2026-12-19"
   },
   {
    "key": "mm",
@@ -854,11 +852,19 @@
    ],
    "items": [
     {
+     "t": "APOBEC3B links the hyper-APOBEC phenotype to replication-stress signaling in multiple myeloma",
+     "u": "https://www.nature.com/articles/s41408-026-01704-7",
+     "j": "Blood Cancer J",
+     "d": "2026-12-19",
+     "a": ""
+    },
+    {
      "t": "CD62L enrichment generates an early-memory CAR-T product with superior persistence and antimyeloma activity",
      "u": "https://www.nature.com/articles/s41467-026-80574-w",
      "j": "Nat Commun",
      "d": "2026-12-18",
-     "a": ""
+     "a": "Asherie N et al.",
+     "p": "43212310"
     },
     {
      "t": "Reduced-dose, time-limited teclistamab consolidation in newly diagnosed multiple myeloma: a phase II proof-of-concept study",
@@ -994,16 +1000,9 @@
      "d": "2026-11-02",
      "a": "O'Donnell EK et al.",
      "p": "42971959"
-    },
-    {
-     "t": "Biomarkers of cellular senescence and their association with frailty, clinical outcomes, and survival in multiple myeloma",
-     "u": "https://www.nature.com/articles/s41408-026-01652-2",
-     "j": "Blood Cancer J",
-     "d": "2026-10-30",
-     "a": ""
     }
    ],
-   "updated": "2026-12-18"
+   "updated": "2026-12-19"
   },
   {
    "key": "mpn",
@@ -1173,7 +1172,7 @@
      "p": "42686827"
     }
    ],
-   "updated": "2026-12-18"
+   "updated": "2026-12-19"
   },
   {
    "key": "mds",
@@ -1334,7 +1333,7 @@
      "p": "42575951"
     }
    ],
-   "updated": "2026-12-18"
+   "updated": "2026-12-19"
   },
   {
    "key": "ba",
@@ -1526,7 +1525,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-18"
+   "updated": "2026-12-19"
   },
   {
    "key": "aacr",
@@ -1537,6 +1536,15 @@
     "https://aacrjournals.org/cancerres"
    ],
    "items": [
+    {
+     "t": "The Stage V Hypothesis: Macrovascular Infiltration, Canceremia, and the Case for TNMV Staging",
+     "u": "https://doi.org/10.1158/0008-5472.CAN-26-3672",
+     "p": "43210925",
+     "j": "Cancer Res",
+     "d": "2026-12-18",
+     "a": "Ligorio M et al.",
+     "ty": ""
+    },
     {
      "t": "Neutrophil-Derived Itaconate Drives Lenvatinib Resistance in Hepatocellular Carcinoma by Alkylating PKM2 to Enhance HIF Transcriptional Activity",
      "u": "https://doi.org/10.1158/0008-5472.CAN-26-1489",
@@ -1707,18 +1715,9 @@
      "d": "2026-12-01",
      "a": "Wang B et al.",
      "ty": ""
-    },
-    {
-     "t": "The OTX2-CALCOCO2 Signaling Axis Drives Aggressiveness and POLθ-Dependent Radiotherapy Resistance in Group 3 Medulloblastoma",
-     "u": "https://doi.org/10.1158/0008-5472.CAN-26-0805",
-     "p": "43111379",
-     "j": "Cancer Res",
-     "d": "2026-11-30",
-     "a": "Marabitti V et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-18"
+   "updated": "2026-12-19"
   },
   {
    "key": "jco",
@@ -1892,7 +1891,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-18"
+   "updated": "2026-12-19"
   }
  ]
 }
