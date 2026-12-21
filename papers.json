@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20 15:50 UTC",
+ "built": "2026-12-21 19:56 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -191,7 +191,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   },
   {
    "key": "nejm",
@@ -363,7 +363,7 @@
      "p": "43158512"
     }
    ],
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   },
   {
    "key": "leuk",
@@ -513,7 +513,7 @@
      "p": "43103978"
     }
    ],
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   },
   {
    "key": "nhl",
@@ -524,6 +524,13 @@
     "https://www.nature.com/subjects/non-hodgkin-lymphoma"
    ],
    "items": [
+    {
+     "t": "Phosphoinositide-dependent protein kinase 1 is potentially a widely effective target for AKT inhibition in lymphoma",
+     "u": "https://www.nature.com/articles/s41420-026-03508-x",
+     "j": "Cell Death Discov",
+     "d": "2026-12-21",
+     "a": ""
+    },
     {
      "t": "Functional drug screening across complementary clinical and preclinical models to uncover therapeutic vulnerabilities in mantle cell lymphoma",
      "u": "https://www.nature.com/articles/s41419-026-09490-7",
@@ -667,16 +674,9 @@
      "d": "2026-11-02",
      "a": "Farag OB et al.",
      "p": "42972012"
-    },
-    {
-     "t": "Nivolumab consolidation in patients with double and triple hit high-grade B-cell lymphoma in complete metabolic remission after DA-EPOCH-R",
-     "u": "https://www.nature.com/articles/s41408-026-01657-x",
-     "j": "Blood Cancer J",
-     "d": "2026-10-30",
-     "a": ""
     }
    ],
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   },
   {
    "key": "hl",
@@ -840,7 +840,7 @@
      "p": "40295827"
     }
    ],
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   },
   {
    "key": "mm",
@@ -1002,7 +1002,7 @@
      "p": "42971959"
     }
    ],
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   },
   {
    "key": "mpn",
@@ -1172,7 +1172,7 @@
      "p": "42686827"
     }
    ],
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   },
   {
    "key": "mds",
@@ -1333,7 +1333,7 @@
      "p": "42575951"
     }
    ],
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   },
   {
    "key": "ba",
@@ -1525,7 +1525,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   },
   {
    "key": "aacr",
@@ -1717,7 +1717,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   },
   {
    "key": "jco",
@@ -1891,7 +1891,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   }
  ]
 }
