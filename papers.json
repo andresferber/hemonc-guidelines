@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21 19:56 UTC",
+ "built": "2026-12-22 17:40 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -10,6 +10,15 @@
     "https://ashpublications.org/blood/first-edition"
    ],
    "items": [
+    {
+     "t": "Inherited human TFIIIA deficiency disrupts T-cell development",
+     "u": "https://doi.org/10.1182/blood.2026035903",
+     "p": "43224967",
+     "j": "Blood",
+     "d": "2026-12-22",
+     "a": "Duthoo E et al.",
+     "ty": ""
+    },
     {
      "t": "Epigenetic-Targeted Therapies in Germinal Center B-cell Lymphomas: Opportunities and Hurdles",
      "u": "https://doi.org/10.1182/blood.2025032653",
@@ -180,18 +189,9 @@
      "d": "2026-12-17",
      "a": "Morikawa S et al.",
      "ty": ""
-    },
-    {
-     "t": "Genomic drivers of leukemia in adult B-ALL",
-     "u": "https://doi.org/10.1182/blood.2026037115",
-     "p": "43203654",
-     "j": "Blood",
-     "d": "2026-12-17",
-     "a": "",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "key": "nejm",
@@ -363,7 +363,7 @@
      "p": "43158512"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "key": "leuk",
@@ -513,7 +513,7 @@
      "p": "43103978"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "key": "nhl",
@@ -619,7 +619,8 @@
      "u": "https://www.nature.com/articles/s41467-026-79260-8",
      "j": "Nat Commun",
      "d": "2026-11-11",
-     "a": ""
+     "a": "Fernández-Nevado L et al.",
+     "p": "43223922"
     },
     {
      "t": "Metabolic tumor volume trajectory during bridging and association with outcomes after CAR T infusion in large B-cell lymphoma",
@@ -676,7 +677,7 @@
      "p": "42972012"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "key": "hl",
@@ -840,7 +841,7 @@
      "p": "40295827"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "key": "mm",
@@ -1002,7 +1003,7 @@
      "p": "42971959"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "key": "mpn",
@@ -1172,7 +1173,7 @@
      "p": "42686827"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "key": "mds",
@@ -1274,7 +1275,8 @@
      "u": "https://www.nature.com/articles/s41408-026-01637-1",
      "j": "Blood Cancer J",
      "d": "2026-10-01",
-     "a": ""
+     "a": "Lee WH et al.",
+     "p": "43223881"
     },
     {
      "t": "Allogeneic hematopoietic cell transplantation for myelodysplastic syndrome in young adults: A retrospective study on behalf of the EBMT Chronic Malignancies Working Party",
@@ -1333,7 +1335,7 @@
      "p": "42575951"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "key": "ba",
@@ -1525,7 +1527,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "key": "aacr",
@@ -1536,6 +1538,24 @@
     "https://aacrjournals.org/cancerres"
    ],
    "items": [
+    {
+     "t": "Mono-ADP-Ribosylation Drives Immunosuppression and Cross-Resistance to Therapy Through Cancer Cell Intrinsic and Extrinsic Mechanisms",
+     "u": "https://doi.org/10.1158/0008-5472.CAN-26-2402",
+     "p": "43226261",
+     "j": "Cancer Res",
+     "d": "2026-12-22",
+     "a": "Sun Y et al.",
+     "ty": ""
+    },
+    {
+     "t": "AI-Guided scFv Optimization Enhances CAR-T Cell Selectivity and Efficacy in Solid Tumors",
+     "u": "https://doi.org/10.1158/0008-5472.CAN-26-2864",
+     "p": "43226257",
+     "j": "Cancer Res",
+     "d": "2026-12-22",
+     "a": "Wang SH et al.",
+     "ty": ""
+    },
     {
      "t": "The Stage V Hypothesis: Macrovascular Infiltration, Canceremia, and the Case for TNMV Staging",
      "u": "https://doi.org/10.1158/0008-5472.CAN-26-3672",
@@ -1697,27 +1717,9 @@
      "d": "2026-12-02",
      "a": "Facchine IM et al.",
      "ty": ""
-    },
-    {
-     "t": "Prostate Cancer Phenotypes Determined from Circulating Tumor DNA Associate with Imaging Parameters and Outcomes to 177Lu-PSMA-617 Therapy",
-     "u": "https://doi.org/10.1158/0008-5472.CAN-26-3081",
-     "p": "43118349",
-     "j": "Cancer Res",
-     "d": "2026-12-01",
-     "a": "Patton RD et al.",
-     "ty": ""
-    },
-    {
-     "t": "Tobacco Exposure-Driven Metabolic Reprogramming Induces CD8+ T Cell Exhaustion in Head and Neck Squamous Cell Carcinoma",
-     "u": "https://doi.org/10.1158/0008-5472.CAN-25-3352",
-     "p": "43118347",
-     "j": "Cancer Res",
-     "d": "2026-12-01",
-     "a": "Wang B et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "key": "jco",
@@ -1728,6 +1730,24 @@
     "https://ascopubs.org/journal/jco"
    ],
    "items": [
+    {
+     "t": "First-Line Toripalimab Plus Chemotherapy for Recurrent or Metastatic Nasopharyngeal Carcinoma: Six-Year Survival Follow-Up and Quality of Life From JUPITER-02 Study",
+     "u": "https://doi.org/10.1200/JCO-26-01366",
+     "p": "43222650",
+     "j": "J Clin Oncol",
+     "d": "2026-12-21",
+     "a": "Chen QY et al.",
+     "ty": ""
+    },
+    {
+     "t": "Continuation of osimertinib with platinum-pemetrexed after extracranial progression in EGFR-mutant non-small cell lung cancer with controlled CNS metastases: EPONA (TORG1938) randomized phase II trial",
+     "u": "https://doi.org/10.1200/JCO-26-02795",
+     "p": "43222645",
+     "j": "J Clin Oncol",
+     "d": "2026-12-21",
+     "a": "Okuma Y et al.",
+     "ty": ""
+    },
     {
      "t": "Stereotactic Body Radiotherapy Versus Radiofrequency Ablation for Small (≤3 cm) Hepatocellular Carcinoma (STEREO): A Randomized, Noninferiority, Phase III Trial",
      "u": "https://doi.org/10.1200/JCO-26-01003",
@@ -1871,27 +1891,9 @@
      "d": "2026-12-10",
      "a": "Strosberg J et al.",
      "ty": ""
-    },
-    {
-     "t": "Omission of Surgery in Early Human Epidermal Growth Factor Receptor 2-Positive Breast Cancer With Clinical Complete Response After Primary Systemic Therapy: The Single-Arm Confirmatory Trial JCOG1806 (AMATERAS-BC)",
-     "u": "https://doi.org/10.1200/JCO-26-02543",
-     "p": "43164535",
-     "j": "J Clin Oncol",
-     "d": "2026-12-10",
-     "a": "Shigematsu H et al.",
-     "ty": ""
-    },
-    {
-     "t": "Gemcitabine Intravesical System (gem-iDRS) Plus Cetrelimab Versus Trimodality Therapy in Muscle-Invasive Bladder Cancer: the Randomized Phase III SunRISe-2 Trial",
-     "u": "https://doi.org/10.1200/JCO-26-01554",
-     "p": "43159681",
-     "j": "J Clin Oncol",
-     "d": "2026-12-09",
-     "a": "Shariat SF et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   }
  ]
 }
