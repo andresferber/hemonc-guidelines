@@ -1,5 +1,5 @@
 {
- "built": "2026-12-22 17:40 UTC",
+ "built": "2026-12-23 17:33 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -10,6 +10,15 @@
     "https://ashpublications.org/blood/first-edition"
    ],
    "items": [
+    {
+     "t": "How I Treat Hypereosinophilic Syndrome with Eosinophil-Targeting Biologics",
+     "u": "https://doi.org/10.1182/blood.2025032832",
+     "p": "43227363",
+     "j": "Blood",
+     "d": "2026-12-22",
+     "a": "Khoury P et al.",
+     "ty": ""
+    },
     {
      "t": "Inherited human TFIIIA deficiency disrupts T-cell development",
      "u": "https://doi.org/10.1182/blood.2026035903",
@@ -180,18 +189,9 @@
      "d": "2026-12-17",
      "a": "Kamel KS et al.",
      "ty": ""
-    },
-    {
-     "t": "Giant leukocyte granules and silvery hair reveal Chédiak-Higashi syndrome",
-     "u": "https://doi.org/10.1182/blood.2026036491",
-     "p": "43203655",
-     "j": "Blood",
-     "d": "2026-12-17",
-     "a": "Morikawa S et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "key": "nejm",
@@ -363,7 +363,7 @@
      "p": "43158512"
     }
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "key": "leuk",
@@ -374,6 +374,13 @@
     "https://www.nature.com/subjects/leukaemia"
    ],
    "items": [
+    {
+     "t": "Ivosidenib effective in patients with newly diagnosed AML",
+     "u": "https://www.nature.com/articles/s41571-026-01250-y",
+     "j": "Nat Rev Clin Oncol",
+     "d": "2026-12-23",
+     "a": ""
+    },
     {
      "t": "Dynamics of ribosomal RNA transcription and abundance in normal and leukemic hematopoiesis",
      "u": "https://www.nature.com/articles/s41467-026-81105-3",
@@ -503,17 +510,9 @@
      "d": "2026-11-30",
      "a": "Eken JA et al.",
      "p": "43113785"
-    },
-    {
-     "t": "Female-specific characteristics of UBA1 variants among VEXAS and myeloid malignancy",
-     "u": "https://www.nature.com/articles/s41375-026-03188-7",
-     "j": "Leukemia",
-     "d": "2026-11-27",
-     "a": "Sakuma M et al.",
-     "p": "43103978"
     }
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "key": "nhl",
@@ -677,7 +676,7 @@
      "p": "42972012"
     }
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "key": "hl",
@@ -841,7 +840,7 @@
      "p": "40295827"
     }
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "key": "mm",
@@ -1003,7 +1002,7 @@
      "p": "42971959"
     }
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "key": "mpn",
@@ -1173,7 +1172,7 @@
      "p": "42686827"
     }
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "key": "mds",
@@ -1335,7 +1334,7 @@
      "p": "42575951"
     }
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "key": "ba",
@@ -1346,6 +1345,60 @@
     "https://ashpublications.org/bloodadvances"
    ],
    "items": [
+    {
+     "t": "PET dynamic evaluation defines early relapse in diffuse large B cell lymphoma",
+     "u": "https://doi.org/10.1182/bloodadvances.2026022369",
+     "p": "43227441",
+     "j": "Blood Adv",
+     "d": "2026-12-22",
+     "a": "Hong Y et al.",
+     "ty": ""
+    },
+    {
+     "t": "Expanding Donor Access Without Compromising Quality of Life: Patient-Reported Outcomes from the ACCESS Trial",
+     "u": "https://doi.org/10.1182/bloodadvances.2026022333",
+     "p": "43227438",
+     "j": "Blood Adv",
+     "d": "2026-12-22",
+     "a": "Kennedy VE et al.",
+     "ty": ""
+    },
+    {
+     "t": "Disentangling Intrinsic and Hydroxyurea-Associated HbF Dynamics in Sickle Cell Disease Through Longitudinal Modeling",
+     "u": "https://doi.org/10.1182/bloodadvances.2026021498",
+     "p": "43227434",
+     "j": "Blood Adv",
+     "d": "2026-12-22",
+     "a": "Zheng M et al.",
+     "ty": ""
+    },
+    {
+     "t": "Getting a grip on fitness in myelodysplastic syndrome",
+     "u": "https://doi.org/10.1182/bloodadvances.2026022354",
+     "p": "43227000",
+     "j": "Blood Adv",
+     "d": "2026-12-22",
+     "a": "Hadjis AD et al.",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "Cognitive screening for adults with sickle cell disease",
+     "u": "https://doi.org/10.1182/bloodadvances.2026021995",
+     "p": "43226999",
+     "j": "Blood Adv",
+     "d": "2026-12-22",
+     "a": "Longoria JN et al.",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "Celebrating 10 years of Blood Advances",
+     "u": "https://doi.org/10.1182/bloodadvances.2026023256",
+     "p": "43226998",
+     "j": "Blood Adv",
+     "d": "2026-12-22",
+     "a": "Bollard CM et al.",
+     "ty": ""
+    },
     {
      "t": "Rapid detection of KSHV/HHV-8-infected viroblasts accelerates the diagnosis of KSHV/HHV-8 inflammatory disorders",
      "u": "https://doi.org/10.1182/bloodadvances.2026022506",
@@ -1471,63 +1524,9 @@
      "d": "2026-12-14",
      "a": "Rajak J et al.",
      "ty": ""
-    },
-    {
-     "t": "Measurable residual disease detection by RT-qPCR for pediatric acute myeloid leukemia",
-     "u": "https://doi.org/10.1182/bloodadvances.2026021493",
-     "p": "43180974",
-     "j": "Blood Adv",
-     "d": "2026-12-13",
-     "a": "Walia A et al.",
-     "ty": ""
-    },
-    {
-     "t": "Obecabtagene autoleucel in adult R/R B-ALL: deep molecular remission as a predictor of outcomes",
-     "u": "https://doi.org/10.1182/bloodadvances.2026022075",
-     "p": "43179725",
-     "j": "Blood Adv",
-     "d": "2026-12-12",
-     "a": "Jabbour E et al.",
-     "ty": ""
-    },
-    {
-     "t": "Breathing new life into PFT interpretation in chronic GVHD",
-     "u": "https://doi.org/10.1182/bloodadvances.2026022589",
-     "p": "43172211",
-     "j": "Blood Adv",
-     "d": "2026-12-11",
-     "a": "Pusic I et al.",
-     "ty": "Editorial, Comment"
-    },
-    {
-     "t": "Metformin and Thrombosis Risk in Older Patients with MPN",
-     "u": "https://doi.org/10.1182/bloodadvances.2026023071",
-     "p": "43172166",
-     "j": "Blood Adv",
-     "d": "2026-12-11",
-     "a": "Stempel JM et al.",
-     "ty": ""
-    },
-    {
-     "t": "Nationwide multidisciplinary evaluation integrating whole-genome sequencing in hereditary red blood cell disorders",
-     "u": "https://doi.org/10.1182/bloodadvances.2026020777",
-     "p": "43171742",
-     "j": "Blood Adv",
-     "d": "2026-12-11",
-     "a": "Doeven T et al.",
-     "ty": ""
-    },
-    {
-     "t": "Safety of a structured community handoff model for shortened post-CAR-T monitoring after REMS elimination",
-     "u": "https://doi.org/10.1182/bloodadvances.2026022393",
-     "p": "43171739",
-     "j": "Blood Adv",
-     "d": "2026-12-11",
-     "a": "Hane B et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "key": "aacr",
@@ -1719,7 +1718,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "key": "jco",
@@ -1730,6 +1729,33 @@
     "https://ascopubs.org/journal/jco"
    ],
    "items": [
+    {
+     "t": "From De-Escalation to Elimination: Can We Omit Surgery After Neoadjuvant Therapy?",
+     "u": "https://doi.org/10.1200/JCO-26-02842",
+     "p": "43227388",
+     "j": "J Clin Oncol",
+     "d": "2026-12-22",
+     "a": "Pfob A et al.",
+     "ty": "Editorial"
+    },
+    {
+     "t": "The Patient Who Did Not Have Cancer",
+     "u": "https://doi.org/10.1200/JCO-26-01597",
+     "p": "43227380",
+     "j": "J Clin Oncol",
+     "d": "2026-12-22",
+     "a": "Joshua AM",
+     "ty": ""
+    },
+    {
+     "t": "Surgical Margin Width and Re-Excision in Ductal Carcinoma In Situ",
+     "u": "https://doi.org/10.1200/JCO-26-02523",
+     "p": "43227379",
+     "j": "J Clin Oncol",
+     "d": "2026-12-22",
+     "a": "Obeid M et al.",
+     "ty": ""
+    },
     {
      "t": "First-Line Toripalimab Plus Chemotherapy for Recurrent or Metastatic Nasopharyngeal Carcinoma: Six-Year Survival Follow-Up and Quality of Life From JUPITER-02 Study",
      "u": "https://doi.org/10.1200/JCO-26-01366",
@@ -1882,18 +1908,9 @@
      "d": "2026-12-10",
      "a": "Parsons HM et al.",
      "ty": "Editorial"
-    },
-    {
-     "t": "Optimizing Outcomes for Patients With Advanced Extrapulmonary Neuroendocrine Carcinoma: Should Our Therapies Align With Small Cell Lung Cancer or With the Anatomic Site of Origin?",
-     "u": "https://doi.org/10.1200/JCO-26-02154",
-     "p": "43165825",
-     "j": "J Clin Oncol",
-     "d": "2026-12-10",
-     "a": "Strosberg J et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   }
  ]
 }
