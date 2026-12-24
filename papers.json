@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23 17:33 UTC",
+ "built": "2026-12-24 17:27 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -10,6 +10,78 @@
     "https://ashpublications.org/blood/first-edition"
    ],
    "items": [
+    {
+     "t": "The LEFt rule and D-dimer to exclude deep vein thrombosis in pregnancy",
+     "u": "https://doi.org/10.1182/blood.2026035538",
+     "p": "43231675",
+     "j": "Blood",
+     "d": "2026-12-23",
+     "a": "Righini M et al.",
+     "ty": ""
+    },
+    {
+     "t": "Functional Genomics Reveals Novel Regulators of NF-κB as Determinants of Glucocorticoid Sensitivity in Multiple Myeloma",
+     "u": "https://doi.org/10.1182/blood.2026033579",
+     "p": "43231653",
+     "j": "Blood",
+     "d": "2026-12-23",
+     "a": "Sobh A et al.",
+     "ty": ""
+    },
+    {
+     "t": "Schwann cell-derived TGF-β1 induces L-arginine deprivation to restrain NK cell tumor immunosurveillance",
+     "u": "https://doi.org/10.1182/blood.2026035672",
+     "p": "43231652",
+     "j": "Blood",
+     "d": "2026-12-23",
+     "a": "Wang D et al.",
+     "ty": ""
+    },
+    {
+     "t": "Integrating response and genetics to reduce treatment among patients with ETV6::RUNX1 or high hyperdiploid ALL",
+     "u": "https://doi.org/10.1182/blood.2026035949",
+     "p": "43231651",
+     "j": "Blood",
+     "d": "2026-12-23",
+     "a": "Moorman AV et al.",
+     "ty": ""
+    },
+    {
+     "t": "Liver-targeted nanoparticle delivery of bioorthogonally labeled induced regulatory T cells treats acute GvHD",
+     "u": "https://doi.org/10.1182/blood.2026033917",
+     "p": "43231650",
+     "j": "Blood",
+     "d": "2026-12-23",
+     "a": "Hyun H et al.",
+     "ty": ""
+    },
+    {
+     "t": "Title: CD4-derived IL-2 counteracts rapamycin-mediated suppression of alloreactive CD8 effector program",
+     "u": "https://doi.org/10.1182/blood.2026033544",
+     "p": "43231648",
+     "j": "Blood",
+     "d": "2026-12-23",
+     "a": "Jang Y et al.",
+     "ty": ""
+    },
+    {
+     "t": "Antibody competition and CD38 receptor recovery in multiple myeloma using super-resolution microscopy",
+     "u": "https://doi.org/10.1182/blood.2026035624",
+     "p": "43231646",
+     "j": "Blood",
+     "d": "2026-12-23",
+     "a": "Verbruggen C et al.",
+     "ty": ""
+    },
+    {
+     "t": "Visualizing anti-CD20 antibody-mediated complement activation in chronic lymphocytic leukemia and multiple myeloma",
+     "u": "https://doi.org/10.1182/blood.2026035532",
+     "p": "43231635",
+     "j": "Blood",
+     "d": "2026-12-23",
+     "a": "Seifert N et al.",
+     "ty": ""
+    },
     {
      "t": "How I Treat Hypereosinophilic Syndrome with Eosinophil-Targeting Biologics",
      "u": "https://doi.org/10.1182/blood.2025032832",
@@ -117,81 +189,9 @@
      "d": "2026-12-17",
      "a": "Moorman AV",
      "ty": "Editorial, Comment"
-    },
-    {
-     "t": "Built to last: NOTCH1 truncations to boost CAR T cells",
-     "u": "https://doi.org/10.1182/blood.2026035942",
-     "p": "43203663",
-     "j": "Blood",
-     "d": "2026-12-17",
-     "a": "Mutaher M et al.",
-     "ty": "Editorial, Comment"
-    },
-    {
-     "t": "Synonymous breaks its silence",
-     "u": "https://doi.org/10.1182/blood.2026036164",
-     "p": "43203662",
-     "j": "Blood",
-     "d": "2026-12-17",
-     "a": "Kline JP et al.",
-     "ty": "Editorial, Comment"
-    },
-    {
-     "t": "Vitamin C licenses red cell recovery",
-     "u": "https://doi.org/10.1182/blood.2026036166",
-     "p": "43203661",
-     "j": "Blood",
-     "d": "2026-12-17",
-     "a": "Gonzalez-Menendez P et al.",
-     "ty": "Editorial, Comment"
-    },
-    {
-     "t": "Unveiling the multifaceted phenotype of B-cell lymphomas",
-     "u": "https://doi.org/10.1182/blood.2026036194",
-     "p": "43203660",
-     "j": "Blood",
-     "d": "2026-12-17",
-     "a": "Basso K",
-     "ty": "Editorial, Comment"
-    },
-    {
-     "t": "Ph-inally time for TKIs in AML with BCR::ABL1 fusion",
-     "u": "https://doi.org/10.1182/blood.2026035908",
-     "p": "43203659",
-     "j": "Blood",
-     "d": "2026-12-17",
-     "a": "Othman J",
-     "ty": "Editorial, Comment"
-    },
-    {
-     "t": "Beyond Virchow: oscillatory shear and DVT origins",
-     "u": "https://doi.org/10.1182/blood.2026036067",
-     "p": "43203658",
-     "j": "Blood",
-     "d": "2026-12-17",
-     "a": "Andraska EA et al.",
-     "ty": "Editorial, Comment"
-    },
-    {
-     "t": "Garcia JS, Flamand Y, Penter L, et al. Ipilimumab plus decitabine for patients with MDS or AML in posttransplant or transplant-naïve settings. Blood. 2023;141(15):1884-1888",
-     "u": "https://doi.org/10.1182/blood.2026037066",
-     "p": "43203657",
-     "j": "Blood",
-     "d": "2026-12-17",
-     "a": "",
-     "ty": ""
-    },
-    {
-     "t": "Blasts with cup-shaped nuclei signal NPM1 mutation in CML myeloid blast phase",
-     "u": "https://doi.org/10.1182/blood.2026036245",
-     "p": "43203656",
-     "j": "Blood",
-     "d": "2026-12-17",
-     "a": "Kamel KS et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   {
    "key": "nejm",
@@ -363,7 +363,7 @@
      "p": "43158512"
     }
    ],
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   {
    "key": "leuk",
@@ -512,7 +512,8 @@
      "p": "43113785"
     }
    ],
-   "updated": "2026-12-23"
+   "updated": "2026-12-23",
+   "error": "HTTP Error 503: Backend is unhealthy"
   },
   {
    "key": "nhl",
@@ -676,7 +677,8 @@
      "p": "42972012"
     }
    ],
-   "updated": "2026-12-23"
+   "updated": "2026-12-23",
+   "error": "HTTP Error 503: Backend is unhealthy"
   },
   {
    "key": "hl",
@@ -840,7 +842,8 @@
      "p": "40295827"
     }
    ],
-   "updated": "2026-12-23"
+   "updated": "2026-12-23",
+   "error": "HTTP Error 503: Backend is unhealthy"
   },
   {
    "key": "mm",
@@ -1002,7 +1005,8 @@
      "p": "42971959"
     }
    ],
-   "updated": "2026-12-23"
+   "updated": "2026-12-23",
+   "error": "HTTP Error 503: Backend is unhealthy"
   },
   {
    "key": "mpn",
@@ -1172,7 +1176,8 @@
      "p": "42686827"
     }
    ],
-   "updated": "2026-12-23"
+   "updated": "2026-12-23",
+   "error": "HTTP Error 503: Backend is unhealthy"
   },
   {
    "key": "mds",
@@ -1334,7 +1339,8 @@
      "p": "42575951"
     }
    ],
-   "updated": "2026-12-23"
+   "updated": "2026-12-23",
+   "error": "HTTP Error 503: Backend is unhealthy"
   },
   {
    "key": "ba",
@@ -1345,6 +1351,51 @@
     "https://ashpublications.org/bloodadvances"
    ],
    "items": [
+    {
+     "t": "A Biomarker-Integrated Day 7 MAGIC Response Reliably Predicts Outcomes in Minnesota Standard Risk Acute GVHD",
+     "u": "https://doi.org/10.1182/bloodadvances.2026022047",
+     "p": "43233510",
+     "j": "Blood Adv",
+     "d": "2026-12-23",
+     "a": "Louloudis IE et al.",
+     "ty": ""
+    },
+    {
+     "t": "Longitudinal single-cell transcriptomics reveals reversible transcriptional state of plasma cells in AL amyloidosis",
+     "u": "https://doi.org/10.1182/bloodadvances.2026022012",
+     "p": "43233509",
+     "j": "Blood Adv",
+     "d": "2026-12-23",
+     "a": "Smith J et al.",
+     "ty": ""
+    },
+    {
+     "t": "Age and cytomegalovirus reactivation during bispecific antibody therapy in relapsed/refractory multiple myeloma",
+     "u": "https://doi.org/10.1182/bloodadvances.2026022884",
+     "p": "43233508",
+     "j": "Blood Adv",
+     "d": "2026-12-23",
+     "a": "Kikuchi T et al.",
+     "ty": ""
+    },
+    {
+     "t": "Olink Proteomics Identifies TCL1A as a Fluid-Based Biomarker for Primary Central Nervous System Lymphoma",
+     "u": "https://doi.org/10.1182/bloodadvances.2026021231",
+     "p": "43233507",
+     "j": "Blood Adv",
+     "d": "2026-12-23",
+     "a": "Cao J et al.",
+     "ty": ""
+    },
+    {
+     "t": "Modeling Genetic Diversity in Sickle Cell Disease Reveals Heterogeneous Responses to HbF-Inducing Therapies",
+     "u": "https://doi.org/10.1182/bloodadvances.2026021756",
+     "p": "43233505",
+     "j": "Blood Adv",
+     "d": "2026-12-23",
+     "a": "Pate B et al.",
+     "ty": ""
+    },
     {
      "t": "PET dynamic evaluation defines early relapse in diffuse large B cell lymphoma",
      "u": "https://doi.org/10.1182/bloodadvances.2026022369",
@@ -1479,54 +1530,9 @@
      "d": "2026-12-15",
      "a": "Alonso Fernández R et al.",
      "ty": ""
-    },
-    {
-     "t": "Large-Scale Genome-Wide Analysis Identifies Candidate Non-HLA Genetic Associations with Acute and Chronic Graft-versus-Host Disease",
-     "u": "https://doi.org/10.1182/bloodadvances.2026021272",
-     "p": "43192075",
-     "j": "Blood Adv",
-     "d": "2026-12-15",
-     "a": "Gorlova OY et al.",
-     "ty": ""
-    },
-    {
-     "t": "First-in-human study of NVG-111, a ROR1×CD3 T-cell engager, in relapsed/refractory CLL and MCL",
-     "u": "https://doi.org/10.1182/bloodadvances.2026021264",
-     "p": "43192072",
-     "j": "Blood Adv",
-     "d": "2026-12-15",
-     "a": "Townsend W et al.",
-     "ty": ""
-    },
-    {
-     "t": "Ristoglogene autogetemcel treatment improves red blood cell health and function in patients with SCD",
-     "u": "https://doi.org/10.1182/bloodadvances.2026022052",
-     "p": "43192069",
-     "j": "Blood Adv",
-     "d": "2026-12-15",
-     "a": "Chockalingam PS et al.",
-     "ty": ""
-    },
-    {
-     "t": "MAGIC Composite Score Predicts Outcomes of Second-Line Therapy for Acute GVHD",
-     "u": "https://doi.org/10.1182/bloodadvances.2026021262",
-     "p": "43186694",
-     "j": "Blood Adv",
-     "d": "2026-12-14",
-     "a": "Sebastian T et al.",
-     "ty": ""
-    },
-    {
-     "t": "Oncogenic PTPN11/SHP2 promotes immune escape in juvenile myelomonocytic leukemia",
-     "u": "https://doi.org/10.1182/bloodadvances.2026020783",
-     "p": "43185815",
-     "j": "Blood Adv",
-     "d": "2026-12-14",
-     "a": "Rajak J et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   {
    "key": "aacr",
@@ -1537,6 +1543,69 @@
     "https://aacrjournals.org/cancerres"
    ],
    "items": [
+    {
+     "t": "Integration Across Primary Liver Tumors Identifies Clinically Relevant Molecular Subtypes of Hepatocellular Carcinoma (HCC)",
+     "u": "https://doi.org/10.1158/0008-5472.CAN-26-1831",
+     "p": "43233233",
+     "j": "Cancer Res",
+     "d": "2026-12-23",
+     "a": "Dhanasekaran R et al.",
+     "ty": ""
+    },
+    {
+     "t": "Risdiplam Targets Splicing of Oncogenic Transcription Factors to Elicit Antitumor Activity",
+     "u": "https://doi.org/10.1158/0008-5472.CAN-26-0928",
+     "p": "43233230",
+     "j": "Cancer Res",
+     "d": "2026-12-23",
+     "a": "Layden HM et al.",
+     "ty": ""
+    },
+    {
+     "t": "RAS Pathway Mutations Cooperate in Colonic Tumorigenesis",
+     "u": "https://doi.org/10.1158/0008-5472.CAN-25-4791",
+     "p": "43233227",
+     "j": "Cancer Res",
+     "d": "2026-12-23",
+     "a": "Johnson CW et al.",
+     "ty": ""
+    },
+    {
+     "t": "Metabolic Competition for Proline Between Tumor and CD8⁺ T Cells Drives Immune Dysfunction in BRAFV600E Mutant Cancers",
+     "u": "https://doi.org/10.1158/0008-5472.CAN-26-1255",
+     "p": "43233067",
+     "j": "Cancer Res",
+     "d": "2026-12-23",
+     "a": "Dong Y et al.",
+     "ty": ""
+    },
+    {
+     "t": "Osteolysin Drives a Therapeutically Targetable RANKL-Independent Tumor-Osteoclast Signaling Axis that Promotes Breast Cancer Bone Metastasis",
+     "u": "https://doi.org/10.1158/0008-5472.CAN-26-2596",
+     "p": "43233010",
+     "j": "Cancer Res",
+     "d": "2026-12-23",
+     "a": "Zhang S et al.",
+     "ty": ""
+    },
+    {
+     "t": "The TransGCN Framework Combines Hybrid Transformer-Graph Convolutional Network Modeling with Monte Carlo Variability for Spatial Transcriptomics Imputation",
+     "u": "https://doi.org/10.1158/0008-5472.CAN-26-3010",
+     "p": "43233008",
+     "j": "Cancer Res",
+     "d": "2026-12-23",
+     "a": "Yan S et al.",
+     "ty": ""
+    },
+    {
+     "t": "A FOSL1/ESR1 Signature Reveals an ERK-Dependent Vulnerability in CDK4/6 Inhibitor-Resistant Breast Cancer",
+     "u": "https://doi.org/10.1158/0008-5472.CAN-26-1730",
+     "p": "43232953",
+     "j": "Cancer Res",
+     "d": "2026-12-23",
+     "a": "Li M et al.",
+     "ty": ""
+    },
     {
      "t": "Mono-ADP-Ribosylation Drives Immunosuppression and Cross-Resistance to Therapy Through Cancer Cell Intrinsic and Extrinsic Mechanisms",
      "u": "https://doi.org/10.1158/0008-5472.CAN-26-2402",
@@ -1653,72 +1722,9 @@
      "d": "2026-12-08",
      "a": "Luthria K et al.",
      "ty": ""
-    },
-    {
-     "t": "Targeting TNF-α-Mediated Microglia-Glioma Crosstalk at the Invasive Front Inhibits Glioblastoma Progression",
-     "u": "https://doi.org/10.1158/0008-5472.CAN-26-1734",
-     "p": "43152611",
-     "j": "Cancer Res",
-     "d": "2026-12-08",
-     "a": "Zhang XN et al.",
-     "ty": ""
-    },
-    {
-     "t": "Carnitine-Linked Metabolism in Cancer: A Context-Dependent Tumor-Host Therapeutic Axis",
-     "u": "https://doi.org/10.1158/0008-5472.CAN-26-3667",
-     "p": "43137458",
-     "j": "Cancer Res",
-     "d": "2026-12-04",
-     "a": "D'Alessandro A et al.",
-     "ty": ""
-    },
-    {
-     "t": "Multiscale Spatial Integration of Histology and Transcriptomics Uncovers Hidden Architecture of the Tumor Microenvironment",
-     "u": "https://doi.org/10.1158/0008-5472.CAN-26-2170",
-     "p": "43130434",
-     "j": "Cancer Res",
-     "d": "2026-12-03",
-     "a": "Song J et al.",
-     "ty": ""
-    },
-    {
-     "t": "Pre-existing Peripheral CD8⁺ Central Memory T Cell Activation is a Biomarker of Severe Toxicity and Poor Response to Immune Checkpoint Blockade in Melanoma Patients",
-     "u": "https://doi.org/10.1158/0008-5472.CAN-26-1887",
-     "p": "43130092",
-     "j": "Cancer Res",
-     "d": "2026-12-03",
-     "a": "Chang TG et al.",
-     "ty": ""
-    },
-    {
-     "t": "Cancer-Associated Fibroblasts Produce EDIL3 that Drives Lymph Node Metastasis in Breast Cancer by Disrupting Lymphatic Endothelial Junctions",
-     "u": "https://doi.org/10.1158/0008-5472.CAN-25-4889",
-     "p": "43130074",
-     "j": "Cancer Res",
-     "d": "2026-12-03",
-     "a": "Shen L et al.",
-     "ty": ""
-    },
-    {
-     "t": "Beyond the Signal: KRAS Reprograms Fate of Cancer mRNAs",
-     "u": "https://doi.org/10.1158/0008-5472.CAN-26-4260",
-     "p": "43121119",
-     "j": "Cancer Res",
-     "d": "2026-12-02",
-     "a": "Singh K",
-     "ty": ""
-    },
-    {
-     "t": "From Dormancy to Detonation: Chemotherapy Ignites a Senescence-Neutrophil Extracellular Trap-CCDC25 Axis to Reawaken Dormant Pancreatic Cancer Cells in the Liver",
-     "u": "https://doi.org/10.1158/0008-5472.CAN-26-4218",
-     "p": "43121118",
-     "j": "Cancer Res",
-     "d": "2026-12-02",
-     "a": "Facchine IM et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   {
    "key": "jco",
@@ -1910,7 +1916,7 @@
      "ty": "Editorial"
     }
    ],
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   }
  ]
 }
