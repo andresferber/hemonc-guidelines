@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24 17:27 UTC",
+ "built": "2026-12-25 17:24 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -10,6 +10,141 @@
     "https://ashpublications.org/blood/first-edition"
    ],
    "items": [
+    {
+     "t": "A biologic pill for hemophilia A?",
+     "u": "https://doi.org/10.1182/blood.2026036440",
+     "p": "43239718",
+     "j": "Blood",
+     "d": "2026-12-24",
+     "a": "Mahlangu JN",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "BTK inhibition in primary CNS lymphoma: a prospect delayed",
+     "u": "https://doi.org/10.1182/blood.2026036370",
+     "p": "43239717",
+     "j": "Blood",
+     "d": "2026-12-24",
+     "a": "Heger JM",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "IDH3 debuts as a novel factor in LSC survival and response",
+     "u": "https://doi.org/10.1182/blood.2026036237",
+     "p": "43239716",
+     "j": "Blood",
+     "d": "2026-12-24",
+     "a": "Miles LA",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "Vasculopathy of VEXAS syndrome: feed-forward thrombogenesis",
+     "u": "https://doi.org/10.1182/blood.2026036445",
+     "p": "43239715",
+     "j": "Blood",
+     "d": "2026-12-24",
+     "a": "Becker RC",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "DDX41: from inherited risk to unexpected hope",
+     "u": "https://doi.org/10.1182/blood.2026036707",
+     "p": "43239714",
+     "j": "Blood",
+     "d": "2026-12-24",
+     "a": "Kongtim P et al.",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "R-spondin-2: an angiocrine call up for hematopoietic rescue",
+     "u": "https://doi.org/10.1182/blood.2026035379",
+     "p": "43239713",
+     "j": "Blood",
+     "d": "2026-12-24",
+     "a": "Kermani P et al.",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "CD38 in T-ALL: a moving target",
+     "u": "https://doi.org/10.1182/blood.2026036069",
+     "p": "43239712",
+     "j": "Blood",
+     "d": "2026-12-24",
+     "a": "Boissel N",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "sBCMA: missing puzzle piece in multiple myeloma",
+     "u": "https://doi.org/10.1182/blood.2026036191",
+     "p": "43239711",
+     "j": "Blood",
+     "d": "2026-12-24",
+     "a": "Merz M",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "STAG2 deficiency in ALK+ anaplastic large cell lymphoma",
+     "u": "https://doi.org/10.1182/blood.2026036209",
+     "p": "43239710",
+     "j": "Blood",
+     "d": "2026-12-24",
+     "a": "Fiore D",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "Should Hb H disease management begin prenatally?",
+     "u": "https://doi.org/10.1182/blood.2026036371",
+     "p": "43239709",
+     "j": "Blood",
+     "d": "2026-12-24",
+     "a": "Singer ST",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "Beyond biomarkers: BNP directly drives thrombosis",
+     "u": "https://doi.org/10.1182/blood.2026036386",
+     "p": "43239708",
+     "j": "Blood",
+     "d": "2026-12-24",
+     "a": "Carnevale R",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "TCF3::PBX1-rearranged B-lymphoblastic leukemia/lymphoma with λ light-chain expression and absence of immature markers",
+     "u": "https://doi.org/10.1182/blood.2026036426",
+     "p": "43239707",
+     "j": "Blood",
+     "d": "2026-12-24",
+     "a": "Wang T et al.",
+     "ty": ""
+    },
+    {
+     "t": "Chen LY, Aleman A, Larrayoz M, et al. Ikaros degradation by mezigdomide reduces T-cell dysfunction and improves the efficacy of antimyeloma T-cell therapies. Blood. 2026;148(9):1129-1142",
+     "u": "https://doi.org/10.1182/blood.2026037181",
+     "p": "43239706",
+     "j": "Blood",
+     "d": "2026-12-24",
+     "a": "",
+     "ty": ""
+    },
+    {
+     "t": "Pseudohyperdiploidy: endoreduplication of hypodiploidy in B-lymphoblastic leukemia",
+     "u": "https://doi.org/10.1182/blood.2026036306",
+     "p": "43239705",
+     "j": "Blood",
+     "d": "2026-12-24",
+     "a": "Zhang L et al.",
+     "ty": ""
+    },
+    {
+     "t": "Zwaan CM, Tasian SK, Aplenc R, et al. Diagnosis and management of AML in pediatric patients: consensus recommendations from an international expert panel. Blood. 2026;147(14):1532-1561",
+     "u": "https://doi.org/10.1182/blood.2026036828",
+     "p": "43239704",
+     "j": "Blood",
+     "d": "2026-12-24",
+     "a": "",
+     "ty": ""
+    },
     {
      "t": "The LEFt rule and D-dimer to exclude deep vein thrombosis in pregnancy",
      "u": "https://doi.org/10.1182/blood.2026035538",
@@ -54,144 +189,9 @@
      "d": "2026-12-23",
      "a": "Hyun H et al.",
      "ty": ""
-    },
-    {
-     "t": "Title: CD4-derived IL-2 counteracts rapamycin-mediated suppression of alloreactive CD8 effector program",
-     "u": "https://doi.org/10.1182/blood.2026033544",
-     "p": "43231648",
-     "j": "Blood",
-     "d": "2026-12-23",
-     "a": "Jang Y et al.",
-     "ty": ""
-    },
-    {
-     "t": "Antibody competition and CD38 receptor recovery in multiple myeloma using super-resolution microscopy",
-     "u": "https://doi.org/10.1182/blood.2026035624",
-     "p": "43231646",
-     "j": "Blood",
-     "d": "2026-12-23",
-     "a": "Verbruggen C et al.",
-     "ty": ""
-    },
-    {
-     "t": "Visualizing anti-CD20 antibody-mediated complement activation in chronic lymphocytic leukemia and multiple myeloma",
-     "u": "https://doi.org/10.1182/blood.2026035532",
-     "p": "43231635",
-     "j": "Blood",
-     "d": "2026-12-23",
-     "a": "Seifert N et al.",
-     "ty": ""
-    },
-    {
-     "t": "How I Treat Hypereosinophilic Syndrome with Eosinophil-Targeting Biologics",
-     "u": "https://doi.org/10.1182/blood.2025032832",
-     "p": "43227363",
-     "j": "Blood",
-     "d": "2026-12-22",
-     "a": "Khoury P et al.",
-     "ty": ""
-    },
-    {
-     "t": "Inherited human TFIIIA deficiency disrupts T-cell development",
-     "u": "https://doi.org/10.1182/blood.2026035903",
-     "p": "43224967",
-     "j": "Blood",
-     "d": "2026-12-22",
-     "a": "Duthoo E et al.",
-     "ty": ""
-    },
-    {
-     "t": "Epigenetic-Targeted Therapies in Germinal Center B-cell Lymphomas: Opportunities and Hurdles",
-     "u": "https://doi.org/10.1182/blood.2025032653",
-     "p": "43210719",
-     "j": "Blood",
-     "d": "2026-12-18",
-     "a": "Lakra P et al.",
-     "ty": ""
-    },
-    {
-     "t": "A distinct Ms4a3⁺ hematopoietic stem cell subset orchestrates myeloid skewing under stress",
-     "u": "https://doi.org/10.1182/blood.2026035700",
-     "p": "43210714",
-     "j": "Blood",
-     "d": "2026-12-18",
-     "a": "Hu M et al.",
-     "ty": ""
-    },
-    {
-     "t": "Memory CD4+ T cells recognize divergent HLA-DP immunopeptidomes and contribute to leukemia control after allogeneic HCT",
-     "u": "https://doi.org/10.1182/blood.2026036053",
-     "p": "43204498",
-     "j": "Blood",
-     "d": "2026-12-17",
-     "a": "Kittisares K et al.",
-     "ty": ""
-    },
-    {
-     "t": "Spatially Restricted Stromal Targeting Reveals Long-Distance, Lineage-Specific Regulation of Hematopoiesis Within Bones",
-     "u": "https://doi.org/10.1182/blood.2026034703",
-     "p": "43204492",
-     "j": "Blood",
-     "d": "2026-12-17",
-     "a": "Lucas D et al.",
-     "ty": ""
-    },
-    {
-     "t": "Stem cell factor acts locally in the bone marrow to promote stem and progenitor cell maintenance",
-     "u": "https://doi.org/10.1182/blood.2026034928",
-     "p": "43204474",
-     "j": "Blood",
-     "d": "2026-12-17",
-     "a": "Cortez MA et al.",
-     "ty": ""
-    },
-    {
-     "t": "Menin-Inhibition Induces CLEC12A Expression and Sensitizes AML to CAR Cell Therapy",
-     "u": "https://doi.org/10.1182/blood.2026034284",
-     "p": "43204462",
-     "j": "Blood",
-     "d": "2026-12-17",
-     "a": "Rausch J et al.",
-     "ty": ""
-    },
-    {
-     "t": "ADAMTS13 reincarnated for the treatment of congenital TTP",
-     "u": "https://doi.org/10.1182/blood.2026036091",
-     "p": "43203667",
-     "j": "Blood",
-     "d": "2026-12-17",
-     "a": "Bendapudi PK",
-     "ty": "Editorial, Comment"
-    },
-    {
-     "t": "A Warburg metabolic switch for platelet hyperactivation",
-     "u": "https://doi.org/10.1182/blood.2026036208",
-     "p": "43203666",
-     "j": "Blood",
-     "d": "2026-12-17",
-     "a": "Tyagi T et al.",
-     "ty": "Editorial, Comment"
-    },
-    {
-     "t": "Feeling the force: PIEZO1 mediates WPB exocytosis",
-     "u": "https://doi.org/10.1182/blood.2026035997",
-     "p": "43203665",
-     "j": "Blood",
-     "d": "2026-12-17",
-     "a": "Aguila S",
-     "ty": "Editorial, Comment"
-    },
-    {
-     "t": "ALL change for genetic risk factors in the blinatumomab era",
-     "u": "https://doi.org/10.1182/blood.2026036455",
-     "p": "43203664",
-     "j": "Blood",
-     "d": "2026-12-17",
-     "a": "Moorman AV",
-     "ty": "Editorial, Comment"
     }
    ],
-   "updated": "2026-12-24"
+   "updated": "2026-12-25"
   },
   {
    "key": "nejm",
@@ -363,7 +363,7 @@
      "p": "43158512"
     }
    ],
-   "updated": "2026-12-24"
+   "updated": "2026-12-25"
   },
   {
    "key": "leuk",
@@ -1532,7 +1532,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-24"
+   "updated": "2026-12-25"
   },
   {
    "key": "aacr",
@@ -1724,7 +1724,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-24"
+   "updated": "2026-12-25"
   },
   {
    "key": "jco",
@@ -1916,7 +1916,7 @@
      "ty": "Editorial"
     }
    ],
-   "updated": "2026-12-24"
+   "updated": "2026-12-25"
   }
  ]
 }
