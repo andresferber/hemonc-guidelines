@@ -1,5 +1,5 @@
 {
- "built": "2026-12-25 17:24 UTC",
+ "built": "2026-12-26 16:40 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -191,7 +191,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   {
    "key": "nejm",
@@ -202,6 +202,13 @@
     "https://www.nejm.org/medical-articles/hematology-oncology"
    ],
    "items": [
+    {
+     "t": "What Isn’t Yours",
+     "u": "https://www.nejm.org/doi/full/10.1056/NEJMp2606877",
+     "j": "N Engl J Med",
+     "d": "2026-12-26",
+     "a": "Anna DeForest"
+    },
     {
      "t": "Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma",
      "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2609762",
@@ -353,17 +360,9 @@
      "d": "2026-12-10",
      "a": "Jens Bedke",
      "p": "43159654"
-    },
-    {
-     "t": "Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer",
-     "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2611997",
-     "j": "N Engl J Med",
-     "d": "2026-12-09",
-     "a": "Lei Fan et al.",
-     "p": "43158512"
     }
    ],
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   {
    "key": "leuk",
@@ -1352,6 +1351,15 @@
    ],
    "items": [
     {
+     "t": "From predicting survival to models that guide treatment",
+     "u": "https://doi.org/10.1182/bloodadvances.2026022584",
+     "p": "43241542",
+     "j": "Blood Adv",
+     "d": "2026-12-25",
+     "a": "Telen MJ",
+     "ty": "Editorial, Comment"
+    },
+    {
      "t": "A Biomarker-Integrated Day 7 MAGIC Response Reliably Predicts Outcomes in Minnesota Standard Risk Acute GVHD",
      "u": "https://doi.org/10.1182/bloodadvances.2026022047",
      "p": "43233510",
@@ -1521,18 +1529,9 @@
      "d": "2026-12-15",
      "a": "Li E et al.",
      "ty": ""
-    },
-    {
-     "t": "Clinical and biological determinants of extended survival in multiple myeloma",
-     "u": "https://doi.org/10.1182/bloodadvances.2026021297",
-     "p": "43192081",
-     "j": "Blood Adv",
-     "d": "2026-12-15",
-     "a": "Alonso Fernández R et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   {
    "key": "aacr",
@@ -1724,7 +1723,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   {
    "key": "jco",
@@ -1916,7 +1915,7 @@
      "ty": "Editorial"
     }
    ],
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   }
  ]
 }
