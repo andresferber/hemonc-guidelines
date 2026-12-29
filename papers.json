@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28 21:09 UTC",
+ "built": "2026-12-29 18:19 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -191,7 +191,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "key": "nejm",
@@ -363,7 +363,7 @@
      "p": "43159654"
     }
    ],
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "key": "leuk",
@@ -379,7 +379,8 @@
      "u": "https://www.nature.com/articles/s41571-026-01250-y",
      "j": "Nat Rev Clin Oncol",
      "d": "2026-12-23",
-     "a": ""
+     "a": "Sidaway P",
+     "p": "43234925"
     },
     {
      "t": "Dynamics of ribosomal RNA transcription and abundance in normal and leukemic hematopoiesis",
@@ -512,8 +513,7 @@
      "p": "43113785"
     }
    ],
-   "updated": "2026-12-23",
-   "error": "HTTP Error 503: Backend is unhealthy"
+   "updated": "2026-12-29"
   },
   {
    "key": "nhl",
@@ -677,8 +677,7 @@
      "p": "42972012"
     }
    ],
-   "updated": "2026-12-23",
-   "error": "HTTP Error 503: Backend is unhealthy"
+   "updated": "2026-12-29"
   },
   {
    "key": "hl",
@@ -842,8 +841,7 @@
      "p": "40295827"
     }
    ],
-   "updated": "2026-12-23",
-   "error": "HTTP Error 503: Backend is unhealthy"
+   "updated": "2026-12-29"
   },
   {
    "key": "mm",
@@ -1005,8 +1003,7 @@
      "p": "42971959"
     }
    ],
-   "updated": "2026-12-23",
-   "error": "HTTP Error 503: Backend is unhealthy"
+   "updated": "2026-12-29"
   },
   {
    "key": "mpn",
@@ -1176,8 +1173,7 @@
      "p": "42686827"
     }
    ],
-   "updated": "2026-12-23",
-   "error": "HTTP Error 503: Backend is unhealthy"
+   "updated": "2026-12-29"
   },
   {
    "key": "mds",
@@ -1339,8 +1335,7 @@
      "p": "42575951"
     }
    ],
-   "updated": "2026-12-23",
-   "error": "HTTP Error 503: Backend is unhealthy"
+   "updated": "2026-12-29"
   },
   {
    "key": "ba",
@@ -1532,7 +1527,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "key": "aacr",
@@ -1543,6 +1538,15 @@
     "https://aacrjournals.org/cancerres"
    ],
    "items": [
+    {
+     "t": "Hepatic Glucocorticoids Bridge Tissue Repair, Hematopoiesis, and Tumor Immunity",
+     "u": "https://doi.org/10.1158/0008-5472.CAN-26-5356",
+     "p": "43252897",
+     "j": "Cancer Res",
+     "d": "2026-12-29",
+     "a": "Temme W et al.",
+     "ty": ""
+    },
     {
      "t": "Integration Across Primary Liver Tumors Identifies Clinically Relevant Molecular Subtypes of Hepatocellular Carcinoma (HCC)",
      "u": "https://doi.org/10.1158/0008-5472.CAN-26-1831",
@@ -1713,18 +1717,9 @@
      "d": "2026-12-08",
      "a": "Erbe AK et al.",
      "ty": ""
-    },
-    {
-     "t": "Integrated Spatial Analysis of Atomic Force Microscopy and Transcriptomics Dissects Biophysical Properties of Tumor Ecosystems",
-     "u": "https://doi.org/10.1158/0008-5472.CAN-25-1550",
-     "p": "43152757",
-     "j": "Cancer Res",
-     "d": "2026-12-08",
-     "a": "Luthria K et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "key": "jco",
@@ -1916,7 +1911,7 @@
      "ty": "Editorial"
     }
    ],
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   }
  ]
 }
