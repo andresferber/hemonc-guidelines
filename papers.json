@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29 18:19 UTC",
+ "built": "2026-12-30 23:21 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -191,7 +191,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "key": "nejm",
@@ -203,12 +203,44 @@
    ],
    "items": [
     {
+     "t": "Zidesamtinib in Previously Treated ROS1 Fusion–Positive Non–Small-Cell Lung Cancer",
+     "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2511031",
+     "j": "N Engl J Med",
+     "d": "2026-12-31",
+     "a": "Alexander Drilon et al.",
+     "p": "43258102"
+    },
+    {
      "t": "What Isn’t Yours",
      "u": "https://www.nejm.org/doi/full/10.1056/NEJMp2606877",
      "j": "N Engl J Med",
-     "d": "2026-12-26",
+     "d": "2026-12-31",
      "a": "Anna DeForest",
      "p": "43244818"
+    },
+    {
+     "t": "Case 37-2026: A 66-Year-Old Woman with Fever, Headache, and Altered Mental Status",
+     "u": "https://www.nejm.org/doi/full/10.1056/NEJMcpc2603189",
+     "j": "N Engl J Med",
+     "d": "2026-12-31",
+     "a": "Carolyn V. Commissaris et al.",
+     "p": "43258106"
+    },
+    {
+     "t": "Copper Deficiency Mimicking Myelodysplastic Neoplasm",
+     "u": "https://www.nejm.org/doi/full/10.1056/NEJMicm2609831",
+     "j": "N Engl J Med",
+     "d": "2026-12-31",
+     "a": "Baldeep Wirk et al.",
+     "p": "43258104"
+    },
+    {
+     "t": "Medicare and Multicancer Screening Tests — Coverage before Proof?",
+     "u": "https://www.nejm.org/doi/full/10.1056/NEJMp2613930",
+     "j": "N Engl J Med",
+     "d": "2026-12-30",
+     "a": "Ariadna Tibau et al.",
+     "p": "43258123"
     },
     {
      "t": "Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma",
@@ -329,41 +361,9 @@
      "d": "2026-12-12",
      "a": "Ciara L. Freeman et al.",
      "p": "43183165"
-    },
-    {
-     "t": "Durvalumab, Tremelimumab, and Enfortumab Vedotin in Muscle-Invasive Bladder Cancer",
-     "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2608323",
-     "j": "N Engl J Med",
-     "d": "2026-12-10",
-     "a": "Thomas Powles et al.",
-     "p": "42929692"
-    },
-    {
-     "t": "Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer",
-     "u": "https://www.nejm.org/doi/full/10.1056/NEJMoa2608669",
-     "j": "N Engl J Med",
-     "d": "2026-12-10",
-     "a": "Charles E. Geyer Jr. et al.",
-     "p": "43111415"
-    },
-    {
-     "t": "Selective Estrogen Receptor Degraders for Early-Stage ER-Positive Breast Cancer — Dawn of a New Era?",
-     "u": "https://www.nejm.org/doi/full/10.1056/NEJMe2613377",
-     "j": "N Engl J Med",
-     "d": "2026-12-10",
-     "a": "Matthew P. Goetz",
-     "p": "43111416"
-    },
-    {
-     "t": "Perioperative Enfortumab Vedotin in Bladder Cancer",
-     "u": "https://www.nejm.org/doi/full/10.1056/NEJMe2613109",
-     "j": "N Engl J Med",
-     "d": "2026-12-10",
-     "a": "Jens Bedke",
-     "p": "43159654"
     }
    ],
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "key": "leuk",
@@ -513,7 +513,7 @@
      "p": "43113785"
     }
    ],
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "key": "nhl",
@@ -677,7 +677,7 @@
      "p": "42972012"
     }
    ],
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "key": "hl",
@@ -841,7 +841,7 @@
      "p": "40295827"
     }
    ],
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "key": "mm",
@@ -1003,7 +1003,7 @@
      "p": "42971959"
     }
    ],
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "key": "mpn",
@@ -1173,7 +1173,7 @@
      "p": "42686827"
     }
    ],
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "key": "mds",
@@ -1335,7 +1335,7 @@
      "p": "42575951"
     }
    ],
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "key": "ba",
@@ -1346,6 +1346,24 @@
     "https://ashpublications.org/bloodadvances"
    ],
    "items": [
+    {
+     "t": "Two hits, one niche: VEGF and lipid remodeling in CNS ALL",
+     "u": "https://doi.org/10.1182/bloodadvances.2026022434",
+     "p": "43257691",
+     "j": "Blood Adv",
+     "d": "2026-12-30",
+     "a": "Manfreda L et al.",
+     "ty": "Editorial, Comment"
+    },
+    {
+     "t": "BRAF-V600E quantification: a new standard in Langerhans cell histiocytosis?",
+     "u": "https://doi.org/10.1182/bloodadvances.2026022586",
+     "p": "43257690",
+     "j": "Blood Adv",
+     "d": "2026-12-30",
+     "a": "Picarsic J et al.",
+     "ty": "Editorial, Comment"
+    },
     {
      "t": "From predicting survival to models that guide treatment",
      "u": "https://doi.org/10.1182/bloodadvances.2026022584",
@@ -1507,27 +1525,9 @@
      "d": "2026-12-16",
      "a": "Shahid Z et al.",
      "ty": ""
-    },
-    {
-     "t": "Nilotinib vs dasatinib in treatment-free remission for CML: a propensity score-matched sub-analysis of the J-SKI study",
-     "u": "https://doi.org/10.1182/bloodadvances.2026022094",
-     "p": "43192522",
-     "j": "Blood Adv",
-     "d": "2026-12-15",
-     "a": "Takahashi N et al.",
-     "ty": ""
-    },
-    {
-     "t": "Acquired hemophilia A exhibits immune remodeling underlying inflammatory activation and dysregulated humoral immunity",
-     "u": "https://doi.org/10.1182/bloodadvances.2026021302",
-     "p": "43192521",
-     "j": "Blood Adv",
-     "d": "2026-12-15",
-     "a": "Li E et al.",
-     "ty": ""
     }
    ],
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "key": "aacr",
@@ -1719,7 +1719,7 @@
      "ty": ""
     }
    ],
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "key": "jco",
@@ -1911,7 +1911,7 @@
      "ty": "Editorial"
     }
    ],
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   }
  ]
 }
