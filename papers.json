@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01 18:30 UTC",
+ "built": "2027-01-02 17:05 UTC",
  "feeds": [
   {
    "key": "blood",
@@ -10,6 +10,51 @@
     "https://ashpublications.org/blood/first-edition"
    ],
    "items": [
+    {
+     "t": "CD180 defines a chemoresistant population during treatment and relapse in KMT2A-rearranged acute myeloid leukemia",
+     "u": "https://doi.org/10.1182/blood.2026033219",
+     "p": "43265429",
+     "j": "Blood",
+     "d": "2027-01-01",
+     "a": "Eltoukhy MMY et al.",
+     "ty": ""
+    },
+    {
+     "t": "Banked Allogeneic CD30.CAR-Modified EBV-Specific T Cells Safely Induce Complete Remissions in CD30+ Lymphoma Patients",
+     "u": "https://doi.org/10.1182/blood.2026036117",
+     "p": "43265428",
+     "j": "Blood",
+     "d": "2027-01-01",
+     "a": "Quach DH et al.",
+     "ty": ""
+    },
+    {
+     "t": "Noninvasive prognostication and MYD88L265P MRD monitoring in IgM monoclonal gammopathies: insights from the FIL BIOWM trial",
+     "u": "https://doi.org/10.1182/blood.2026035042",
+     "p": "43265427",
+     "j": "Blood",
+     "d": "2027-01-01",
+     "a": "Drandi D et al.",
+     "ty": ""
+    },
+    {
+     "t": "Indolent intestinal CAR T-cell lymphoproliferative disorder after ciltacabtagene autoleucel",
+     "u": "https://doi.org/10.1182/blood.2026035817",
+     "p": "43265425",
+     "j": "Blood",
+     "d": "2027-01-01",
+     "a": "Ozdemirli M et al.",
+     "ty": ""
+    },
+    {
+     "t": "Dynamic Prognostic Impact and Tumor Biology of Sustained MRD Negativity in High-Risk Multiple Myeloma",
+     "u": "https://doi.org/10.1182/blood.2026036437",
+     "p": "43265424",
+     "j": "Blood",
+     "d": "2027-01-01",
+     "a": "Zhou J et al.",
+     "ty": ""
+    },
     {
      "t": "A biologic pill for hemophilia A?",
      "u": "https://doi.org/10.1182/blood.2026036440",
@@ -144,54 +189,9 @@
      "d": "2026-12-24",
      "a": "",
      "ty": ""
-    },
-    {
-     "t": "The LEFt rule and D-dimer to exclude deep vein thrombosis in pregnancy",
-     "u": "https://doi.org/10.1182/blood.2026035538",
-     "p": "43231675",
-     "j": "Blood",
-     "d": "2026-12-23",
-     "a": "Righini M et al.",
-     "ty": ""
-    },
-    {
-     "t": "Functional Genomics Reveals Novel Regulators of NF-κB as Determinants of Glucocorticoid Sensitivity in Multiple Myeloma",
-     "u": "https://doi.org/10.1182/blood.2026033579",
-     "p": "43231653",
-     "j": "Blood",
-     "d": "2026-12-23",
-     "a": "Sobh A et al.",
-     "ty": ""
-    },
-    {
-     "t": "Schwann cell-derived TGF-β1 induces L-arginine deprivation to restrain NK cell tumor immunosurveillance",
-     "u": "https://doi.org/10.1182/blood.2026035672",
-     "p": "43231652",
-     "j": "Blood",
-     "d": "2026-12-23",
-     "a": "Wang D et al.",
-     "ty": ""
-    },
-    {
-     "t": "Integrating response and genetics to reduce treatment among patients with ETV6::RUNX1 or high hyperdiploid ALL",
-     "u": "https://doi.org/10.1182/blood.2026035949",
-     "p": "43231651",
-     "j": "Blood",
-     "d": "2026-12-23",
-     "a": "Moorman AV et al.",
-     "ty": ""
-    },
-    {
-     "t": "Liver-targeted nanoparticle delivery of bioorthogonally labeled induced regulatory T cells treats acute GvHD",
-     "u": "https://doi.org/10.1182/blood.2026033917",
-     "p": "43231650",
-     "j": "Blood",
-     "d": "2026-12-23",
-     "a": "Hyun H et al.",
-     "ty": ""
     }
    ],
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "key": "nejm",
@@ -363,7 +363,7 @@
      "p": "43183165"
     }
    ],
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "key": "leuk",
@@ -374,6 +374,55 @@
     "https://www.nature.com/subjects/leukaemia"
    ],
    "items": [
+    {
+     "t": "An all-oral triplet regimen (decitabine/cedazuridine, venetoclax, and gilteritinib) for newly diagnosed and relapsed/refractory FLT3-mutated AML and high-risk MDS",
+     "u": "https://www.nature.com/articles/s41408-026-01643-3",
+     "j": "Blood Cancer J",
+     "d": "2026-12-30",
+     "a": ""
+    },
+    {
+     "t": "Increased mitochondrial biogenesis by GPR56 contributes to venetoclax resistance in acute myeloid leukemia",
+     "u": "https://www.nature.com/articles/s41419-026-09225-8",
+     "j": "Cell Death Dis",
+     "d": "2026-12-30",
+     "a": ""
+    },
+    {
+     "t": "Epigenetic activation of the ATF5–NCAM1 axis promotes leukemic cell survival and shapes azacitidine sensitivity in DNMT3A-mutant AML",
+     "u": "https://www.nature.com/articles/s41419-026-09430-5",
+     "j": "Cell Death Dis",
+     "d": "2026-12-30",
+     "a": ""
+    },
+    {
+     "t": "BRCAness in FLT3-ITD AML confers vulnerability to PARP inhibition",
+     "u": "https://www.nature.com/articles/s41419-026-09228-5",
+     "j": "Cell Death Dis",
+     "d": "2026-12-30",
+     "a": ""
+    },
+    {
+     "t": "Revisiting NPM1-mutant AML: biology-driven vulnerabilities and emerging therapeutic strategies",
+     "u": "https://www.nature.com/articles/s41408-026-01672-y",
+     "j": "Blood Cancer J",
+     "d": "2026-12-30",
+     "a": ""
+    },
+    {
+     "t": "Intercellular transfer of stromal CD44 drives transcriptional reprogramming to promote bone-marrow-mediated resistance in chronic myeloid leukemia",
+     "u": "https://www.nature.com/articles/s41419-026-09422-5",
+     "j": "Cell Death Dis",
+     "d": "2026-12-30",
+     "a": ""
+    },
+    {
+     "t": "ATP synthase inhibition by bedaquiline eliminates leukemia stem cells by inducing differentiation in acute myeloid leukemia",
+     "u": "https://www.nature.com/articles/s41419-026-09477-4",
+     "j": "Cell Death Dis",
+     "d": "2026-12-30",
+     "a": ""
+    },
     {
      "t": "Ivosidenib effective in patients with newly diagnosed AML",
      "u": "https://www.nature.com/articles/s41571-026-01250-y",
@@ -438,33 +487,12 @@
      "p": "43161288"
     },
     {
-     "t": "Revisiting NPM1-mutant AML: biology-driven vulnerabilities and emerging therapeutic strategies",
-     "u": "https://www.nature.com/articles/s41408-026-01672-y",
-     "j": "Blood Cancer J",
-     "d": "2026-12-07",
-     "a": ""
-    },
-    {
-     "t": "Intercellular transfer of stromal CD44 drives transcriptional reprogramming to promote bone-marrow-mediated resistance in chronic myeloid leukemia",
-     "u": "https://www.nature.com/articles/s41419-026-09422-5",
-     "j": "Cell Death Dis",
-     "d": "2026-12-07",
-     "a": ""
-    },
-    {
      "t": "ADAM15 drives venetoclax resistance via HCK–AKT–FOXO3A signaling in acute myeloid leukemia",
      "u": "https://www.nature.com/articles/s41375-026-03193-w",
      "j": "Leukemia",
      "d": "2026-12-07",
      "a": "Liu K et al.",
      "p": "43149710"
-    },
-    {
-     "t": "ATP synthase inhibition by bedaquiline eliminates leukemia stem cells by inducing differentiation in acute myeloid leukemia",
-     "u": "https://www.nature.com/articles/s41419-026-09477-4",
-     "j": "Cell Death Dis",
-     "d": "2026-12-05",
-     "a": ""
     },
     {
      "t": "Genomics of acute myeloid leukemia at diagnosis and remission",
@@ -481,39 +509,9 @@
      "d": "2026-12-03",
      "a": "Chaida P et al.",
      "p": "43132765"
-    },
-    {
-     "t": "SUV39H1/2-mediated H3K9me3 restricts ERV-induced immune response in acute myeloid leukemia cells",
-     "u": "https://www.nature.com/articles/s41467-026-80356-4",
-     "j": "Nat Commun",
-     "d": "2026-12-03",
-     "a": ""
-    },
-    {
-     "t": "Pre-BCR-induced TLR9 expression activates precursor B cell differentiation and enables CpG-mediated elimination of leukaemic cells",
-     "u": "https://www.nature.com/articles/s41467-026-79606-2",
-     "j": "Nat Commun",
-     "d": "2026-12-02",
-     "a": "El Ayoubi O et al.",
-     "p": "43126883"
-    },
-    {
-     "t": "Targeting glucocorticoid-induced CD20 activation in preclinical models of B-cell acute lymphoblastic leukemia",
-     "u": "https://www.nature.com/articles/s41467-026-79903-w",
-     "j": "Nat Commun",
-     "d": "2026-11-30",
-     "a": ""
-    },
-    {
-     "t": "The pathophysiological role of CD5 in B-cell malignancies",
-     "u": "https://www.nature.com/articles/s41375-026-03212-w",
-     "j": "Leukemia",
-     "d": "2026-11-30",
-     "a": "Eken JA et al.",
-     "p": "43113785"
     }
    ],
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "key": "nhl",
@@ -525,17 +523,59 @@
    ],
    "items": [
     {
-     "t": "Phosphoinositide-dependent protein kinase 1 is potentially a widely effective target for AKT inhibition in lymphoma",
-     "u": "https://www.nature.com/articles/s41420-026-03508-x",
-     "j": "Cell Death Discov",
-     "d": "2026-12-21",
+     "t": "Nivolumab consolidation in patients with double and triple hit high-grade B-cell lymphoma in complete metabolic remission after DA-EPOCH-R",
+     "u": "https://www.nature.com/articles/s41408-026-01657-x",
+     "j": "Blood Cancer J",
+     "d": "2026-12-30",
+     "a": ""
+    },
+    {
+     "t": "Consolidation radiotherapy in bulky diffuse large B cell lymphoma by PET-based response assessment",
+     "u": "https://www.nature.com/articles/s41408-026-01667-9",
+     "j": "Blood Cancer J",
+     "d": "2026-12-30",
+     "a": ""
+    },
+    {
+     "t": "High-dimensional T-cell phenotyping identifies a CD8+ CD57+ T-cell state associated with shorter time to progression in diffuse large B-cell lymphoma",
+     "u": "https://www.nature.com/articles/s41408-026-01665-x",
+     "j": "Blood Cancer J",
+     "d": "2026-12-30",
+     "a": ""
+    },
+    {
+     "t": "Acquired resistance to vorinostat in cutaneous T cell lymphoma involves augmented ERK phosphorylation",
+     "u": "https://www.nature.com/articles/s42003-026-11237-1",
+     "j": "Commun Biol",
+     "d": "2026-12-30",
+     "a": ""
+    },
+    {
+     "t": "Mantle cell lymphoma: molecular pathogenesis and therapeutic vulnerabilities",
+     "u": "https://www.nature.com/articles/s41408-026-01668-8",
+     "j": "Blood Cancer J",
+     "d": "2026-12-30",
      "a": ""
     },
     {
      "t": "Functional drug screening across complementary clinical and preclinical models to uncover therapeutic vulnerabilities in mantle cell lymphoma",
      "u": "https://www.nature.com/articles/s41419-026-09490-7",
      "j": "Cell Death Dis",
-     "d": "2026-12-19",
+     "d": "2026-12-30",
+     "a": ""
+    },
+    {
+     "t": "Evaluation of gene expression assays to classify large B-cell lymphoma by molecular subtype using formalin-fixed paraffin-embedded tumor biopsies",
+     "u": "https://www.nature.com/articles/s41408-026-01640-6",
+     "j": "Blood Cancer J",
+     "d": "2026-12-30",
+     "a": ""
+    },
+    {
+     "t": "Phosphoinositide-dependent protein kinase 1 is potentially a widely effective target for AKT inhibition in lymphoma",
+     "u": "https://www.nature.com/articles/s41420-026-03508-x",
+     "j": "Cell Death Discov",
+     "d": "2026-12-21",
      "a": ""
     },
     {
@@ -547,24 +587,10 @@
      "p": "43206510"
     },
     {
-     "t": "Mantle cell lymphoma: molecular pathogenesis and therapeutic vulnerabilities",
-     "u": "https://www.nature.com/articles/s41408-026-01668-8",
-     "j": "Blood Cancer J",
-     "d": "2026-12-05",
-     "a": ""
-    },
-    {
      "t": "Autocrine IFN-α signaling supports viability of B cells transformed by Epstein–Barr virus via suppressing viral replication",
      "u": "https://www.nature.com/articles/s41420-026-03465-5",
      "j": "Cell Death Discov",
      "d": "2026-12-01",
-     "a": ""
-    },
-    {
-     "t": "High-dimensional T-cell phenotyping identifies a CD8+ CD57+ T-cell state associated with shorter time to progression in diffuse large B-cell lymphoma",
-     "u": "https://www.nature.com/articles/s41408-026-01665-x",
-     "j": "Blood Cancer J",
-     "d": "2026-11-25",
      "a": ""
     },
     {
@@ -574,13 +600,6 @@
      "d": "2026-11-25",
      "a": "Rivas-Delgado A et al.",
      "p": "43086237"
-    },
-    {
-     "t": "Consolidation radiotherapy in bulky diffuse large B cell lymphoma by PET-based response assessment",
-     "u": "https://www.nature.com/articles/s41408-026-01667-9",
-     "j": "Blood Cancer J",
-     "d": "2026-11-23",
-     "a": ""
     },
     {
      "t": "PIM kinase inhibition induces epigenetically conditioned transcriptional changes, abnormal RNA splicing and DNA damage in diffuse large B-cell lymphoma cells",
@@ -639,13 +658,6 @@
      "p": "42995238"
     },
     {
-     "t": "Acquired resistance to vorinostat in cutaneous T cell lymphoma involves augmented ERK phosphorylation",
-     "u": "https://www.nature.com/articles/s42003-026-11237-1",
-     "j": "Commun Biol",
-     "d": "2026-11-05",
-     "a": ""
-    },
-    {
      "t": "Hematotoxicity: the hidden legacy of CAR T cell therapy",
      "u": "https://www.nature.com/articles/s41588-026-02805-6",
      "j": "Nat Genet",
@@ -659,25 +671,9 @@
      "j": "Blood Cancer J",
      "d": "2026-11-03",
      "a": ""
-    },
-    {
-     "t": "Clonal hematopoiesis and cytopenias following CAR19 therapy",
-     "u": "https://www.nature.com/articles/s41588-026-02795-5",
-     "j": "Nat Genet",
-     "d": "2026-11-02",
-     "a": "Hamilton MP et al.",
-     "p": "42972098"
-    },
-    {
-     "t": "The cyclin-G associated kinase (GAK) is a clinically actionable drug target required for mitosis in diffuse large B-cell lymphoma",
-     "u": "https://www.nature.com/articles/s41375-026-03174-z",
-     "j": "Leukemia",
-     "d": "2026-11-02",
-     "a": "Farag OB et al.",
-     "p": "42972012"
     }
    ],
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "key": "hl",
@@ -841,7 +837,7 @@
      "p": "40295827"
     }
    ],
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "key": "mm",
@@ -853,10 +849,38 @@
    ],
    "items": [
     {
+     "t": "Biomarkers of cellular senescence and their association with frailty, clinical outcomes, and survival in multiple myeloma",
+     "u": "https://www.nature.com/articles/s41408-026-01652-2",
+     "j": "Blood Cancer J",
+     "d": "2026-12-30",
+     "a": ""
+    },
+    {
+     "t": "Targeting FcRL5 in multiple myeloma: biological rationale and strategic sequencing beyond BCMA and GPRC5D",
+     "u": "https://www.nature.com/articles/s41408-026-01639-z",
+     "j": "Blood Cancer J",
+     "d": "2026-12-30",
+     "a": ""
+    },
+    {
+     "t": "Early treatment failure after ciltacabtagene autoleucel in multiple myeloma with high-risk features: implications for risk-informed care",
+     "u": "https://www.nature.com/articles/s41408-026-01649-x",
+     "j": "Blood Cancer J",
+     "d": "2026-12-30",
+     "a": ""
+    },
+    {
+     "t": "Myeloma precursors are associated with suboptimal immune responses to vaccination: Results of the IMPACT study",
+     "u": "https://www.nature.com/articles/s41467-026-79954-z",
+     "j": "Nat Commun",
+     "d": "2026-12-30",
+     "a": ""
+    },
+    {
      "t": "APOBEC3B links the hyper-APOBEC phenotype to replication-stress signaling in multiple myeloma",
      "u": "https://www.nature.com/articles/s41408-026-01704-7",
      "j": "Blood Cancer J",
-     "d": "2026-12-19",
+     "d": "2026-12-30",
      "a": ""
     },
     {
@@ -940,13 +964,6 @@
      "p": "43139803"
     },
     {
-     "t": "Myeloma precursors are associated with suboptimal immune responses to vaccination: Results of the IMPACT study",
-     "u": "https://www.nature.com/articles/s41467-026-79954-z",
-     "j": "Nat Commun",
-     "d": "2026-11-30",
-     "a": ""
-    },
-    {
      "t": "Bioenergetic and molecular fitness of ARI0002h infusion products are associated with long-term clinical benefit in relapsed or refractory multiple myeloma",
      "u": "https://www.nature.com/articles/s41375-026-03211-x",
      "j": "Leukemia",
@@ -985,25 +1002,9 @@
      "d": "2026-11-10",
      "a": "Mateos MV",
      "p": "43009557"
-    },
-    {
-     "t": "Influence of CAR T-cell expansion and persistence in the peripheral blood on CAR T-cell therapy efficacy and adverse events in multiple myeloma",
-     "u": "https://www.nature.com/articles/s41409-026-03083-w",
-     "j": "Bone Marrow Transplant",
-     "d": "2026-11-07",
-     "a": "Boettger M et al.",
-     "p": "42999004"
-    },
-    {
-     "t": "Denosumab in multiple myeloma patients with severe renal impairment: a multicenter phase 2 study",
-     "u": "https://www.nature.com/articles/s41408-026-01656-y",
-     "j": "Blood Cancer J",
-     "d": "2026-11-02",
-     "a": "O'Donnell EK et al.",
-     "p": "42971959"
     }
    ],
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "key": "mpn",
@@ -1014,6 +1015,20 @@
     "https://www.nature.com/subjects/myeloproliferative-disease"
    ],
    "items": [
+    {
+     "t": "Therapy-induced clonal selection as a driver of response to JAK inhibitors in myelofibrosis",
+     "u": "https://www.nature.com/articles/s41408-026-01663-z",
+     "j": "Blood Cancer J",
+     "d": "2026-12-30",
+     "a": ""
+    },
+    {
+     "t": "Myelofibrosis as a disease of chronic intrinsic stress: a three-loop model of disease evolution",
+     "u": "https://www.nature.com/articles/s41408-026-01673-x",
+     "j": "Blood Cancer J",
+     "d": "2026-12-30",
+     "a": ""
+    },
     {
      "t": "Combined targeting of KDM4 histone demethylases reduces JAK2V617F-driven myeloproliferation",
      "u": "https://www.nature.com/articles/s41375-026-03197-6",
@@ -1029,20 +1044,6 @@
      "d": "2026-12-01",
      "a": "Barbui T et al.",
      "p": "43119937"
-    },
-    {
-     "t": "Myelofibrosis as a disease of chronic intrinsic stress: a three-loop model of disease evolution",
-     "u": "https://www.nature.com/articles/s41408-026-01673-x",
-     "j": "Blood Cancer J",
-     "d": "2026-11-28",
-     "a": ""
-    },
-    {
-     "t": "Therapy-induced clonal selection as a driver of response to JAK inhibitors in myelofibrosis",
-     "u": "https://www.nature.com/articles/s41408-026-01663-z",
-     "j": "Blood Cancer J",
-     "d": "2026-11-28",
-     "a": ""
     },
     {
      "t": "Quality of life assessment in Myeloproliferative Neoplasms: A key aspect of therapy management with impact on survival?",
@@ -1173,7 +1174,7 @@
      "p": "42686827"
     }
    ],
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "key": "mds",
@@ -1184,6 +1185,13 @@
     "https://www.nature.com/subjects/myelodysplastic-syndrome"
    ],
    "items": [
+    {
+     "t": "Implications of TP53 mutations in patients with higher risk myelodysplastic syndromes (MDS) who received hypomethylating agent therapy: an analysis from the VALIDATE database of the International Consortium for MDS",
+     "u": "https://www.nature.com/articles/s41408-026-01584-x",
+     "j": "Blood Cancer J",
+     "d": "2026-12-30",
+     "a": ""
+    },
     {
      "t": "Ecological determinants of disease and immunity in myelodysplastic syndromes",
      "u": "https://www.nature.com/articles/s41586-026-11430-6",
@@ -1223,13 +1231,6 @@
      "d": "2026-11-23",
      "a": "Friedrich C et al.",
      "p": "43073346"
-    },
-    {
-     "t": "Implications of TP53 mutations in patients with higher risk myelodysplastic syndromes (MDS) who received hypomethylating agent therapy: an analysis from the VALIDATE database of the International Consortium for MDS",
-     "u": "https://www.nature.com/articles/s41408-026-01584-x",
-     "j": "Blood Cancer J",
-     "d": "2026-11-14",
-     "a": ""
     },
     {
      "t": "Mesenchymal stromal cells drive immune escape in MDS and sAML through metabolic rewiring of NK cells",
@@ -1335,7 +1336,7 @@
      "p": "42575951"
     }
    ],
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "key": "ba",
@@ -1346,6 +1347,60 @@
     "https://ashpublications.org/bloodadvances"
    ],
    "items": [
+    {
+     "t": "Enhancing Diagnosis and Prognostic Enrichment of Pediatric Hemophagocytic Lymphohistiocytosis Using Cytokine Biomarkers",
+     "u": "https://doi.org/10.1182/bloodadvances.2026023152",
+     "p": "43265514",
+     "j": "Blood Adv",
+     "d": "2027-01-01",
+     "a": "Halstead ES et al.",
+     "ty": ""
+    },
+    {
+     "t": "Functional inhibitors of acid sphingomyelinase attenuate venous thrombosis",
+     "u": "https://doi.org/10.1182/bloodadvances.2026021566",
+     "p": "43265513",
+     "j": "Blood Adv",
+     "d": "2027-01-01",
+     "a": "Sherapura A et al.",
+     "ty": ""
+    },
+    {
+     "t": "The prognostic impact of concurrent myelodysplasia-related gene mutations across ELN 2022 AML risk categories",
+     "u": "https://doi.org/10.1182/bloodadvances.2026020794",
+     "p": "43265512",
+     "j": "Blood Adv",
+     "d": "2027-01-01",
+     "a": "Boertjes EL et al.",
+     "ty": ""
+    },
+    {
+     "t": "Accuracy of Serum Ferritin in Diagnosing Iron Deficiency: A Systematic Review and Meta-Analysis",
+     "u": "https://doi.org/10.1182/bloodadvances.2026021992",
+     "p": "43265511",
+     "j": "Blood Adv",
+     "d": "2027-01-01",
+     "a": "Hamarsha Q et al.",
+     "ty": ""
+    },
+    {
+     "t": "Variability in Echocardiographic Reporting in Adults with Sickle Cell Disease Across Centers: A Case for Standardization",
+     "u": "https://doi.org/10.1182/bloodadvances.2026022422",
+     "p": "43265510",
+     "j": "Blood Adv",
+     "d": "2027-01-01",
+     "a": "Galadanci N et al.",
+     "ty": ""
+    },
+    {
+     "t": "Redox modulation improves polymer-based human haematopoietic stem and progenitor cell culture and gene editing",
+     "u": "https://doi.org/10.1182/bloodadvances.2026023055",
+     "p": "43265509",
+     "j": "Blood Adv",
+     "d": "2027-01-01",
+     "a": "Bozhilov Y et al.",
+     "ty": ""
+    },
     {
      "t": "Two hits, one niche: VEGF and lipid remodeling in CNS ALL",
      "u": "https://doi.org/10.1182/bloodadvances.2026022434",
@@ -1471,63 +1526,9 @@
      "d": "2026-12-22",
      "a": "Bollard CM et al.",
      "ty": ""
-    },
-    {
-     "t": "Rapid detection of KSHV/HHV-8-infected viroblasts accelerates the diagnosis of KSHV/HHV-8 inflammatory disorders",
-     "u": "https://doi.org/10.1182/bloodadvances.2026022506",
-     "p": "43197995",
-     "j": "Blood Adv",
-     "d": "2026-12-16",
-     "a": "Stammler R et al.",
-     "ty": ""
-    },
-    {
-     "t": "Genetic predictors of clonal contraction and hematologic response in IDH mutant myeloid malignancies",
-     "u": "https://doi.org/10.1182/bloodadvances.2026021707",
-     "p": "43197994",
-     "j": "Blood Adv",
-     "d": "2026-12-16",
-     "a": "Song A et al.",
-     "ty": ""
-    },
-    {
-     "t": "Identifying barriers to clinical trial enrollment for pediatric relapsed or refractory hematologic malignancies",
-     "u": "https://doi.org/10.1182/bloodadvances.2026021573",
-     "p": "43197991",
-     "j": "Blood Adv",
-     "d": "2026-12-16",
-     "a": "Kurtz KJ et al.",
-     "ty": ""
-    },
-    {
-     "t": "Genetic deletion of cathepsin K reduces sickle cell mediated arterial damage in a sex-specific manner",
-     "u": "https://doi.org/10.1182/bloodadvances.2026021915",
-     "p": "43197990",
-     "j": "Blood Adv",
-     "d": "2026-12-16",
-     "a": "Song Lee H et al.",
-     "ty": ""
-    },
-    {
-     "t": "A Randomized Trial of Daratumumab, Dexamethasone and Cyclophosphamide with or without Pomalidomide in Relapsed Myeloma",
-     "u": "https://doi.org/10.1182/bloodadvances.2026022299",
-     "p": "43197973",
-     "j": "Blood Adv",
-     "d": "2026-12-16",
-     "a": "Sebag M et al.",
-     "ty": ""
-    },
-    {
-     "t": "Measles Prevention in Hematological Malignancy and Cellular Therapy Patients: A FAQ Style Joint Clinical Guidance by ASH and ASTCT",
-     "u": "https://doi.org/10.1182/bloodadvances.2026021862",
-     "p": "43196837",
-     "j": "Blood Adv",
-     "d": "2026-12-16",
-     "a": "Shahid Z et al.",
-     "ty": ""
     }
    ],
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "key": "aacr",
@@ -1719,7 +1720,7 @@
      "ty": ""
     }
    ],
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "key": "jco",
@@ -1911,7 +1912,7 @@
      "ty": "Editorial"
     }
    ],
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   }
  ]
 }
